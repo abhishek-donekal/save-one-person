@@ -160,3 +160,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Sent ONE test conversion ping from the live site (event_label "tag-test", no form data, no ad click so it is not credited to any campaign). Google received it (googleadservices.com/pagead/conversion/599305263 request). Status should clear within ~3-24 h.
 - No website code changed. No Ads settings changed.
 - Real gap: donations go through Shopify (save-one-person.myshopify.com), not tracked in Ads yet.
+
+## 2026-11-28 daily check (scheduled run)
+- Gmail: no new Google Ads / Ad Grants emails since the Nov 27 messages already logged. Rajani's case 4-0316000041441 still open; reply draft still waiting on Lauren.
+- Ads UI (684-224-8625): no deactivation banner; notification "Your account is unsuspended". Nov 1–28: 2 impr, 0 clicks, $0. Enabled budgets still total $449/day (same as yesterday).
+- No changes made (per Lauren's Nov 27 instructions: keep Maximize conversions; confirm with her before further edits; one Claude session editing at a time).
