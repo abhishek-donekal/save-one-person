@@ -153,3 +153,10 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Lauren: "don't undo it ... don't get us kicked off." Do NOT switch any campaign to Maximize clicks. Google (Taqdees, case 7-9611000041369) required Maximize conversions to restore the grant; Rajani's "begin with Maximize clicks" line (case 4-0316000041441) is boilerplate, not a request.
 - Rajani's Nov 27 1:27 PM email (case 4-0316000041441) still says saveonepersonnow.org not approved / remove ads to it. Reply DRAFTED in Gmail (draft r-6380932194766076519, thread 1a21459e9e899206): new site replaces approved saveoneperson.org (Lauren confirmed it forwards to saveonepersonnow.org), cites case 7-... "fully compliant", asks Google to approve the domain and confirm no ads need removing. Not sent; waiting on Lauren.
 - Next fix (needs Lauren's YES): finish conversion tracking (sign-ups/donations counted) so Maximize conversions campaigns get shown.
+
+## 2026-11-28 8:20 AM ET: conversion tracking check (Lauren asked)
+- Site code already sends the "Website form submitted (all sign-up forms)" conversion (AW-599305263/a4R7CJGSybkdEK_Y4p0C) after a successful submit on Newsletter, Become a Donor, Submit a Request, Media Alerts and Contact forms (src/lib/adsConversion.ts). Label matches the Ads event snippet exactly, and it is in the live JS bundle.
+- Ads status "Misconfigured / Conversion has never received data" = no form submission has fired it yet, not a setup error. GA4 "Form Interaction - All Forms" = Awaiting conversions.
+- Sent ONE test conversion ping from the live site (event_label "tag-test", no form data, no ad click so it is not credited to any campaign). Google received it (googleadservices.com/pagead/conversion/599305263 request). Status should clear within ~3-24 h.
+- No website code changed. No Ads settings changed.
+- Real gap: donations go through Shopify (save-one-person.myshopify.com), not tracked in Ads yet.
