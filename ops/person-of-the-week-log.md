@@ -1,4 +1,5 @@
 # Person of the Week log (newest first)
+- Nov 29: Newsroom video for Nicholas Rodriguez made (public/social/dramas/potw-nicholas-newsroom.mp4, 21s; Dreamina newsroom images; his photo cropped from his own FB appeal, hat logo blurred; link /nicholas not built yet). Shown to Lauren; proposed Mon 11-30 5 PM all SOP accounts + personal FB. Waiting for her YES on Nicholas as POTW.
 - APPROVED 2026-11-29 by Lauren: Stars drama Karen Zabriskie (/karen) scheduled Sun 11-29 5:03 PM; rockstar Gavin Durham scheduled Sat 12-05 5:03 PM (Metricool, all 4 SOP accounts).
 - PLANNED 2026-11-30 (Claude's suggestion, waiting for Lauren's YES): Nicholas Rodriguez (#2; William stays #1). Lauren found his public Facebook post Nov 27 asking everyone to share it (screenshot ops/social/nicholas-rodriguez-fb-post.png): age 46, blood type O positive, from New York, transplant at Montefiore Hospital, Bronx; contact 917-602-9012, Nicholasrodriguez26@yahoo.com (as he posted). Page to build: /urgent-requests/nicholas-rodriguez.
 - 2026-11-23: William Fritts (#1, pop-up) — help-william-find-a-living-kidney-donor
