@@ -165,3 +165,10 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail: no new Google Ads / Ad Grants emails since the Nov 27 messages already logged. Rajani's case 4-0316000041441 still open; reply draft still waiting on Lauren.
 - Ads UI (684-224-8625): no deactivation banner; notification "Your account is unsuspended". Nov 1–28: 2 impr, 0 clicks, $0. Enabled budgets still total $449/day (same as yesterday).
 - No changes made (per Lauren's Nov 27 instructions: keep Maximize conversions; confirm with her before further edits; one Claude session editing at a time).
+
+## 2026-11-29 night checkup + 2 fixes (Lauren YES in chat)
+- Gmail: no new Google Ads / Ad Grants emails. Ads: active; Nov 1–29 = 2 impr, 0 clicks, 0 conv. Google diagnostic on Help William: "Your campaign hasn't served in the past week". All 32 ads in the 2 live campaigns Eligible, URLs on saveonepersonnow.org, no "8 lives".
+- CHANGE 1: removed account-level callout "Shop Online" (Google-AI-added Jan 22, 2026; text only, no link). Verified gone. "View Blog" and "Become A Volunteer" callouts left as is.
+- CHANGE 2: Help William conversion goals: Account-default (6 goals incl. YouTube, outbound clicks, Shop button) -> Campaign-specific "Submit lead forms" only. SOP Grant was already Campaign-specific "Submit lead forms". Bidding unchanged (Maximize conversions).
+- Not changed: account-level conversion action cleanup (old UA actions, "Button Click - Shop", YouTube actions still Primary in account default). Shop page still sells course/supplements/healing sessions (reported to Lauren, waiting).
+- Likely main blocker for 0 impressions: Rajani case 4-0316000041441 says saveonepersonnow.org not approved for Ad Grants; reply draft r-6380932194766076519 still unsent (needs Lauren's OK).
