@@ -170,3 +170,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail (last 2 days): no new Google Ads / Ad Grants emails. Latest Google message is still Rajani's Nov 27 1:27 PM ET (case 4-0316000041441), already logged. Our reply on that case went out Nov 27 ~6:58 PM ET (msg 1a21f72466b8edcf); no answer from Google yet.
 - Ads UI (684-224-8625): no deactivation banner; "no outstanding account issue". Only a generic "Improve account security" prompt (not acted on). Nov 1–29: 2 impr, 0 clicks, $0 — still no traffic since reactivation.
 - No changes made (only the "morning and night checkup" task edits Ads; Lauren's Nov 27 rules stand).
+
+## 2026-11-30 daily check (scheduled run)
+- Gmail (last 2 days): no new Google Ads / Ad Grants emails. Rajani's case 4-0316000041441 still has no reply since our Nov 27 message.
+- Ads UI (684-224-8625): no deactivation banner; only the generic "Improve account security" prompt (not acted on). Nov 1–30: 2 impr, 0 clicks, $0 — still no traffic since reactivation.
+- No changes made (only the "morning and night checkup" task edits Ads; Lauren's Nov 27 rules stand).
