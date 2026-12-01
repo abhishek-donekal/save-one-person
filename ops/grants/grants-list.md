@@ -1,6 +1,6 @@
 # Grants — running list
 
-**Last updated: 2026-11-24.** This is a running list. Add new funders, update Status as things move, and move dead ends to "Not a fit / checked" so nobody re-researches them.
+**Last updated: 2026-12-01.** This is a running list. Add new funders, update Status as things move, and move dead ends to "Not a fit / checked" so nobody re-researches them.
 
 Each funder below was checked on its own website on 2026-11-17 (unless noted). Amounts and deadlines change, so re-check the link before applying. Nothing has been submitted and no accounts have been created.
 
@@ -48,6 +48,20 @@ Each checked on the funder's own site on 2026-11-24 unless noted. Nothing submit
 | 21 | **Alexion (AstraZeneca Rare Disease): Patient Advocacy Grants** | https://alexion.com/grants | Not published | Rolling; apply at least 3 months ahead | Low. Nephrology area is rare renal disease only; no transplant or living donation mention | Independent orgs serving patients/caregivers in Alexion areas | CyberGrants portal ("Apply for a Grant") | Researched |
 | 22 | **NBCUniversal Local Impact Grants** (NBC 4 NY / NBC 6 Miami / Telemundo) | https://www.nbcuniversal.com/article/nbcuniversal-local-impact-grants-return-9th-consecutive-year-provide-25-million-nonprofits-2026 | Unrestricted; $2.5M total across markets (per-grant amount not stated) | 2026 window was **Mar 24 – Apr 24, 2026** (closed). Expect next window ~spring 2027 | Medium. Media-company funder in both SOP markets; best category is "Community Engagement" (volunteering / bringing people together) | 501(c)(3) headquartered and operating in a participating market (New York and Miami included); **total expenses $100K-$1M and revenue over $100K** | localimpactgrants.com when open | **Watch + Check eligibility** (SOP budget [Lauren to confirm]) |
 
+## Added 2026-12-01
+Each checked on the funder's own site on 2026-12-01. Nothing submitted, no accounts created.
+
+| # | Funder | Link | Amount | Deadline | Fit | Eligibility | How to apply | Status |
+|---|---|---|---|---|---|---|---|---|
+| 23 | **Bristol Myers Squibb: US Corporate Giving** (health equity / patient advocacy) | https://www.bms.com/our-impact/corporate-giving/funding-opportunities.html (apply: https://www.bms.com/our-impact/corporate-giving/how-to-apply.html) | Not published (weighed against the org's annual gross income) | Portal closed Nov 27, 2026. **Reopens Jan 4, 2027** (windows Jan 4–Mar 1, Jun 1–Aug 1, Oct 1–Nov 30). Submit 8+ weeks before funds are needed. | **Strong.** "Kidney transplant" is a listed BMS area; funds disease awareness/education and patient support | Nonprofits incl. patient advocacy orgs. No general operating, salaries, new orgs, retroactive costs, lobbying. Signed Letter of Agreement; support publicly acknowledged | Online Letter of Request in CyberGrants (new account needed) + BMS program budget form | Researched. Prep a living-donor awareness request for **Jan 4, 2027** |
+| 24 | **The Chatlos Foundation** (Longwood, FL; national) | https://chatlos.org/information-for-applicants/ | Medical grants historically $5K–$15K; first requests typically under $10K. **Request $10,000** | **Open, no deadlines.** ~180-day process | **Good.** Open national funder with a Medical Concerns category | US 501(c)(3), **2+ years old** (IRS letter date). No research/individuals/loans/arts. One grant per 12 months | 3-4 page letter + simple budget + Chatlos form, by US Mail OR Blackbaud portal | **Draft ready:** ops/grants/chatlos-foundation.md [Lauren to confirm IRS letter date] |
+| 25 | **Labcorp Charitable Foundation** | https://www.labcorp.com/about/our-impact/community/apply-funding | Not published | Rolling. Submit 10–12 weeks ahead; large requests reviewed Mar and Sep | Good. "Health and welfare" focus (patient assistance, screenings) | 501(c)(3); priority where Labcorp employees live/work. Salaries generally not funded | Blackbaud GrantsConnect portal (account needed) | Researched (open) |
+| 26 | **TD Charitable Foundation: Regional Grants** (TD Bank) | https://www.td.com/us/en/about-us/funding-opportunities | **Min $5,000**; one grant per 12 months | Portal open; **next deadline Mar 12, 2027** (then May 14, Jul 30) | Good-medium. "Better Health" (health education) area; priority to low/moderate-income communities | 501(c)(3) in a TD market (NY and FL both listed). **Excludes advocacy orgs** — frame as community health education | CyberGrants online form + board list, 990/financials, IRS letter, budgets | Researched. Draft for Mar 12 later |
+| 27 | **Allegany Franciscan Ministries: Tau Grants** | https://www.afmfl.org/mission-inspired-grants/tau | Up to $20,000 over 2 years, unrestricted | Fall 2026 healthcare cycle closed (LOI was Aug 24). Spring 2027 is Economic Mobility (not a fit) | Good if eligible | Budget under $1M; serves Miami-Dade; leadership must include BIPOC, LGBTQ+, disabled or immigrant people; Catholic Social Teaching alignment | LOI in grant portal | Watch [Lauren to confirm leadership eligibility] |
+| 28 | **Sunshine Health (Centene): Community Connections Grants** | https://sunshinehealth.com/supporting-florida-communities/community-connections.html | $2,000 (Level 1); chronic-conditions cycle paid $5,000 | Irregular short windows (Feb 2025 chronic conditions; Aug 2025 Level 1). None posted now | Medium (chronic-conditions cycle) | Florida-based 501(c)(3) | PDF application by email | Watch |
+
+Other leads (not grants): **South Florida Donor Network** (new Miami organ procurement organization since Mar 27, 2026; outreach is a stated priority) = partnership pitch. **NY State Living Donor Support Program** reimburses NY donors up to $14,000 (via the transplant center) = resource to share with NY audience.
+
 ## Not a fit / checked (don't re-research)
 
 | Funder | Link | Why not (as of 2026-11-17) |
@@ -77,3 +91,18 @@ Each checked on the funder's own site on 2026-11-24 unless noted. Nothing submit
 | Publix Super Markets Charities (checked 2026-11-24) | https://publixcharities.org/request-support/ | Focus is youth, education, hunger, homelessness; health not listed. |
 | Jack Chester Foundation (checked 2026-11-24) | https://www.snpo.org/publications/fundingalert_details.php?id=4581 | Focus is Jewish education/community and Israel; health only "in Israel or serving Miami's Jewish community." Not verified on own site. |
 | Jazz Pharmaceuticals Corporate Giving (checked 2026-11-24) | https://www.jazzpharma.com/sites/jazzpharmaceuticals/files/2025-10/Jazz%20Corporate%20Giving%20Applicant%20User%20Guide.pdf | No funding areas or eligibility published; nothing pointing to transplant/kidney. |
+| AstraZeneca US Corporate Contributions (checked 2026-12-01) | https://www.astrazeneca-us.com/sustainability/Request-Support/faqs.html | By invitation only; Community Solutions Challenge has no kidney focus. |
+| Novo Nordisk (checked 2026-12-01) | https://www.novonordisk.com/contact-us/external-support.html | Kidney disease not a therapy area. |
+| CSL Behring LEAD Grants (checked 2026-12-01) | https://csl.com/patients-public-health/patient-support-and-organizations/lead-grants | Only orgs representing plasma/recombinant therapy users. |
+| KidneyX EMPOWER Prize (checked 2026-12-01) | https://www.kidneyx.org/prize-competitions/empower-prize-challenge/ | Perfect topic, but awarded Aug 27, 2026; watch for a new round. |
+| Genentech Corporate Giving (checked 2026-12-01) | https://www.gene.com/grants | No kidney/transplant area. |
+| Cencora Impact Foundation (checked 2026-12-01) | https://www.cencora.com/ | Not accepting new requests. |
+| Vantive (checked 2026-12-01) | https://vantive.com/who-we-are/grants-sponsorships-funding-opportunities | Research and medical education only. |
+| NewYork-Presbyterian Community Fund (checked 2026-12-01) | https://www.nyp.org/news/nyp-announces-applications-are-open-for-the-2026-community-fund | Needs $1M+ operating budget; housing/food focus. |
+| Florida Panthers Foundation (checked 2026-12-01) | https://nhl.com/panthers/info/foundationgrant | Children's health only; closed Mar 2026. |
+| New York Community Trust: Health (checked 2026-12-01) | https://thenytrust.org/grant-funding/health-behavioral-nyc | Health-system/policy work only. |
+| M&T Charitable Foundation (checked 2026-12-01) | https://www.mtb.com/about-us/getting-involved/giving-back/charitable-foundation | Closed Oct 30; health not named. |
+| Cigna Group Foundation (checked 2026-12-01) | https://www.thecignagroup.com/our-impact/esg/healthy-society/community/foundation/ | Targeted RFPs only. |
+| Henry Schein Cares (checked 2026-12-01) | https://www.henryschein.com/apply | Product donations only. |
+| PCORI Engagement Awards (checked 2026-12-01) | https://www.pcori.org/funding-opportunities | Research-engagement capacity, not awareness. |
+| LifeLink Legacy Fund, Tampa (checked 2026-12-01) | (third-party listing only) | Not verified on own site; research/transplant-center grants, no public process. |

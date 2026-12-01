@@ -170,3 +170,12 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail (last 2 days): no new Google Ads / Ad Grants emails. Latest Google message is still Rajani's Nov 27 1:27 PM ET (case 4-0316000041441), already logged. Our reply on that case went out Nov 27 ~6:58 PM ET (msg 1a21f72466b8edcf); no answer from Google yet.
 - Ads UI (684-224-8625): no deactivation banner; "no outstanding account issue". Only a generic "Improve account security" prompt (not acted on). Nov 1–29: 2 impr, 0 clicks, $0 — still no traffic since reactivation.
 - No changes made (only the "morning and night checkup" task edits Ads; Lauren's Nov 27 rules stand).
+
+## 2026-12-01 weekly growth task: NO Ads changes (proposal only)
+- Per CHIEF_OF_STAFF "Claude is the Google Ads expert" rule (Nov 27): only the "morning and night checkup" task edits Ads, and only after Lauren's plain YES. This run did not open or change the Ads account.
+- PROPOSED ad group for the checkup task (needs Lauren's YES), campaign "SOP Grant - Living Kidney Donors" in Save One Person Inc. (684-224-8625):
+  - Name: "Not a Match - Paired Exchange". Final URL: https://www.saveonepersonnow.org/blog/not-a-match-you-can-still-help-paired-kidney-exchange (mission page, live Dec 1).
+  - Phrase-match keywords (none repeat the Myth vs Fact group): "kidney paired donation", "kidney donor chain", "not a kidney match", "incompatible kidney donor", "how does a kidney swap work", "kidney exchange program", "what if i am not a kidney match", "paired donation kidney transplant", "kidney swap chain", "living donor paired exchange".
+  - RSA 1 headlines: Not a Kidney Match? | You Can Still Help | How a Kidney Swap Works | Paired Kidney Exchange | One Gift, Several Lives | Help a Loved One Get a Kidney | Questions to Ask Your Center | Save One Person. Descriptions: "Tested to donate a kidney but not a match? A kidney swap may still help your loved one." / "Plain-language guide to paired kidney exchange and donor chains. Free to read."
+  - RSA 2 headlines: Kidney Swap Explained | Not a Match Is Not the End | Living Donor Paired Exchange | How Donor Chains Work | Free Living Donor Guide | Real Stories, Real Lives | Talk to a Transplant Center | Save One Person. Descriptions: "When Bonnie saw a Save One Alert on PIX11, she joined a kidney swap. Learn how it works." / "Willing to donate but not a match? Learn your options, then ask a transplant center."
+  - Also still pending from Nov 24: "How Living Donation Works" group -> /blog/how-living-kidney-donation-works.
