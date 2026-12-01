@@ -54,7 +54,7 @@ export default async function ShopPage() {
           <div className="section-label section-label-soft">The Save One Person Shop</div>
           <h1 className="display-lg">Shop with <em>Purpose</em></h1>
           <p className="shop-hero-sub">
-            Books, wellness offerings, and ways to give. Every purchase helps us share more stories and save more lives.
+            Books, Go Bless Yourself gifts, and ways to give. All proceeds go to Save One Person, a 501(c)(3) nonprofit, to share patient stories in the media and help people find living donors.
           </p>
           <div className="shop-hero-actions">
             <a href="#donate" className="btn btn-emerald shop-hero-donate">
