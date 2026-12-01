@@ -152,3 +152,6 @@ EVERY post and email below is a DRAFT shown to Lauren first. Nothing is posted o
 - EVERY drama/spot ends with the website address saveonepersonnow.org on screen (Lauren, Nov 25).
 - Billionaire series ("starts Save One stations across the globe"): Fridays, ep 1 Nov 27, ep 2 Dec 4, ep 3 Dec 11, ep 4 Dec 18. Swear word bleeped/masked.
 - At most ~2 posts per account per day (daily Short + one other).
+
+## Newsletter approvals (Lauren, Dec 1 2026)
+- ALWAYS email every Save One Alert / newsletter draft to save1person@aol.com as a full HTML preview (live image URLs) so Lauren can approve it from her inbox, before it is sent. Nothing sends without her OK.
