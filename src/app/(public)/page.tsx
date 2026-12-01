@@ -72,13 +72,16 @@ export default async function HomePage() {
       {/* ── HERO ── */}
       <section id="top" className="hero hero-has-miracle" style={{ padding: 0 }}>
         <div className="hero-miracle">
-          <Image
-            src="/images/miracles-happen.jpg"
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/miracles-happen-1600.webp"
+            srcSet="/images/miracles-happen-800.webp 800w, /images/miracles-happen-1600.webp 1600w"
+            sizes="100vw"
             alt="Miracles happen. Golden angel wings around a glowing heart, two people reaching toward each other beneath it, with TV, radio, newspaper and phone icons sending light to the heart. One story shared, one living donor found, one life saved."
             width={1600}
             height={900}
-            priority
-            sizes="100vw"
+            fetchPriority="high"
+            decoding="async"
             className="hero-miracle-img"
           />
         </div>

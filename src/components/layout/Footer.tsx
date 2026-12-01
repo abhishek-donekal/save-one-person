@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import NewsletterSignup from './NewsletterSignup'
-import { ORG_EIN } from '@/lib/org'
+import { ORG_EIN, ORG_MAILING_ADDRESS } from '@/lib/org'
 
 const DONATE_URL = '/donate'
 
@@ -155,6 +155,7 @@ export default function Footer() {
               All donations are tax-deductible to the extent provided by law.
             </p>
             <p style={{ marginTop: 8, fontSize: 13, color: 'rgba(255,255,255,0.75)', fontWeight: 600 }}>EIN: {ORG_EIN}</p>
+            <p style={{ marginTop: 6, fontSize: 13, color: 'rgba(255,255,255,0.75)' }}>Mailing address: Save One Person, {ORG_MAILING_ADDRESS}</p>
           </div>
         </div>
       </div>
@@ -162,7 +163,7 @@ export default function Footer() {
       {/* Copyright bar */}
       <div className="footer-copyright">
         <span>© {new Date().getFullYear()} Save One Person</span>
-        <span>501(c)(3) — Tax-Deductible Donations · EIN {ORG_EIN}</span>
+        <span>501(c)(3) — Tax-Deductible Donations · EIN {ORG_EIN} · {ORG_MAILING_ADDRESS}</span>
       </div>
     </footer>
   )
