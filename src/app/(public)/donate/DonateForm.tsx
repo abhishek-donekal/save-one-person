@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { donationCheckoutUrl, DONATION_STEP } from '@/lib/shop/checkout'
 import { ANY_AMOUNT_DONATION_URL } from '@/lib/shop/kitProducts'
 
@@ -19,6 +19,15 @@ export default function DonateForm({ ein }: { pgfUrl?: string; ein?: string }) {
   const [selectedAmount, setSelectedAmount] = useState<number>(100)
   const [customAmount, setCustomAmount] = useState<string>('')
   const [honoree, setHonoree] = useState<string>('')
+
+  // Amount buttons elsewhere on the site link here as /donate?amount=50,
+  // so every donation starts on this dedicated donation page.
+  useEffect(() => {
+    const a = Number(new URLSearchParams(window.location.search).get('amount'))
+    if (!a || a < 1 || a >= 1_000_000) return
+    if ((PRESET_AMOUNTS as readonly number[]).includes(a)) setSelectedAmount(a)
+    else setCustomAmount(String(a))
+  }, [])
 
   const rawAmount = customAmount ? Number(customAmount.replace(/[^0-9.]/g, '')) : selectedAmount
   const isValidAmount = rawAmount >= 1 && rawAmount < 1_000_000

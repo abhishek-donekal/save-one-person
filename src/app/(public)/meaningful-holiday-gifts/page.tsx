@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getAllProducts, productMinPrice, productCompareAt } from '@/lib/shop/queries'
-import { donationCheckoutUrl } from '@/lib/shop/checkout'
 import { ORG_EIN } from '@/lib/org'
 import ProductCard from '@/components/shop/ProductCard'
 import BuyTeeButton from '@/components/shop/BuyTeeButton'
@@ -192,7 +191,7 @@ export default async function MeaningfulGiftsPage() {
                 Give a tax-deductible gift in their honor. It helps share a patient&rsquo;s story with someone who could save their life. Save One Person is a 501(c)(3) nonprofit &middot; EIN {ORG_EIN}.
               </p>
             </div>
-            <a href={donationCheckoutUrl(50) ?? '/donate'} className="btn btn-emerald give-band-btn">Give in their honor</a>
+            <a href="/donate?amount=50" className="btn btn-emerald give-band-btn">Give in their honor</a>
           </section>
 
           <section aria-labelledby="faq-h" style={{ margin: '64px auto 0', maxWidth: 760 }}>

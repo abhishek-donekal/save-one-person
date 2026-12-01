@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getAllProducts, productMinPrice, productCompareAt } from '@/lib/shop/queries'
-import { donationCheckoutUrl } from '@/lib/shop/checkout'
 import { MONTHLY_GIFTS, MIRACLE_EBOOK_URL, DONOR_KIT_URL, WORKBOOK_URL, AMAZON_BOOKS } from '@/lib/shop/kitProducts'
 import { ORG_EIN } from '@/lib/org'
 import ProductCard from '@/components/shop/ProductCard'
@@ -87,7 +86,7 @@ export default async function ShopPage() {
               <div className="give-panel-h">Choose an amount</div>
               <div className="give-amounts">
                 {GIFTS.map((g) => (
-                  <a key={g.amount} href={donationCheckoutUrl(g.amount) ?? '/donate'} className={g.amount === 100 ? 'give-amt give-amt-pop' : 'give-amt'}>
+                  <a key={g.amount} href={`/donate?amount=${g.amount}`} className={g.amount === 100 ? 'give-amt give-amt-pop' : 'give-amt'}>
                     {g.amount === 100 && <span className="give-badge">Most popular</span>}
                     <span className="give-amt-n">${g.amount.toLocaleString()}</span>
                     <span className="give-amt-d">{g.impact}</span>

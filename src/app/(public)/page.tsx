@@ -7,7 +7,6 @@ import GivingTuesdayBanner from '@/components/ui/GivingTuesdayBanner'
 import SaveOneAlertSignup from '@/components/ui/SaveOneAlertSignup'
 import { createClient } from '@/lib/supabase/server'
 import { FEATURED_REQUESTS } from '@/lib/featuredRequests'
-import { donationCheckoutUrl } from '@/lib/shop/checkout'
 import { ORG_EIN } from '@/lib/org'
 import { liveImage } from '@/lib/imageFocus'
 
@@ -415,7 +414,7 @@ export default async function HomePage() {
                 <p>Every contribution funds storytelling, technology, and outreach that connects people in need of living donors and bone marrow matches with those who can help them.</p>
                 <div className="quick-gifts" role="group" aria-label="Quick donation amounts">
                   {[25, 50, 100, 250].map((amt) => (
-                    <a key={amt} href={donationCheckoutUrl(amt) ?? DONATE_URL}>${amt}</a>
+                    <a key={amt} href={`${DONATE_URL}?amount=${amt}`}>${amt}</a>
                   ))}
                 </div>
                 <a href={DONATE_URL} className="btn btn-emerald" style={{ padding: '16px 32px', fontSize: 14 }}>Other Amount</a>
