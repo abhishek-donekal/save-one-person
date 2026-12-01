@@ -37,7 +37,8 @@ const ITEMS: { myth: string; fact: React.ReactNode }[] = [
         Through <strong>paired kidney exchange</strong> (a “kidney swap”), you can donate to a patient who matches you,
         and in return your loved one receives a kidney from a donor who matches them. When Bonnie saw a Save One Alert
         on PIX11 and entered a kidney swap program,{' '}
-        <Link href="/success-stories/bonnie-watches-save-one-alert-on-pix11-and-enters-kidney-swap-program-8-lives-saved" style={link}>8 lives were saved</Link>.
+        <Link href="/success-stories/bonnie-watches-save-one-alert-on-pix11-and-enters-kidney-swap-program-8-lives-saved" style={link}>8 lives were saved</Link>.{' '}
+        <Link href="/blog/not-a-match-you-can-still-help-paired-kidney-exchange" style={link}>See how a kidney swap works</Link>.
       </>
     ),
   },

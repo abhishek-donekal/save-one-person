@@ -50,6 +50,7 @@ export default function Footer() {
               { href: '/partners', label: 'Partners' },
               { href: '/blog', label: 'Blog' },
               { href: '/living-kidney-donation-myths-facts', label: 'Myth vs Fact: Kidney Donation' },
+              { href: '/how-to-share-a-story', label: 'How to Share a Story' },
               { href: '/faq', label: 'FAQ' },
               { href: '/miracle-course', label: 'Online Course: How to Create a Miracle' },
               { href: '/shop', label: 'Shop' },

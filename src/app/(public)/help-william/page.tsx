@@ -97,6 +97,7 @@ export default function HelpWilliamPage() {
                   <a className="btn btn-outline-dark" href={`https://twitter.com/intent/tweet?text=${SHARE_TEXT}&url=${SHARE_URL}`} target="_blank" rel="noopener noreferrer">Share on X</a>
                   <a className="btn btn-outline-dark" href={`mailto:?subject=${encodeURIComponent('Please help William')}&body=${SHARE_TEXT}%20${SHARE_URL}`}>Email a Friend</a>
                   <Link className="btn btn-outline-dark" href="/ready-to-help">Not a Match? Join the Ready to Help List</Link>
+                  <Link className="btn btn-outline-dark" href="/how-to-share-a-story#william">Ready-to-Copy Posts for William</Link>
                 </div>
               </div>
             </div>

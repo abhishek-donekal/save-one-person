@@ -29,6 +29,90 @@ export interface StaticBlogPost {
 
 export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
   {
+    id: 'static-2026-12-01-not-a-match-paired-exchange',
+    slug: 'not-a-match-you-can-still-help-paired-kidney-exchange',
+    title: 'Not a Match? You Can Still Help Someone Get a Kidney: How Paired Exchange Works',
+    seo_title: 'Not a Kidney Match? How Paired Exchange Still Helps',
+    seo_description:
+      'Tested to donate a kidney but not a match? Through paired kidney exchange (a kidney swap), you can still help your loved one get a transplant. Here is how it works.',
+    excerpt:
+      'Being “not a match” is not the end of the story. Through a kidney swap, a willing donor who doesn’t match can still help the person they love get a kidney, and sometimes save several lives at once.',
+    featured_image_url: 'https://www.saveonepersonnow.org/images/miracles-happen.jpg',
+    image_alt: 'Two people joined by a glowing heart with wings: one willing donor can start a chain of transplants',
+    author: 'Save One Person',
+    category: 'Living Donation',
+    published_at: '2026-12-01T12:00:00-05:00',
+    tags: ['Paired kidney exchange', 'Kidney swap', 'Living kidney donation', 'Not a match', 'Donor chain'],
+    share_text: 'Not a match for someone who needs a kidney? You can still help. Here is how a kidney swap works:',
+    show_donate: true,
+    related: [
+      { href: '/become-a-donor', label: 'Join our living kidney donor list' },
+      { href: '/ready-to-help', label: 'Not a match? Join the Ready to Help list' },
+      { href: '/blog/how-living-kidney-donation-works', label: 'How living kidney donation works, step by step' },
+      { href: '/living-kidney-donation-myths-facts', label: 'Myth vs Fact: Living Kidney Donation' },
+      { href: '/how-to-share-a-story', label: 'How to share someone’s story (ready-to-copy posts)' },
+    ],
+    content: `Thirteen-year-old [Gavin Durham](/urgent-requests/gavin-durham) of Randleman, North Carolina needs a kidney transplant. His parents and his aunt were tested to donate. None of them was a match.
+
+Families hear those words, "not a match," every day, and it can feel like a door slamming shut. But for many families it isn't the end of the story. It is the moment to ask a transplant center about **paired kidney exchange**.
+
+## What "not a match" means
+
+To donate a kidney directly to someone, your blood type and tissue type have to be compatible with theirs. A loving, healthy, willing donor can still be the wrong match for the person they want to help. That has nothing to do with how much you love them. It is just biology.
+
+For a long time that was where things stopped. Paired exchange changed that.
+
+## How a kidney swap works
+
+Imagine two families:
+
+- **Family A:** Maria needs a kidney. Her brother wants to donate, but he isn't a match for her.
+- **Family B:** James needs a kidney. His wife wants to donate, but she isn't a match for him.
+
+Now imagine Maria's brother is a match for James, and James's wife is a match for Maria. Through paired exchange, the two donors simply **swap**. Maria's brother gives to James, James's wife gives to Maria, and both patients get a transplant.
+
+Each donor still gives a kidney, and each person they love still gets one. It just comes from someone else.
+
+## Chains: when one gift saves several lives
+
+Sometimes a chain begins with a person who wants to donate to anyone who needs a kidney. Their kidney goes to a patient whose own willing donor wasn't a match. That donor then gives to the next patient, whose donor gives to the next, and so on. One act of kindness can turn into several transplants.
+
+That's exactly what happened when **Bonnie LaRossa** saw a Save One Alert on PIX11. She chose to donate a kidney through a swap program, and we later learned that her act of heroism helped save [up to eight lives](/success-stories/bonnie-watches-save-one-alert-on-pix11-and-enters-kidney-swap-program-8-lives-saved).
+
+Bonnie didn't know any of those people when she turned on the TV. One story reached one person, and that person started a chain.
+
+## Who can take part
+
+Paired exchange runs through transplant centers. Many centers in the U.S. take part, often through national programs that search for matches across many hospitals. Every center has its own rules, so the first step is always the same: **talk to the patient's transplant center** and ask whether paired exchange is an option.
+
+Just like any living donor, a donor in a swap goes through a full medical evaluation first, and can stop at any time. In most cases the donor's medical costs are covered by the recipient's insurance. The transplant center's financial coordinator can explain exactly what is covered. You can read the whole process, step by step, in [How Living Kidney Donation Works](/blog/how-living-kidney-donation-works).
+
+Remember: buying or selling organs is illegal. A kidney swap is a gift for a gift, never a payment.
+
+## Questions to ask a transplant center
+
+If you or someone you love was told "not a match," write these down for the next call:
+
+- Do you take part in paired kidney exchange?
+- Can I enter a swap on behalf of the person I want to help?
+- How long does a search for a swap usually take at your center?
+- What does the donor evaluation involve, and who pays for it?
+
+## If you're not a match for anyone you know
+
+You can still help. Some people who were tested for a friend, a neighbor or a stranger on TV aren't a match, but are still ready to give. Join our [Ready to Help list](/ready-to-help) and we'll reach out when the next patient needs a living donor. Or join our [living kidney donor list](/become-a-donor). Signing up never commits you.
+
+## Who is waiting right now
+
+Three-year-old [William Fritts](/help-william) needs a living kidney donor with type O blood. [Gavin Durham](/urgent-requests/gavin-durham), 13, needs a living kidney donor who is 18 or older with blood type B or O; his transplant team is at Duke Health, and his page links to Duke's free, confidential screening form.
+
+Even if you aren't their match, your willingness matters. And sharing their stories could reach the person who is.
+
+At Save One Person, we believe no one should die because their story wasn't told.
+
+This article is for general information and is not medical advice. Every transplant center has its own rules, so always talk with a transplant center about your situation.`,
+  },
+  {
     id: 'static-2026-11-25-how-to-pray-for-a-miracle',
     slug: 'how-to-pray-for-a-miracle',
     title: 'How to Pray for a Miracle: 5 Simple Steps From Someone Who Has Seen Them Happen',
@@ -200,7 +284,7 @@ Then a selection committee reviews everything and decides whether donating is sa
 
 Many willing donors learn they are not a match for the person they wanted to help. That is not the end of the story. Through **paired kidney exchange**, you donate to a stranger who matches you, and a donor who matches your loved one gives to them. These swaps can form chains that save several lives.
 
-When Bonnie LaRossa saw a Save One Alert on PIX11, she entered a kidney swap program, and [8 lives were saved](/success-stories/bonnie-watches-save-one-alert-on-pix11-and-enters-kidney-swap-program-8-lives-saved).
+When Bonnie LaRossa saw a Save One Alert on PIX11, she entered a kidney swap program, and [8 lives were saved](/success-stories/bonnie-watches-save-one-alert-on-pix11-and-enters-kidney-swap-program-8-lives-saved). Read more in [Not a Match? You Can Still Help](/blog/not-a-match-you-can-still-help-paired-kidney-exchange).
 
 ## Step 4: The surgery
 
@@ -380,7 +464,7 @@ If that sounds like you, you can ask about match testing by emailing William's l
 
 Not type O? Don't rule yourself out. Through **paired kidney exchange**, a donor who isn't a match for William can still help him get a kidney. You give a kidney to a patient who matches you, and in return a donor who matches William gives to him. Ask the transplant team about paired exchange when you reach out.
 
-Paired exchange can create a chain of transplants. When Bonnie LaRossa saw a Save One Alert on PIX11, she entered a kidney swap program, and [8 lives were saved](/success-stories/bonnie-watches-save-one-alert-on-pix11-and-enters-kidney-swap-program-8-lives-saved).
+Paired exchange can create a chain of transplants. When Bonnie LaRossa saw a Save One Alert on PIX11, she entered a kidney swap program, and [8 lives were saved](/success-stories/bonnie-watches-save-one-alert-on-pix11-and-enters-kidney-swap-program-8-lives-saved). Here is [how a kidney swap works](/blog/not-a-match-you-can-still-help-paired-kidney-exchange).
 
 ## A share can be the miracle
 

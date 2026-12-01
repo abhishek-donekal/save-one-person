@@ -49,7 +49,7 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
     q: 'Do I have to be a family member or a perfect match to donate a kidney?',
     a: (
       <>
-        No. Friends and even strangers can be living donors, and through paired kidney exchange you can help someone get a kidney even if you are not their match. Read our <Link href="/living-kidney-donation-myths-facts" style={{ color: 'var(--emerald)', fontWeight: 600 }}>Myth vs Fact: Living Kidney Donation</Link> page to learn more.
+        No. Friends and even strangers can be living donors, and through paired kidney exchange you can help someone get a kidney even if you are not their match. Read our <Link href="/living-kidney-donation-myths-facts" style={{ color: 'var(--emerald)', fontWeight: 600 }}>Myth vs Fact: Living Kidney Donation</Link> page, or see <Link href="/blog/not-a-match-you-can-still-help-paired-kidney-exchange" style={{ color: 'var(--emerald)', fontWeight: 600 }}>how a kidney swap works</Link>.
       </>
     ),
   },
@@ -117,7 +117,7 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
     q: 'How can I help if I can’t donate an organ?',
     a: (
       <>
-        There are many ways to save a life. Share urgent stories on social media, make a tax-deductible <Link href="/donate" style={{ color: 'var(--emerald)', fontWeight: 600 }}>donation</Link>, introduce us to someone in media or healthcare, or simply spread awareness. One share can reach the person who becomes a match.
+        There are many ways to save a life. Share urgent stories on social media (our <Link href="/how-to-share-a-story" style={{ color: 'var(--emerald)', fontWeight: 600 }}>How to Share a Story</Link> page has ready-to-copy posts), make a tax-deductible <Link href="/donate" style={{ color: 'var(--emerald)', fontWeight: 600 }}>donation</Link>, introduce us to someone in media or healthcare, or simply spread awareness. One share can reach the person who becomes a match.
       </>
     ),
   },
@@ -136,6 +136,11 @@ export default function FaqPage() {
           <p style={{ marginTop: 16, fontSize: 16 }}>
             <Link href="/living-kidney-donation-myths-facts" style={{ color: 'var(--emerald-soft)', fontWeight: 600, textDecoration: 'underline' }}>
               New: Myth vs Fact about living kidney donation →
+            </Link>
+          </p>
+          <p style={{ marginTop: 8, fontSize: 16 }}>
+            <Link href="/how-to-share-a-story" style={{ color: 'var(--emerald-soft)', fontWeight: 600, textDecoration: 'underline' }}>
+              New: How to share someone’s story (ready-to-copy posts) →
             </Link>
           </p>
         </div>

@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import SubmitForm from './SubmitForm'
 
 export const metadata: Metadata = {
-  title: 'Submit an Urgent Need',
-  description: 'Post a request on Save One Person to reach donors, media, and the public who can help save a life.',
+  title: 'Post an Urgent Need: Help Someone Find a Living Donor',
+  description: 'Does someone you love need a living kidney or liver donor, or a bone marrow match? Share their story with Save One Person so it can reach donors, the media and people ready to help.',
 }
 
 export default function SubmitUrgentPage() {

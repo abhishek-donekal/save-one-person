@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'The Future of Organ Donation',
+  title: 'The Future of Organ Donation: Lab-Grown, 3D-Printed & Pig Organs',
   description: 'Where organ donation is heading: 3D-printed organs, lab-grown tissue, stem-cell organs, artificial organs, xenotransplantation, and emerging tech that could shrink transplant waiting lists.',
 }
 

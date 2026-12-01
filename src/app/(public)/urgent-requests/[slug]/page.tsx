@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const data = dbData ?? getFeaturedRequest(slug)
 
   return {
-    title: seoTitle(data?.title, 'Urgent Request'),
+    title: seoTitle(patientTitle(data?.title, data?.patient_name), 'Urgent Request'),
     description: data ? `${data.patient_name} needs help: ${data.medical_condition}. Read their story, see if you could be a living donor, and share it. One share could reach the person who saves a life.` : undefined,
     alternates: { canonical: `https://www.saveonepersonnow.org/urgent-requests/${slug}` },
     openGraph: data ? {
@@ -37,6 +37,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 const DONATE_URL = '/donate'
+
+// Long headlines get cut mid-phrase in Google ("...Needs a Living"). For those, use
+// "<Patient name> Needs a Living Kidney Donor" built from the headline itself.
+function patientTitle(title?: string | null, name?: string | null) {
+  if (!title || title.length <= 55 || !name) return title
+  const m = title.match(/\bNeeds?\b.*$/i)
+  if (!m || name.length > 30) return title
+  return `${name} ${m[0].replace(/^need\b/i, 'Needs')}`
+}
 
 export default async function UrgentRequestPage({ params }: Props) {
   const { slug } = await params
@@ -52,8 +61,6 @@ export default async function UrgentRequestPage({ params }: Props) {
   if (!req || !req.published || req.submission_status === 'pending') notFound()
 
   const paragraphs = req.story_text.split('\n\n').filter(Boolean)
-  // Lauren: William's ask is a living donor, never money.
-  const noMoneyAsk = /william fritts/i.test(req.patient_name || '') || slug.includes('william')
   const pct = req.donation_goal && req.donation_goal > 0
     ? Math.min(100, Math.round((req.donation_raised / req.donation_goal) * 100))
     : 0
@@ -194,11 +201,11 @@ export default async function UrgentRequestPage({ params }: Props) {
           <div style={{ marginTop: 64, padding: 40, background: 'var(--grad-navy)', borderRadius: 'var(--r-3xl)', color: 'white', textAlign: 'center' }}>
             <div className="section-label section-label-soft">Take Action</div>
             <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: 32, marginTop: 12, marginBottom: 16 }}>Help {req.patient_name} Today</h2>
-            <p style={{ fontSize: 16, color: 'rgba(255,255,255,0.75)', marginBottom: 32 }}>{noMoneyAsk ? 'Share this story, ask about becoming a living donor, or reach out to Lauren to discuss how you can help directly.' : 'Share this story, make a donation, or reach out to Lauren to discuss how you can help directly.'}</p>
+            <p style={{ fontSize: 16, color: 'rgba(255,255,255,0.75)', marginBottom: 32 }}>{/* Lauren: never use a patient to ask for money (William, Gavin, everyone). The ask is a living donor. */}
+              Share this story, ask about becoming a living donor, or reach out to Lauren to discuss how you can help directly.</p>
             <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-              {noMoneyAsk
-                ? <Link href="/become-a-donor" className="btn btn-emerald" style={{ padding: '14px 28px' }}>Become a Living Donor</Link>
-                : <a href={DONATE_URL} className="btn btn-emerald" style={{ padding: '14px 28px' }}>Donate Now</a>}
+              <Link href="/become-a-donor" className="btn btn-emerald" style={{ padding: '14px 28px' }}>Become a Living Donor</Link>
+              <Link href="/how-to-share-a-story" className="btn btn-ghost" style={{ padding: '14px 28px' }}>How to Share a Story</Link>
               <a href="mailto:Save1Person@aol.com" className="btn btn-ghost" style={{ padding: '14px 28px' }}>Contact Lauren</a>
             </div>
           </div>

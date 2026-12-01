@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import MediaAlertsForm from './MediaAlertsForm'
 
 export const metadata: Metadata = {
-  title: 'Save One Alerts for TV, Radio, Podcasts & Press',
-  description: 'Journalists, producers and media outlets: sign up to receive Save One Alerts with urgent patient stories who need a living donor.',
+  title: 'Media Alerts: Living Donor Stories for TV, Radio & Press',
+  description: 'Producers, reporters and podcast hosts: get Save One Alerts about real patients who urgently need a living organ donor. Save One Person stories have aired on PIX11, NY1, FOX 5 and 1010 WINS.',
   alternates: { canonical: '/media-alerts' },
 }
 
