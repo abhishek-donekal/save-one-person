@@ -194,9 +194,9 @@ export default async function ShopPage() {
               <a key={g.name} href={`#${g.name.toLowerCase().replace(/[^a-z]+/g, '-')}`}>{g.name}</a>
             ))}
           </nav>
-          {grouped.filter((g) => g.name !== 'Wear & Gifts').map((g) => (
+          {grouped.filter((g) => g.name !== 'Wear & Gifts').map((g, i, arr) => (
             <div key={g.name}>
-            {g.name === 'Healing & Wellness' && (
+            {i === Math.max(0, arr.findIndex((x) => x.name !== 'Give')) && (
               <div style={{ margin: '0 0 56px' }}>
           {/* Monthly giving + honor cards */}
             <section aria-labelledby="more-give-h" style={{ maxWidth: 980, margin: '0 auto 48px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 20 }}>
