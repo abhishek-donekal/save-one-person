@@ -56,6 +56,7 @@ const nextConfig: NextConfig = {
         destination: "https://goblessyourself.org/",
         permanent: false,
       },
+      { source: "/walker", destination: "/urgent-requests/walker-danek", permanent: false },
       { source: "/gavin", destination: "/urgent-requests/gavin-durham", permanent: false },
       { source: "/karen", destination: "/urgent-requests/karen-zabriskie", permanent: false },
       // ---- Static WordPress pages -> new IA ----
