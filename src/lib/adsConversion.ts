@@ -12,6 +12,9 @@ export function trackFormConversion(form: string) {
     const gtag = (window as unknown as { gtag?: Gtag }).gtag
     if (typeof gtag === 'function') {
       gtag('event', 'conversion', { send_to: SEND_TO, event_label: form })
+      // Google Analytics (G-8W5DN2825L): one "generate_lead" event per successful form,
+      // marked as a key event in Analytics. form_name says which form it was.
+      gtag('event', 'generate_lead', { form_name: form })
     }
   } catch {
     // Never let tracking break a form.

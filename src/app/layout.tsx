@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Inter, Fraunces } from 'next/font/google'
 import './globals.css'
 import Script from 'next/script'
+import { DONATION_VARIANTS } from '@/lib/shop/checkout'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -88,7 +89,18 @@ export default function RootLayout({
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-8W5DN2825L');
-gtag('config', 'AW-599305263');`}
+gtag('config', 'AW-599305263');
+document.addEventListener('click', function (e) {
+  try {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var h = a.href || '';
+    var ids = ${JSON.stringify(DONATION_VARIANTS.map((v) => String(v.shopifyId)))};
+    var isDonation = h.indexOf('kit.com/products/donate-any-amount') !== -1 ||
+      (h.indexOf('save-one-person.myshopify.com/cart/') !== -1 && ids.some(function (id) { return h.indexOf(id + ':') !== -1; }));
+    if (isDonation) gtag('event', 'donate_click', { link_url: h, transport_type: 'beacon' });
+  } catch (err) {}
+}, true);`}
         </Script>
       </body>
     </html>
