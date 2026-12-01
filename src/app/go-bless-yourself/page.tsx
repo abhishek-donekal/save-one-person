@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { STATIC_PRODUCTS } from '@/lib/shop/staticProducts'
 import { ORG_EIN } from '@/lib/org'
+import { getWellnessProducts } from '@/lib/shop/queries'
 import GbyShop from './GbyShop'
 import './gby.css'
 
@@ -27,7 +28,10 @@ function Heart({ size = 28 }: { size?: number }) {
   )
 }
 
-export default function GoBlessYourselfPage() {
+export const revalidate = 300
+
+export default async function GoBlessYourselfPage() {
+  const wellness = await getWellnessProducts()
   return (
     <div className="gby">
       <header className="gby-top">
@@ -52,6 +56,14 @@ export default function GoBlessYourselfPage() {
         <GbyShop products={STATIC_PRODUCTS} />
         <p className="gby-note">Each piece is printed just for you when you order. Secure checkout.</p>
       </section>
+
+      {wellness.length > 0 && (
+        <section id="wellness" className="gby-shop">
+          <h2>Wellness</h2>
+          <p className="gby-sub">Healing, nutrition and wellness picks from Lauren. Secure checkout.</p>
+          <GbyShop products={wellness} />
+        </section>
+      )}
 
       <section className="gby-mission">
         <h2>Every purchase helps save a life</h2>

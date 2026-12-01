@@ -45,8 +45,26 @@ const REMOVED_HANDLES = [
   'long-term-health-insurance',
   'ann-wigmore-health-institute-discount-code',
 ]
+
+/**
+ * Wellness products and services moved off saveonepersonnow.org to goblessyourself.org
+ * (Nov 30, 2026, Lauren) so the nonprofit site meets Google Ad Grants' commercial-activity
+ * rule. They stay in Shopify and are sold from the Go Bless Yourself page.
+ */
+export const WELLNESS_HANDLES = [
+  'organic-makeup',
+  'organic-anti-aging-supplements',
+  'wellness-weight-loss-perfect-together-embracing-balanced-portions-healthy-habits-nutrition',
+  'mark-jenkins',
+  'sara-yardeni',
+  'nutritious-and-delicious-gummies',
+  'experience-the-power-of-30-fruits-veggies-and-omegas-your-daily-boost-in-four-easy-bottles',
+  'nutrition-counseling-with-our-in-house-rdn-doctor',
+  'theta-healing-30-minute-session',
+]
+
 export function isRemoved(p: Pick<ShopProduct, 'title' | 'handle'>): boolean {
-  return REMOVED_HANDLES.includes(p.handle) || /superhero|publiciz|year journey/i.test(p.title)
+  return REMOVED_HANDLES.includes(p.handle) || WELLNESS_HANDLES.includes(p.handle) || /superhero|publiciz|year journey/i.test(p.title)
 }
 
 /** Books get their whole cover shown instead of a cropped square. */

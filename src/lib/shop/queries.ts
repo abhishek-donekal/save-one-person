@@ -1,7 +1,7 @@
 import { createClient } from '@/lib/supabase/server'
 import type { ShopProduct } from './types'
 import { STATIC_PRODUCTS } from './staticProducts'
-import { renameTitle, isRemoved } from './organize'
+import { renameTitle, isRemoved, WELLNESS_HANDLES } from './organize'
 
 const PRODUCT_SELECT = `
   id, handle, title, body_html, description_text, vendor, product_type, tags, options,
@@ -49,6 +49,22 @@ export async function getProductByHandle(handle: string): Promise<ShopProduct | 
   if (!data) return null
   const p = normalize([data])[0]
   return isRemoved(p) ? null : p
+}
+
+/** Wellness products sold on goblessyourself.org (kept off the nonprofit site). */
+export async function getWellnessProducts(): Promise<ShopProduct[]> {
+  try {
+    const supabase = await createClient()
+    const { data } = await supabase
+      .from('shop_products')
+      .select(PRODUCT_SELECT)
+      .in('handle', WELLNESS_HANDLES)
+      .eq('published', true)
+      .order('position', { ascending: true })
+    return normalize(data || []).filter((p) => p.variants.some((v) => v.shopify_id))
+  } catch {
+    return []
+  }
 }
 
 export async function getFeaturedProducts(): Promise<ShopProduct[]> {

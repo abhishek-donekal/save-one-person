@@ -54,7 +54,7 @@ export default async function ShopPage() {
           <div className="section-label section-label-soft">The Save One Person Shop</div>
           <h1 className="display-lg">Shop with <em>Purpose</em></h1>
           <p className="shop-hero-sub">
-            Books, wellness offerings, and ways to give. Every purchase helps us share more stories and save more lives.
+            Books, Go Bless Yourself gifts, and ways to give. All proceeds go to Save One Person, a 501(c)(3) nonprofit, to share patient stories in the media and help people find living donors.
           </p>
           <div className="shop-hero-actions">
             <a href="#donate" className="btn btn-emerald shop-hero-donate">
@@ -194,9 +194,9 @@ export default async function ShopPage() {
               <a key={g.name} href={`#${g.name.toLowerCase().replace(/[^a-z]+/g, '-')}`}>{g.name}</a>
             ))}
           </nav>
-          {grouped.filter((g) => g.name !== 'Wear & Gifts').map((g) => (
+          {grouped.filter((g) => g.name !== 'Wear & Gifts').map((g, i, arr) => (
             <div key={g.name}>
-            {g.name === 'Healing & Wellness' && (
+            {i === Math.max(0, arr.findIndex((x) => x.name !== 'Give')) && (
               <div style={{ margin: '0 0 56px' }}>
           {/* Monthly giving + honor cards */}
             <section aria-labelledby="more-give-h" style={{ maxWidth: 980, margin: '0 auto 48px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 20 }}>
