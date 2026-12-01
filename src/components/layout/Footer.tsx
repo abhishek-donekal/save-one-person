@@ -155,7 +155,7 @@ export default function Footer() {
               All donations are tax-deductible to the extent provided by law.
             </p>
             <p style={{ marginTop: 8, fontSize: 13, color: 'rgba(255,255,255,0.75)', fontWeight: 600 }}>EIN: {ORG_EIN}</p>
-            <p style={{ marginTop: 6, fontSize: 13, color: 'rgba(255,255,255,0.75)' }}>Mailing address: Save One Person, {ORG_MAILING_ADDRESS}</p>
+            <p style={{ marginTop: 6, fontSize: 13, color: 'rgba(255,255,255,0.75)' }}>Save One Person · {ORG_MAILING_ADDRESS}</p>
           </div>
         </div>
       </div>
