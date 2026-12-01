@@ -10,6 +10,7 @@ export default function AdminLoginPage() {
   const [password, setPassword] = useState('')
   const [error, setError] = useState<string | null>(null)
   const [loading, setLoading] = useState(false)
+  const [notice, setNotice] = useState<string | null>(null)
   const router = useRouter()
 
   async function handleSubmit(e: React.FormEvent) {
@@ -25,6 +26,21 @@ export default function AdminLoginPage() {
     }
     router.push('/admin')
     router.refresh()
+  }
+
+  async function handleForgot() {
+    setError(null)
+    setNotice(null)
+    if (!email) {
+      setError('Type your email address above first, then click "Forgot password?" again.')
+      return
+    }
+    const supabase = createClient()
+    await supabase.auth.resetPasswordForEmail(email, {
+      redirectTo: `${window.location.origin}/admin/login/reset`,
+    })
+    // Same message either way, so the page never reveals which emails have an admin account.
+    setNotice('If that email has an admin account, a link to set a new password is on its way. Check your inbox (and spam).')
   }
 
   return (
@@ -69,6 +85,11 @@ export default function AdminLoginPage() {
                 autoComplete="current-password"
               />
             </div>
+            {notice && (
+              <div style={{ background: '#ecfdf5', border: '1px solid #6ee7b7', borderRadius: 'var(--r-xl)', padding: '12px 16px', fontSize: 14, color: '#065f46' }}>
+                {notice}
+              </div>
+            )}
             {error && (
               <div style={{ background: '#fee2e2', border: '1px solid #fca5a5', borderRadius: 'var(--r-xl)', padding: '12px 16px', fontSize: 14, color: '#991b1b' }}>
                 {error}
@@ -81,6 +102,13 @@ export default function AdminLoginPage() {
               style={{ justifyContent: 'center', padding: '14px 24px', fontSize: 14, opacity: loading ? 0.7 : 1 }}
             >
               {loading ? 'Signing in…' : 'Sign In to Admin'}
+            </button>
+            <button
+              type="button"
+              onClick={handleForgot}
+              style={{ background: 'none', border: 'none', color: 'var(--emerald)', fontSize: 14, fontWeight: 600, cursor: 'pointer', padding: 0 }}
+            >
+              Forgot password?
             </button>
           </form>
         </div>
