@@ -48,6 +48,14 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Go Bless Yourself (with its wellness products) lives only on goblessyourself.org,
+      // never on the Ad Grants domain.
+      {
+        source: "/go-bless-yourself",
+        has: [{ type: "host" as const, value: "(www\\.)?saveonepersonnow\\.org" }],
+        destination: "https://goblessyourself.org/",
+        permanent: false,
+      },
       { source: "/gavin", destination: "/urgent-requests/gavin-durham", permanent: false },
       { source: "/karen", destination: "/urgent-requests/karen-zabriskie", permanent: false },
       // ---- Static WordPress pages -> new IA ----
