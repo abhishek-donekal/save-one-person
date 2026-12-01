@@ -175,3 +175,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail (last 2 days): no new Google Ads / Ad Grants emails. Rajani's case 4-0316000041441 still has no reply since our Nov 27 message.
 - Ads UI (684-224-8625): no deactivation banner; only the generic "Improve account security" prompt (not acted on). Nov 1–30: 2 impr, 0 clicks, $0 — still no traffic since reactivation.
 - No changes made (only the "morning and night checkup" task edits Ads; Lauren's Nov 27 rules stand).
+
+## 2026-12-01 daily check (scheduled run)
+- Gmail: NEW Nov 30 2:51 PM ET from Rajani (googlegrants-support@google.com, case 4-0316000041441, thread 1a21459e9e899206, msg 1a22e02fac6d1bc1): says Ad Grants account 684-224-8625 is STILL "deactivated for Website Policy"; "We cannot approve ... saveonepersonnow.org"; asks us to either make the domain compliant / submit an additional-domain request (support.google.com/nonprofits/contact/grants_v) and reply, or remove all ads pointing to saveonepersonnow.org. Conflicts with Taqdees' Nov 27 "fully compliant" on case 7-9611000041369.
+- Ads UI (684-224-8625): no deactivation banner; notifications still "Your account is unsuspended". Last 7 days (Nov 24–30): 0 clicks, 0 impressions, $0.
+- No Ads changes made. Reply to Rajani DRAFTED in Gmail (draft r-6286568666608757593): cites the Nov 27 "fully compliant" case, explains saveonepersonnow.org replaced saveoneperson.org, asks Google to approve the domain or name exactly what's wrong, offers to file the additional-domain form. Not sent; waiting on Lauren's OK.
