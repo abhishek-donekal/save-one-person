@@ -55,7 +55,8 @@ Miami Shores Presbyterian, Perrine SDA (health ministry), First Baptist Fort Lau
 | 2026-11-24 | public/social/tee-videos/2026-11-24.mp4 (22s, 9:16, vid12.py/sfx12.py, Thanksgiving donate banner whole time) | laundromat ate your sock (...the lonely sock too); scaffolding still up (...see you in 2040); radiator is 90 degrees (...it's a free sauna); brunch line is 2 hours (...bottomless patience) | made, not yet posted (for the Thu Nov 26 tee post) |
 | 2026-11-24 | public/social/2026-11-24/go-bless-yourself-thanksgiving-donate.mp4 (= tee-videos/2026-11-23-thanksgiving.mp4 + donate banner) | aunt asks why you're single; parade crowd; last slice of pie; packed train home | proposed for Tue Nov 24 tee post, awaiting Lauren's OK |
 | 2026-11-26 | public/social/tee-videos/2026-11-26.mp4 (22s, 9:16, vid13.py/sfx13.py, "THIS HOLIDAY" + holiday donate banner whole time) | package says "delivered" (...wherever it really went); someone holds the subway doors (...stand clear, with love); dog walker with 9 dogs blocks you (...all nine of them); holiday window crowd on Fifth Ave (...the view is worth it) | made, not yet posted (for the next Tue/Thu tee post) |
-Ideas not yet used: Times Square crowd jam (no characters!); your cab driver takes the long way (no brand names); the slow walker in front of you on the stairs; the guy who claps when the plane lands at LaGuardia; your umbrella flips inside out; the ice skating rink line; your neighbor's 6 AM drilling; the deli guy calls you 'boss' and gets your order wrong.
+| 2026-12-01 | public/social/tee-videos/2026-12-01.mp4 (22s, 9:16, vid14.py/sfx14.py, "THIS HOLIDAY" + holiday donate banner whole time) | umbrella flips inside out (...it was a $5 umbrella); neighbor drills at 6 AM (...rise and shine!); slow walker on the subway stairs (...we will all get there); skating rink line is 2 hours (...hot cocoa helps) | made, not yet posted (for the next Tue/Thu tee post) |
+Ideas not yet used: Times Square crowd jam (no characters!); your cab driver takes the long way (no brand names); the guy who claps when the plane lands at LaGuardia; the deli guy calls you 'boss' and gets your order wrong.
 
 ## 2026-11-17 — Outreach drafts (NYC focus), awaiting Lauren's OK (Gmail drafts)
 | Org | Email | Type | Hook | Status |
@@ -149,3 +150,32 @@ Backups for later: Norwood News (smoloney@norwoodnews.org), Bronx Times (tips@bx
 | South Florida Caribbean News | sflcnmedia1@gmail.com | video placement (community news by email) | contact page invites submissions | https://sflcn.com/contact-us | r4931070992143100816 | draft |
 Note: Pauline, NAHN Miami, Beth David and SFLCN emails were behind Cloudflare email protection on their pages (decoded); double-check before sending if any bounce.
 Backups for later: Cool Hunting ("Gifts That Give Back"), The Wave Rockaway (editor@rockawave.com), Philippine Nurses Assn of NY, Transplant Support Organization (Bronx/SI), Lime & Cocoa (Miami gift baskets), PSJC G'mach (gmach@psjc.org - same synagogue, don't double up).
+
+## 2026-12-01 (Tue) — Tee Promoter
+- Gmail check: all 10 Nov 26 tee emails were SENT Nov 26 (~1:33 PM ET). 3 BOUNCED: Park Slope Jewish Center Rodfei Tzedek (group address doesn't accept outside mail), Center for Jewish Life at Beth David (domain centerbbd.org not found), Harlem America (editor@ address not found). Don't retry those addresses.
+- REPLY: Spectrum Designs (Jay Marquez, Nov 27): wants the EDITABLE design files; recommends 11" wide adult / 9" youth, or 10" for both; suggests a Chipply storefront tied to their Printavo system rather than importing Shopify orders. Reply DRAFTED for Lauren's OK (r7279467565873969728): 10" for both, files + Printful blank/base cost to follow. Lauren must supply the editable design files (not in the repo).
+- No other tee replies, no "no thanks".
+- New video: public/social/tee-videos/2026-12-01.mp4 (see Videos table).
+
+### Outreach drafts, awaiting Lauren's OK (Gmail drafts; inline logo at top + "What X gains" section; signature.html footer)
+| Org | Email | Type | Hook | Source | Gmail draft | Status |
+|---|---|---|---|---|---|---|
+| Straus News (Our Town / West Side Spirit; Keith Kelly, EIC) | nyoffice@strausnews.com | press NYC | Karen's Quirky New York at Union Square Holiday Market (Nov 2025) | https://strausnews.com/contact.html | r-980467427118792150 | draft |
+| Manhattan Times | editor@manhattantimesnews.com | press NYC (gift guide) | Uptown Gift Guide (give through local nonprofits) | https://www.manhattantimesnews.com/contact/ | r1513882920581249249 | draft |
+| Brotherhood Synagogue Chesed Committee (Gramercy) | chesed@brotherhoodsynagogue.org | group order (synagogue) | rides after procedures, visits, Healing Service; Hanukkah Dec 4 | https://brotherhoodsynagogue.shulcloud.com/membership-chesed-2 | r-5690954539292935506 | draft |
+| New York Black Nurses Association (Dr. Theresa Lundy) | info@nybna.org | group order (nurses) | memorial scholarships | https://nbna.org/chapters/new-york-black-nurses-association/ | r-7209124593019920485 | draft |
+| Brooklyn Made Store (Brooklyn Chamber) | brooklynmade@brooklynchamber.com | partner (corporate gifting) | corporate gift sets, 50+ units | https://brooklynmadestore.com/pages/corporate-gifting | r6961120882535910525 | draft |
+| Archdiocese of Miami Communications (Michelle Jurado) | mjurado@theadom.org | press (faith media: Florida Catholic / La Voz) | Florida Catholic story: Dr. Shawn Fibkins' kidney from Emmaus friend John Fernandez | https://www.miamiarch.org/Communications (Cloudflare-decoded) | r1030750469128979666 | draft |
+| Coral Gables Magazine | editor@coralgablesmagazine.com | press (gift guide) | "Holiday Gift Guide: A Time for Giving" | https://coralgablesmagazine.com/holiday-gift-guide-a-time-for-giving/ | r-6426229732533759452 | draft |
+| Palm Beach Synagogue (Rabbi Tani Krasnianski) | tani@palmbeachsynagogue.org | group order (synagogue) | Chesed Committee + Project Connect teens | https://palmbeachsynagogue.org/social-action-1 | r-8051205730753133543 | draft |
+| Broward County Council of PTA/PTSAs | president@browardptsa.org | group order (PTAs) | student meal fund drive | https://sites.google.com/site/browardptsa/About-Us | r-6971796013351324474 | draft |
+| The Sweet Tooth (North Miami Beach) | orders@thesweettooth.com | partner (gift baskets) | family-owned since 1979; corporate baskets no minimum | https://thesweettooth.com/pages/contact-us | r6087738953569762978 | draft |
+Note: Catholic Health Services (rlugo@chsfla.com) was pitched Nov 30 by another task; the Archdiocese communications office is separate.
+
+Video placements prepared (submit only after Lauren's OK; no accounts/passwords by us):
+- 6sqft tips (tips@6sqft.com; page invites neighborhood tips/links): https://www.6sqft.com/let-us-in-on-the-good-stuff-send-us-tips/
+- Coral Springs Talk "Submit News" form https://coralspringstalk.com/submit-news (no account; 150+ words; nonprofit items welcome).
+- Hy-Lo News (Hylonews@gmail.com; "new nonprofit or community initiatives") https://hylonewsmiami.com/submit-story-ideas/
+- Maybe later: NYC Media PSA submissions https://www.nyc.gov/site/media/about/submissions.page (non-commercial only, so would need a mission-only cut, not a shop spot).
+Backups for later: Kehilath Jeshurun Bikur Cholim (personal email, skip unless needed), Palm Beach County BNA (thero261@aol.com), NYC official holiday gift guide nyc.gov/holidays (unconfirmed), Lime & Cocoa (unverified).
+Checked and skipped: Cool Hunting (no email), PNANY (no public email), Transplant Support Organization (Westchester, phone only), Greenpointers (hidden emails), Good News FL, PB Parenting, Palm Beach Illustrated, Edible South Florida, WSFL Inside South Florida.
