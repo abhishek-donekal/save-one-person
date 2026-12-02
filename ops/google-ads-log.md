@@ -186,3 +186,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Checked: shop has no wellness/off-mission items (moved to goblessyourself.org; /go-bless-yourself redirects); all 136 sitemap pages + 24 other internal links return 200; About has mission + board; HTTPS, no mixed content.
 - SENT reply to Rajani (Lauren "send to rajani"), msg 1a23306357a16234, asking re-review/approval of saveonepersonnow.org. Ads UI not checked (Chrome + built-in browser signed out of Google Ads). No Ads changes made.
 - Payments: /donate -> Shopify (save-one-person.myshopify.com, $25 steps) or Kit any-amount (Kit Stripe Express set up by Lauren Nov 26 with Save One Person bank; $0 balance, no payouts yet).
+
+## 2026-12-02 ~10:20 AM ET: Ad Grants follow-up check (scheduled)
+- Gmail: no reply from Google since our Dec 1 re-review request to Rajani (case 4-0316000041441, msg 1a23306357a16234). Latest Google message is still Rajani's Nov 30 "deactivated for Website Policy". Case 7-9611000041369: nothing new.
+- The Nov 25 "one-time approval" request has been overtaken by the Website Policy deactivation; that is the open issue now.
+- No Ads changes. Next: re-check Dec 3 afternoon; if still nothing, draft a short polite follow-up in the same thread and show Lauren before sending.
