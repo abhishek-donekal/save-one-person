@@ -191,3 +191,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail: no reply from Google since our Dec 1 re-review request to Rajani (case 4-0316000041441, msg 1a23306357a16234). Latest Google message is still Rajani's Nov 30 "deactivated for Website Policy". Case 7-9611000041369: nothing new.
 - The Nov 25 "one-time approval" request has been overtaken by the Website Policy deactivation; that is the open issue now.
 - No Ads changes. Next: re-check Dec 3 afternoon; if still nothing, draft a short polite follow-up in the same thread and show Lauren before sending.
+
+## 2026-12-02 daily check (scheduled run)
+- Gmail (last 3 days): no reply from Google yet. Latest on case 4-0316000041441 is still our Dec 1 re-review request (msg 1a23306357a16234). Rajani's Nov 30 deactivation (Website Policy) stands until Google answers.
+- Ads UI (684-224-8625): no deactivation banner shown in the UI (only old "Your account is unsuspended" notice from Nov 27 + generic "Improve account security" prompt, not acted on). Nov 25–Dec 1: 0 impr, 0 clicks, $0. The grant deactivation is a program status from Google's email, so NOT treated as reactivated.
+- No changes made. CHIEF_OF_STAFF.md status not changed.
