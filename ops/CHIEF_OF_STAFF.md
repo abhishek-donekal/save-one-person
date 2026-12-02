@@ -155,3 +155,6 @@ EVERY post and email below is a DRAFT shown to Lauren first. Nothing is posted o
 
 ## Newsletter approvals (Lauren, Dec 1 2026)
 - ALWAYS email every Save One Alert / newsletter draft to save1person@aol.com as a full HTML preview (live image URLs) so Lauren can approve it from her inbox, before it is sent. Nothing sends without her OK.
+
+## Video music (Lauren, Dec 2)
+She hated the Meta AI background music on the dramas ("never play that music again"). Spots get a VOICE explaining them, not music. If any music is used, it must be uplifting and approved first.

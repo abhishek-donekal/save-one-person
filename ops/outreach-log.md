@@ -379,12 +379,14 @@ Replies since last run: DOVE Transplant (Sharyn Kreitzer, Exec. Director, Dec 1)
 Ask: share Walker Danek's 30-sec Save One Person Alert or record 20 sec ("Be the Miracle: saveonepersonnow.org/walker"); no money ask; logo + 3 press links. Generator: ops/celebrity/gen.py; pitches.json; DM texts ops/celebrity/dm-texts.md. NOTHING SENT; waiting for Lauren's OK.
 | Star | Contact | Status |
 |---|---|---|
-| Chris Klug | info@chrisklugfoundation.org (chrisklugfoundation.org/contact-ckf) | draft r-146678339420607566 (sample) |
-| Marc Anthony | info@maestrocares.org (maestrocares.org) | ready, not drafted |
-| Bethenny Frankel | info@globalempowermentmission.org (GEM contact page) | ready, not drafted |
-| Matthew McConaughey | jklfoundation@jklivin.net (jklivinfoundation.org/contact) | ready, not drafted |
+| Chris Klug | info@chrisklugfoundation.org (chrisklugfoundation.org/contact-ckf) | SENT 2026-12-02 2:42 PM |
+| Marc Anthony | info@maestrocares.org (maestrocares.org) | SENT 2:43 PM |
+| Bethenny Frankel | info@globalempowermentmission.org (GEM contact page) | SENT 2:43 PM |
+| Matthew McConaughey | jklfoundation@jklivin.net (jklivinfoundation.org/contact) | SENT 2:43 PM |
 | Ryan Seacrest | form ryanseacrestfoundation.org/contact-us | form text |
 | Tim Tebow | timtebow.com (foundation sends appearance asks there) | form text |
 | Steve Harvey | form theharveyfoundation.org/contact | form text |
 | Sean Elliott, Francia Raísa, Sarah Hyland, Everson Walls, Nick Cannon, Robin Roberts, Dan Marino, Shaq, Kevin Hart, Jon Bon Jovi, Jimmy Kimmel, Dick Vitale | no public email/form found (only paid databases) | Instagram DM text for Lauren |
 Tony Robbins: Lauren said NOT to pitch him (Dec 2).
+
+- 2026-12-02 2:42 PM | SENT 6 Wed podcast drafts (Lauren "send podcasts"): Purposely, Cause & Purpose, Driven by Cause, FilterLIFE, Diary of a Kidney Warrior (Kidney Care UK), REIMAGINE (UCSD). Sent as drafted (William link).
