@@ -374,3 +374,17 @@ Correction: all 10 Wed Nov 25 podcast drafts were SENT (Gmail Sent shows Not Jus
 Replies since last run: DOVE Transplant (Sharyn Kreitzer, Exec. Director, Dec 1) DECLINED ("no need to partner at the moment") — do not contact again. Bonfire (Savannah, Dec 2): Lauren must start nonprofit verification in her Bonfire dashboard (EIN + 501c3 letter). Minuteman Press Philadelphia (Dec 1) asks which items, designs, monthly volume, store platform. Spectrum Designs (S. Conner, Dec 1) follow-up still pending Lauren. BOUNCED: office.us@upnano.com (Dec 1, blocked).
 - 2026-12-02 12:13 PM ET | SENT Good waiting 5 (94) | Lauren 12:10 "SEND 3" (after being told batch 4 bounced 12.5%). Kit broadcast 27410982, recipients ONLY tag "Good waiting 5 (94)" = 94. All 694 v2 contacts now sent.
 - 2026-12-02 1:49 PM | SENT 3 grant letters (Lauren "OK ON 3 FUNDRAISING LETTERS", preview in AOL): LiveOnNY Foundation info@liveonnyfoundation.org; DaVita Village Giving VillageGiving@davita.com (pre-application inquiry); Veloxis grants@veloxis.com (eligibility). Each $15,000, from save1person1@gmail.com, logo inline + In the Media (FOX 5, 1010 WINS, Tony Robbins). Plan: 3 grants per weekday.
+
+## 2026-12-02 (Wed ~2:45 PM) — Celebrity Walker pitches (Lauren asked for 20; list approved 2:36 PM minus Tony Robbins)
+Ask: share Walker Danek's 30-sec Save One Person Alert or record 20 sec ("Be the Miracle: saveonepersonnow.org/walker"); no money ask; logo + 3 press links. Generator: ops/celebrity/gen.py; pitches.json; DM texts ops/celebrity/dm-texts.md. NOTHING SENT; waiting for Lauren's OK.
+| Star | Contact | Status |
+|---|---|---|
+| Chris Klug | info@chrisklugfoundation.org (chrisklugfoundation.org/contact-ckf) | draft r-146678339420607566 (sample) |
+| Marc Anthony | info@maestrocares.org (maestrocares.org) | ready, not drafted |
+| Bethenny Frankel | info@globalempowermentmission.org (GEM contact page) | ready, not drafted |
+| Matthew McConaughey | jklfoundation@jklivin.net (jklivinfoundation.org/contact) | ready, not drafted |
+| Ryan Seacrest | form ryanseacrestfoundation.org/contact-us | form text |
+| Tim Tebow | timtebow.com (foundation sends appearance asks there) | form text |
+| Steve Harvey | form theharveyfoundation.org/contact | form text |
+| Sean Elliott, Francia Raísa, Sarah Hyland, Everson Walls, Nick Cannon, Robin Roberts, Dan Marino, Shaq, Kevin Hart, Jon Bon Jovi, Jimmy Kimmel, Dick Vitale | no public email/form found (only paid databases) | Instagram DM text for Lauren |
+Tony Robbins: Lauren said NOT to pitch him (Dec 2).
