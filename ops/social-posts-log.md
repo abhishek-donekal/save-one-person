@@ -136,3 +136,4 @@ NEWVIDEO 2026-12-02
   - Paired exchange (paired-exchange-walker-2026-12-03.mp4): Fri Dec 4 4:17 PM ET. YT+FB 451557101, IG+TikTok 451557127.
   - Family sees the alert (family-responds-2026-12-02.mp4): Sun Dec 6 4:17 PM ET. YT+FB 451557157, IG+TikTok 451557172.
   Not on her personal Facebook (not asked).
+- 2026-12-02 3:15 PM: Lauren "ok put it there" -> added a 3-sec SUBSCRIBE end card ("to help someone find a living kidney donor") to the YouTube Shorts only (files public/social/shorts-sub/). Updated: Thu 12-03 Juicing YT 448883503->451568872, Fri 12-04 Energy Soup YT 448883534->451568909, Sun 12-06 Earthing YT 448883566->451568938. FB/IG/TikTok copies unchanged. RULE going forward: every YouTube Short ends with the SUBSCRIBE card.
