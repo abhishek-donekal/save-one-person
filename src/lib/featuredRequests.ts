@@ -40,6 +40,41 @@ No one should die because their story wasn't told.`,
     status: 'open',
   },
   {
+    id: 'featured-mariame-guilavogui',
+    slug: 'mariame-guilavogui',
+    patient_name: 'Mariame Guilavogui',
+    title: 'College Student Mariame Guilavogui Needs a Living Kidney Donor',
+    medical_condition: 'Kidney Failure',
+    story_text: `💛 Mariame Guilavogui, a young college student, needs a living kidney donor.
+
+In her own words:
+
+"I am a young college student living with kidney failure and urgently searching for a living kidney donor. My life currently revolves around dialysis three times a week, frequent hospitalizations, and the uncertainty of my future. Unfortunately, my immediate family members are not compatible matches.
+
+I dream of finishing college, becoming a physician assistant, traveling, and watching my younger siblings grow. A kidney transplant would give me the opportunity to reclaim my independence and dream about my future again."
+
+🩺 HOW YOU CAN HELP MARIAME
+
+1. Get screened to be her living kidney donor. Mariame's transplant team is at Penn Medicine. Fill out Penn's free, confidential screening form (button above), or call Penn Medicine at 215-662-6200. Starting the screening does not commit you to donating.
+
+2. Mariame's blood type is O+. The transplant team will tell you if you could be a match.
+
+3. Not a match? Through a paired kidney exchange, you can donate to someone else while another person donates to Mariame.
+
+4. Can't donate? Please share Mariame's story. Someone you know could be her match.
+
+No one should die because their story wasn't told.`,
+    image_url: '/images/urgent/mariame-guilavogui.jpg' as string | null,
+    donor_form_url: 'http://penntransplant.donorscreen.org',
+    donor_form_label: "Be Mariame's Living Kidney Donor (Penn Medicine) →",
+    social_other: null as string | null,
+    donation_goal: null,
+    donation_raised: 0,
+    urgent: true,
+    published: true,
+    status: 'open',
+  },
+  {
     id: 'featured-gavin-durham',
     slug: 'gavin-durham',
     patient_name: 'Gavin Durham',
