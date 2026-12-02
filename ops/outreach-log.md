@@ -13,6 +13,7 @@ Check this file AND Gmail "Sent" before choosing targets (some earlier outreach 
 - 2026-11-19 AutoNation (Community@autonation.com): "unable to support this request". DECLINED.
 - 2026-11-11 HealthWell Foundation: marked our email as unsolicited. DECLINED.
 - 2026-11-24 Florida Blue / Florida Blue Foundation (Michelle Hamilton, CSR): unable to be Presenting Sponsor. DECLINED.
+- 2026-12-01 DOVE Transplant (Sharyn Kreitzer, sharynkreitzer@dovetransplant.org): "no need to partner at the moment". DECLINED.
 - 2026-11-30 Mindray North America Grants Committee (GrantsCommittee@mindray.com): "would not be able to support your request". DECLINED.
 - 2026-11-27 Li Ka Shing Foundation (general@lksf.org): declined the Oct 21 $1.5M Media Alliance proposal ("focusing on existing projects"). DECLINED.
 
@@ -352,3 +353,22 @@ Replies since last run: Mindray DECLINED (Nov 30). Benevity: support survey only
 - 2026-12-01 ~5:25 PM ET | SENT Good waiting 3 (200) | Bounce check on Good waiting 2 (27407877): 188/200 still active = 12 bounced (6%), 0 unsubs, 23% open, 16% click -> under 10%, continue. Kit broadcast 27409091 (dup of 27407877, same v2 HTML/subject), recipients ONLY tag "Good waiting 3 (200)" = 200. Remaining: 294 (good-waiting-4 200 + good-waiting-5 94).
 - 2026-12-01 ~6:30 PM ET | SENT Good waiting 4 (200) | Bounce check on Good waiting 3 (27409091): 185/200 active = 15 bounced (7.5%), 0 unsubs, 20.5% open, 12% click -> under 10%, continue. Kit broadcast 27410108 (dup, same v2 HTML/subject), recipients ONLY tag "Good waiting 4 (200)" = 200. Remaining: 94 (good-waiting-5).
 - 2026-12-01 ~7:35 PM ET | STOPPED (safety) | Bounce check on Good waiting 4 (27410108): 175/200 active = 25 bounced (12.5%) > 10% limit, 0 unsubs, 27% open, 19.5% click. Last 94 (tag "Good waiting 5 (94)", imported) NOT sent; draft 27410982 left unsent. Totals for the 694 v2 batches 2-4: 600 sent, 52 bounced (8.7%), 0 unsubs; plus Good waiting 1 (200) earlier. Lauren to decide on the last 94.
+
+## 2026-12-02 (Wed) — Podcasts (guest pitch for Lauren; 3 episode angles each; inline logo + "What X gains" + press footer; William link only on donor-awareness pitches, no money ask)
+6 Gmail drafts saved ~05:40 ET + 4 form-only; waiting for Lauren's OK (nothing sent).
+| Date | Theme | Org | Contact | Email/form | Source URL | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-02 | Podcast | Purposely Podcast (NZ; "charities always welcome") | Mark Longbottom | mark@purposelypodcast.com | https://www.purposelypodcast.com/about-5 | draft r4159638378052248864 |
+| 2026-12-02 | Podcast | Cause & Purpose (Altruous) | show inbox (RSS owner email) | info@altruous.org | https://feeds.redcircle.com/4b384dee-e28f-40fd-b770-1d090d896834 | draft r-1303169534767497426 |
+| 2026-12-02 | Podcast | Driven by Cause (Arreva; hosts David Blyer & Chris Fink) | Gabriella Salemi (RSS owner email) | gabriella.salemi@arreva.com | https://pinecast.com/feed/driven-by-cause | draft r-200045500722871694 (no William link) |
+| 2026-12-02 | Podcast | FilterLIFE Podcast (Enlisted Kidney Foundation) | Dan Holmes (RSS owner email) | theenlistedkidney@gmail.com | https://api.riverside.fm/hosting/0NuJPXC2.rss | draft r-5835013951187295309 |
+| 2026-12-02 | Podcast | Diary of a Kidney Warrior (Dee Moore, with Kidney Care UK) | Kidney Care UK general (only email listed for the show) | info@kidneycareuk.org | https://podcasts.apple.com/us/podcast/id1529196456 | draft r2467600562277513843 |
+| 2026-12-02 | Podcast | REIMAGINE Podcast (UC San Diego REIMAGINE Center, Dr. Gabriel Schnickel) | Stephanie Healey, UCSD media contact | s2healey@ucsd.edu | https://today.ucsd.edu/story/giving-voice-to-the-human-experience-of-organ-transplantation | draft r5613259687209483374 |
+| 2026-12-02 | Podcast | South Florida Leaders (Brian Fay, iHeart) | guest form | https://southfloridaleaders.com/Guest | https://iheart.com/podcast/338348507 | form text given to Lauren |
+| 2026-12-02 | Podcast | Female Fluence (Pearl Mashour; waitlist) | guest application (Google Form) | https://docs.google.com/forms/d/e/1FAIpQLSclPhKBBKbw8tdhS1Yk4zGAgqPtCUQeS7yrXcbd0VOXrr6Kgw/viewform | same | form text given to Lauren |
+| 2026-12-02 | Podcast | The Kindness Podcast (Nicole J Phillips) | website contact (no email found) | https://nicolejphillips.com | https://rss.com/podcasts/thekindnesspodcast/ | form text given to Lauren |
+| 2026-12-02 | Podcast | KidneyTalk (Renal Support Network, Lori Hartwell) | website contact (no email found) | https://www.rsnhope.org | https://podcasts.apple.com/podcast/id139044250 | form text given to Lauren |
+Skipped: We Are For Good (already emailed twice earlier: hello@ and podcast@weareforgood.com, in Gmail Sent). Living Transplant (UHN) inactive since Feb 2025. Jennifer Valoppi Podcast (Miami, Women of Tomorrow): no public email or guest form found; good fit if Lauren has a connection.
+Ideas for later Wednesdays (not contacted): Hope Unlocked (Kristin Kurtz, newwingscoaching.net), The Faith Breathed Hope podcast (guest.market listing), Life, Donated (Jason Thomas, kidney recipient; no contact found), Kidney Kings (no contact).
+Correction: all 10 Wed Nov 25 podcast drafts were SENT (Gmail Sent shows Not Just Patients, Female CEO, Story Exchange, Nonprofit Leadership on Nov 27).
+Replies since last run: DOVE Transplant (Sharyn Kreitzer, Exec. Director, Dec 1) DECLINED ("no need to partner at the moment") — do not contact again. Bonfire (Savannah, Dec 2): Lauren must start nonprofit verification in her Bonfire dashboard (EIN + 501c3 letter). Minuteman Press Philadelphia (Dec 1) asks which items, designs, monthly volume, store platform. Spectrum Designs (S. Conner, Dec 1) follow-up still pending Lauren. BOUNCED: office.us@upnano.com (Dec 1, blocked).
