@@ -158,3 +158,11 @@ EVERY post and email below is a DRAFT shown to Lauren first. Nothing is posted o
 
 ## Video music (Lauren, Dec 2)
 She hated the Meta AI background music on the dramas ("never play that music again"). Spots get a VOICE explaining them, not music. If any music is used, it must be uplifting and approved first.
+
+## Viral opening rule (Lauren, Dec 2 11:25 PM)
+Start EVERY video/Short the way a million-view Instagram Reel does. Model: Dr. Will Cole Reels (2.4M / 1.9M views).
+- First 2 seconds: one big block of bold white text naming a problem people have ("Always tired, bloated or foggy?") or a real surprise; then the cause; then the hope/answer; end with "Save this" / "Send this to someone who...".
+- Person sits BELOW the text, face never covered. Short (10-20 sec on IG). No logos/banners/titles on the IG version.
+- Long caption carries the full explanation. Never invent a study or medical claim; use only what Lauren says in her own video. Add "personal tip, not medical advice".
+- YouTube versions still end with the SUBSCRIBE card.
+- What works on our YouTube (Nov 18-Dec 2): real people + big questions (William 770, "I Asked God for a Sign" 677, "Active at 93" 547, Sauna 344). Org-promo Shorts flop (<30 views). Avg watch 2-7 sec, so the hook is everything.
