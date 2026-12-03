@@ -196,3 +196,10 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail (last 3 days): no reply from Google yet. Latest on case 4-0316000041441 is still our Dec 1 re-review request (msg 1a23306357a16234). Rajani's Nov 30 deactivation (Website Policy) stands until Google answers.
 - Ads UI (684-224-8625): no deactivation banner shown in the UI (only old "Your account is unsuspended" notice from Nov 27 + generic "Improve account security" prompt, not acted on). Nov 25–Dec 1: 0 impr, 0 clicks, $0. The grant deactivation is a program status from Google's email, so NOT treated as reactivated.
 - No changes made. CHIEF_OF_STAFF.md status not changed.
+
+## 2026-12-03 ~12:10 PM ET: OFFICIAL reactivation form submitted (Lauren: "why you waiting", "finish google grants first")
+- Lesson: emailing Rajani's case thread does NOT trigger a re-review. Google's policy page: after a rejection, fix the site and resubmit via the official form. The "additional domain" form (support.google.com/nonprofits/contact/grants_v) says deactivated accounts must use the REACTIVATION form instead.
+- Submitted "Request to reactivate Ad Grants account" (support.google.com/grants/contact/Request_for_reactivation_cases_2): Lauren Finkelstein, 684-224-8625, save1person1@gmail.com; message asks to approve saveonepersonnow.org as our domain (replaces approved saveoneperson.org, which forwards to it) and reactivate; one-time approval box checked (Lauren gave this approval Nov 25). Confirmation: "Your email has been sent". Reply comes by email.
+- Google for Nonprofits: org "Save One Person" Verified; Ad Grants status "Approved", Customer ID 684-224-8625. No website field to edit in the profile.
+- Ads UI: enabled = SOP Grant - Living Kidney Donors ($329/day, Max conv, Eligible) + Help William Find a Kidney Donor ($120/day, Max conv, Eligible). 0 impr Nov 26-Dec 2. Conversions page: no data yet (expected while ads aren't serving).
+- Also sent Rajani a follow-up at 11:57 AM in case 4-0316000041441.
