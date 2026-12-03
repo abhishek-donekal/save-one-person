@@ -415,3 +415,4 @@ Replies since last run: Humana (sponsorshiprequests@humana.com, Dec 2) DECLINED 
 Still unsent older drafts (not re-offered: other themes/tasks already re-offered them): Mon Nov 23 share-the-alert (10), Mon Nov 30 share-the-alert (8), Nov 30 grant drafts, Dec 1 tee/sponsor drafts.
 
 - 2026-12-03 11:57 AM: Google Ad Grants follow-up sent to Rajani (googlegrants-support@google.com) in case 4-0316000041441 thread, asking to expedite re-review of saveonepersonnow.org (Lauren approved).
+- 2026-12-03 12:55 PM: Found Sanofi was ALREADY SUBMITTED Nov 21 ($250K, Ref #106478589) — grants-list.md had not been updated, so today's $50K prep duplicated it. grants-list.md now marked SUBMITTED. Do not file a second Sanofi request. New docs saved in C:\Users\Owner\save-one-person\Grant Documents (IRS letter, signed W-9, signed 2025 Financial Summary, $50K budget).
