@@ -116,3 +116,8 @@ Other leads (not grants): **South Florida Donor Network** (new Miami organ procu
 | Henry Schein Cares (checked 2026-12-01) | https://www.henryschein.com/apply | Product donations only. |
 | PCORI Engagement Awards (checked 2026-12-01) | https://www.pcori.org/funding-opportunities | Research-engagement capacity, not awareness. |
 | LifeLink Legacy Fund, Tampa (checked 2026-12-01) | (third-party listing only) | Not verified on own site; research/transplant-center grants, no public process. |
+
+## Big-funder search, Dec 3 afternoon (Lauren: big grants only, no new accounts)
+Result: no $25K+ foundation found that fits Save One Person AND accepts a letter by email without an account. Checked: Health Foundation of South Florida (portal; inquiry sent via contact form), Batchelor Foundation (closed to new grantees since Nov 2023), Dunspaugh-Dalton (invitation, median $10K), NY Health Foundation (portal; excludes awareness campaigns), Doris Duke (online form, rarely funds unsolicited), Karpus (portal; focus mismatch), Donor Alliance (CO/WY only, ≤$15K), Donate Life Wisconsin (WI only), HRSA living-donation education (closed; single large grantee), CHCF/Ahmanson (California only), MacKenzie Scott/Yield Giving ($1M+ budgets only), Astellas (invitation RFP), CareDx grants (research only).
+Big-money route that works by email = corporate $25K Presenting Sponsor pitches (10 sent Dec 3).
+Portal-only funders worth an account if Lauren agrees: NY Health Foundation (up to $200K, next LOI ~Oct 2027), Health Foundation of South Florida (GOapply, reviews Q1 2027), Bristol Myers Squibb Foundation (Jan 4).
