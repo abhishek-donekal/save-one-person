@@ -1,3 +1,9 @@
+# >>> LAUREN'S LATEST RULE (Dec 3, 2026, 7:06 AM) — READ FIRST <<<
+Lauren: "anything that looks spammy delete except from people."
+- Speed up: clear ANY bulk/marketing/clickbait/scam sender, including spoofs that pretend to be Medicare, insurance, home warranty, auto protection, banks, Costco/Walmart "you won", tax/COLA/reverse-mortgage offers, GLP/Rx promos. These are spam; they no longer need to be kept.
+- STILL KEEP (never delete): mail from real individual people (personal names, personal gmail/aol/outlook senders writing to her, replies, "via Messenger"); her REAL accounts and transactions (actual bank/credit card/brokerage/insurance/Medicare/utility statements from the real company domain, receipts, orders, shipping, bookings, security codes); anything about Save One Person, donors, press/media, Google/Metricool/Kit/social notifications; rabbis, Chabad, synagogues, religious newsletters; Tony Robbins/Joseph McClendon; her lawyers and court matters. When unsure whether a sender is a real company she does business with vs a spoof, check the From domain: real company domain = keep; random/garbled domain = spam.
+- Still use AOL Unsubscribe only for real brands; never click links inside emails.
+
 # AOL junk cleanup log (save1person@aol.com)
 Rules: move only bulk marketing/clickbait to Recently Deleted (Trash). Never empty Trash. Keep people, banks/cards, receipts, accounts, religious newsletters, media, Save One Person.
 
