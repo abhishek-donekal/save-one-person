@@ -55,4 +55,29 @@ Portal/form only (given to Lauren, nothing submitted):
 | 2026-11-26 | Seminole Hard Rock Hollywood | donation request page (not checked, blocked) | https://casino.hardrock.com/en/hollywood/donations | - | form |
 
 Checked and skipped (do not research again): CVS Health/Aetna (invitation only, "do not accept unsolicited event sponsorship requests"); Medtronic Foundation (invitation only); Quest Diagnostics Foundation (targeted RFPs only; nice Miami-Dade angle if an RFP opens); The Cigna Group (sponsorships invite-only, foundation doesn't sponsor); Chewy (pets only); ODP/Office Depot, Watsco, JPMorgan Chase, Walgreens, Elevance (no public giving contact); Florida Panthers Foundation (grant cycle closed, no email requests); Northwell (giving office raises money for Northwell; email hidden); Assurant, Brightline (press contacts only).
+Update Dec 3: Gmail Sent shows all 9 Nov 26 letters above were SENT Nov 26 (after Lauren's OK). Only auto-replies since (United Health Foundation, Miami Dolphins Foundation); no bounces, no real replies yet.
+
+## 2026-12-03 (Thu) - 7 drafts waiting for Lauren's OK (nothing sent)
+Rotation this week: transplant diagnostics/pharma, insurer, banks, Miami-HQ brands. Every email below was seen printed on the source page (re-checked Dec 3). Each draft: logo at top (inline), "What X gains" section, $25k ask, Partners page link, signature.html footer, plain-text body.
+| Date | Company | Contact (name/role) | Email / portal | Source URL | Gmail draft | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-03 | Molina Healthcare of Florida | Ben Jackey, media contact | Ben.Jackey@molinahealthcare.com | https://www.businesswire.com/news/home/20260224411747/en/Molina-Healthcare-of-Florida-Announces-a-%2470000-Grant-Funding-NAMIs-Behavioral-Health-Peer-Mentor-Program | r-2270329340368493668 | drafted |
+| 2026-12-03 | Synovus | Audria Belton, media contact | media@synovus.com | https://www.businesswire.com/news/home/20251125833820/en/Synovus-donates-50000-to-Feeding-America-to-combat-food-insecurity | r-5496909388680856726 | drafted |
+| 2026-12-03 | Thermo Fisher Scientific (One Lambda) | Amber Gabrenas, media contact | amber.gabrenas@thermofisher.com | https://www.businesswire.com/news/home/20240502060655/en/Thermo-Fisher-Scientific-Launches-New-CXCL10-Testing-Service | r5884950467807132113 | drafted |
+| 2026-12-03 | Norwegian Cruise Line Holdings | NCLH Media team inbox | NCLHmedia@nclcorp.com | https://www.nclhltd.com/news-media/press-releases/detail/822/norwegian-cruise-line-holdings-donates-50000-to-support | r-3842049564051492847 | drafted |
+| 2026-12-03 | Valley Bank | Pam Golden, GLA Communications (Valley's outside PR firm) | pam@glapr.com | https://www.businesswire.com/news/home/20251218384627/en/Valley-Bank-Expands-Commitment-to-Hunger-Relief-by-Donating-an-Additional-200000-to-Food-Banks-Across-Its-Footprint | r6187585831483239066 | drafted |
+| 2026-12-03 | American Airlines | Media Relations inbox | mediarelations@aa.com | https://news.aa.com/news/news-details/2026/A-life-saving-journey-made-possible-by-donated-miles-COMM-OTH-10/default.aspx | r-3048198950316834693 | drafted |
+| 2026-12-03 | Eurofins Transplant Genomics | Nicholas Grund, media contact (2021 release, may be outdated) | NicholasGrund@eurofinsUS.com | https://www.businesswire.com/news/home/20210926005018/en/Transplant-Genomics-Launches-OmniGraf-the-Only-Combination-Biomarker-Panel-That-Provides-the-Earliest-Indication-of-Rejection-in-Kidney-Transplant-Recipients | r-3929420698619988523 | drafted |
+
+Portal/form/mail only (given to Lauren, nothing submitted):
+| 2026-12-03 | Pfizer | Healthcare Charitable Contributions portal (questions: GlobalMedicalGrants@pfizer.com) | https://www.pfizerhealthcharitables.com (from https://pfizer.com/responsibility/grants_contributions/faqs) | - | portal |
+| 2026-12-03 | Goya Foods | contact form, "Donations or partnerships" option; Miami office 305-592-3150 | https://www.goya.com/en/contact | - | form |
+| 2026-12-03 | JM Family Enterprises | mailed letter on letterhead to Corporate Community Impact, 100 Jim Moran Blvd, Deerfield Beach FL 33442 (4-6 weeks) | https://jmfamily.com/our-impact/ | - | mail |
+| 2026-12-03 | Fifth Third Bank | invitation only; ask the local Community Impact Manager | https://www.53.com/content/fifth-third/en/personal-banking/about/corporate-citizenship/community-impact-managers.html | - | invite |
+| 2026-12-03 | Ocean Bank (Miami) | general contact form only (or call 305-569-5000) | https://www.cognitoforms.com/OceanBank2/contactme/ | - | form |
+
+Checked and skipped (do not research again): Merck (no unsolicited proposals); Abbott Fund (no unsolicited requests); World Kinect (investor contact only); Subway Cares (2022 contact, youth-only focus); Mount Sinai Medical Center Miami Beach (a fundraising nonprofit itself); Seacoast Bank (only a 2024 outside-PR contact).
+Ideas for later Thursdays: American Airlines local giving guidelines (check if Miami is an eligible metro: https://www.aa.com/i18n/customer-service/about-us/let-good-take-flight/guidelines-and-funding.jsp); Valley Bank Gift of Life donor drive page (giftoflife.org/dc/valleybank, unconfirmed).
+Replies check Dec 3: no real replies to sponsor letters (auto-replies only).
+
 Replies check 05:50 ET Nov 26: no new replies to sponsor letters. Earlier: T-Mobile (Nov 20) pointed to its Sponsorships Portal https://intake.koresoftware.com/t-mobile/index.html (already in outreach-log); SNF (Nov 23) -> grant portal, stage 1 submitted Nov 25.
