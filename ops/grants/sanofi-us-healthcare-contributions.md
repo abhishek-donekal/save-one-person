@@ -3,7 +3,7 @@
 - **Funder:** Sanofi US, Healthcare Contributions (support for independent patient advocacy groups, "with no direct return to Sanofi")
 - **Why it fits:** Sanofi lists **"Transplant (solid organ and bone marrow)"** as an area of interest. Healthcare Contributions can fund a patient group's "general mission, specific projects, or meetings and events."
 - **Deadline:** **Rolling, year-round.** Review takes 8 to 16 weeks, so submitting by early December 2026 means a decision around Feb to Mar 2027.
-- **Amount to request:** **[Lauren to confirm $ amount]**. Sanofi does not publish a range. Pick an amount that is clearly a modest share of SOP's annual income, because the form asks for both.
+- **Amount to request:** **$50,000** (Lauren chose Dec 3, 2026: growth request to fund a part-time Program Coordinator). Budget PDF: Grant Documents/Save One Person - Sanofi Program Budget ($50,000).pdf
 - **Links:**
   - Program and portal links: https://www.sanofi.us/en/our-company/social-impact/corporate-social-responsibility/contributions-and-giving
   - Requirements: https://www.sanofi.us/en/our-company/social-impact/corporate-social-responsibility/before-you-apply
@@ -25,12 +25,12 @@
 - **Legal name:** Save One Person Inc.
 - **Tax status:** 501(c)(3) public charity
 - **EIN:** 84-4214447
-- **State:** New York
+- **State:** New York (incorporated); now based in Sunny Isles Beach, FL
 - **Website:** https://www.saveonepersonnow.org
 - **Primary contact:** Lauren Finkelstein, Founder & CEO, 917-572-6385, Save1Person@aol.com
-- **Organization's annual estimated income:** [Lauren to confirm $ amount]
-- **Total program budget:** [Lauren to confirm $ amount]
-- **Amount requested from Sanofi:** [Lauren to confirm $ amount]
+- **Organization's annual estimated income:** about $20,000 (2025, mostly founder contributions; files Form 990-N)
+- **Total program budget:** $55,000 ($50,000 Sanofi + $5,000+ in-kind from Save One Person)
+- **Amount requested from Sanofi:** $50,000
 
 ## Request title
 
@@ -72,16 +72,16 @@ Patients in need of a living kidney donor, living liver donor, bone marrow match
 
 ## Goals and objectives
 
-- **Goal 1:** More patients in need get their stories told. *Objective:* Keep publishing and updating Urgent Requests stories through the grant period [Lauren to confirm target number of new stories].
-- **Goal 2:** More people see those stories. *Objective:* Send a Save One Alert every week and pitch patient stories to journalists [Lauren to confirm target number of media placements].
-- **Goal 3:** More people take a first step. *Objective:* Grow the living kidney donor sign-up list and drive traffic to the "Myth vs Fact: Living Kidney Donation" page [Lauren to confirm targets].
+- **Goal 1:** More patients in need get their stories told. *Objective:* Publish at least 24 new Urgent Requests patient stories in 12 months, managed by a new part-time Program Coordinator.
+- **Goal 2:** More people see those stories. *Objective:* Send a Save One Alert every week and pitch patient stories to journalists: at least 48 weekly alerts and 12 media placements in 12 months.
+- **Goal 3:** More people take a first step. *Objective:* Grow the living kidney donor sign-up list and drive traffic to the "Myth vs Fact: Living Kidney Donation" page: 500 new sign-ups and 24 education videos in 12 months.
 
 ## Impact to date (verified facts only)
 
 - Worked with PIX11, NY1, FOX 5, 1010 WINS, WWOR Radio, eHealth Radio, Our Town, the Tony Robbins Podcast and the NYC Mayor's Office.
 - 73 urgent patient requests currently published on our website.
 - 20 published success stories. Examples:
-  - **Bonnie** watched a Save One Alert on PIX11, entered a kidney swap (paired exchange) program, and the chain led to 8 lives saved.
+  - **Bonnie** watched a Save One Alert on PIX11, entered a kidney swap (paired exchange) program, and the kidney-swap chain saved several lives.
   - **Sara** saw a man's story on TV and saved his life.
   - **Tami** read a Save One Alert and saved John's life.
   - **Marisa** gave a kidney to a stranger.
@@ -92,11 +92,13 @@ Patients in need of a living kidney donor, living liver donor, bone marrow match
 
 | Category | What it pays for | Amount |
 |---|---|---|
-| Media outreach and production | Producing patient story segments and Health Hacks videos; preparing and sending media alerts to journalists | [Lauren to confirm $ amount] |
-| Storytelling and patient story publishing | Interviewing patients and families, writing, editing and publishing Urgent Requests and success stories | [Lauren to confirm $ amount] |
-| Save One Alert email and technology | Email platform, website and the living kidney donor sign-up list | [Lauren to confirm $ amount] |
-| Donor education | Expanding "Myth vs Fact: Living Kidney Donation" and related plain-language education content | [Lauren to confirm $ amount] |
-| **Total request** | | **[Lauren to confirm $ amount]** |
+| Part-time Program Coordinator | 20 hrs/week x 50 weeks x $25/hr: patient intake, writing and publishing stories, weekly Save One Alert, tracking results | $25,000 |
+| Patient story videos | Filming and editing patient segments and education videos | $8,000 |
+| Media outreach | Journalist database and media alert distribution | $5,000 |
+| Donor education | Myth vs Fact series, Spanish translation and captions, printed guides | $6,000 |
+| Save One Alert email and technology | Email platform, list verification, hosting, donor sign-up list | $4,000 |
+| Evaluation and bookkeeping | Tracking, bookkeeping, final report | $2,000 |
+| **Total request** | | **$50,000** |
 
 No Sanofi funds will be used to promote or mention any Sanofi product, and Sanofi will have no role in selecting patients or shaping content.
 
@@ -105,7 +107,7 @@ No Sanofi funds will be used to promote or mention any Sanofi product, and Sanof
 We will track and report:
 
 - Number of new patient stories published (Urgent Requests)
-- Number of weekly Save One Alerts sent, plus email opens and clicks [Lauren to confirm the email platform reports these]
+- Number of weekly Save One Alerts sent, plus email opens and clicks (Kit reports these)
 - Number of media alerts sent and media placements earned (outlet, date, link)
 - New sign-ups to the living kidney donor list
 - Visits to the "Myth vs Fact: Living Kidney Donation" page and other education pages (Google Analytics)
@@ -115,7 +117,7 @@ We will share a written report with these numbers at the end of the grant period
 
 ## Sustainability
 
-Save One Person's model is low-cost and built to last. Earned media coverage multiplies every dollar, because one story placed on a TV station or podcast reaches far more people than we could pay to reach. Our Google Ad Grant provides in-kind search advertising to bring people to our patient stories and education pages. Our email list, donor sign-up list and library of published stories and videos keep working after each campaign ends. We are building a broader funding base of individual donors, corporate sponsors and foundation grants [Lauren to confirm current funding sources], so the program continues beyond this grant.
+Save One Person's model is low-cost and built to last. Earned media coverage multiplies every dollar, because one story placed on a TV station or podcast reaches far more people than we could pay to reach. Our Google Ad Grant provides in-kind search advertising to bring people to our patient stories and education pages. Our email list, donor sign-up list and library of published stories and videos keep working after each campaign ends. We are building a broader funding base of individual donors, corporate sponsors and foundation grants (today: founder contributions, individual donations and gift sales, and in-kind Google Ad Grants), so the program continues beyond this grant.
 
 ## Required attachments checklist
 
