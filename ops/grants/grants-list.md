@@ -1,3 +1,11 @@
+# >>> LAUREN'S RULE (Dec 3, 2026) — READ FIRST <<<
+Lauren: "do only big grants" / "5k doesn't really help me" / "send it unless i have to open an online account".
+- Only pursue grants/funders that can give **$25,000 or more** (aim $50K–$250K+). Skip small grants ($500–$15K) entirely.
+- Before drafting ANY grant, check ops/outreach-log.md for an earlier submission (Sanofi was already submitted Nov 21 and was nearly duplicated Dec 3).
+- Prefer funders that accept email/letter submission or where Save One Person already has an account (e.g. Sanofi CyberGrants, Save1Person@aol.com). Don't make Lauren open new online accounts; if a funder requires one, list it for her instead of starting it.
+- Grant documents live on her computer in C:\Users\Owner\save-one-person\Grant Documents (IRS letter, signed W-9, signed 2025 Financial Summary, $50K program budget).
+- On hold (too small): Chatlos ($10K, letter ready), Wawa ($15K, Jan), Peacock, Pollination, Awesome Foundation.
+
 # Grants — running list
 
 **Last updated: 2026-12-01.** This is a running list. Add new funders, update Status as things move, and move dead ends to "Not a fit / checked" so nobody re-researches them.
