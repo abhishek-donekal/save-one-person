@@ -59,7 +59,7 @@ All testing, matching and medical decisions are made by transplant centers, neve
 
 ### The project: "Not a Match? You Can Still Save a Life" (12 months, February 2027 to January 2028)
 1. **Paired-exchange education.** Short videos and simple one-page guides (English and Spanish) explaining that "not a match" is not the end: what a kidney swap is, and the questions to ask a transplant center.
-2. **Follow-up with every willing person.** Everyone who answers a Save One Alert but isn't a match gets the guide and an invitation to the Ready to Help list, so their willingness reaches the next patient.
+2. **Follow-up with every willing person.** Everyone who answers a Save One Alert but isn't a match automatically receives the guide by email and an invitation to the Ready to Help list, so their willingness reaches the next patient.
 3. **More shares per story.** Grow the sharing toolkit with ready-to-copy posts for each new patient, so every story reaches more people.
 4. **Faith and community groups.** Offer the guides to congregations and community groups, where many of our donors first heard a story. Medical questions always go to transplant centers.
 
