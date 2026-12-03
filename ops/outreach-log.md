@@ -10,6 +10,8 @@ Check this file AND Gmail "Sent" before choosing targets (some earlier outreach 
 
 ## Declined / do not contact
 - 2026-11-10 The Home Depot Foundation: declined (not a fit). DECLINED.
+- 2026-12-02 Humana (sponsorshiprequests@humana.com): unable to sponsor. DECLINED.
+- 2026-12-02 DaVita Village Giving (VillageGiving@davita.com, Alec Anderson): not taking new transplant-org partnerships. DECLINED.
 - 2026-11-19 AutoNation (Community@autonation.com): "unable to support this request". DECLINED.
 - 2026-11-11 HealthWell Foundation: marked our email as unsolicited. DECLINED.
 - 2026-11-24 Florida Blue / Florida Blue Foundation (Michelle Hamilton, CSR): unable to be Presenting Sponsor. DECLINED.
@@ -390,3 +392,24 @@ Ask: share Walker Danek's 30-sec Save One Person Alert or record 20 sec ("Be the
 Tony Robbins: Lauren said NOT to pitch him (Dec 2).
 
 - 2026-12-02 2:42 PM | SENT 6 Wed podcast drafts (Lauren "send podcasts"): Purposely, Cause & Purpose, Driven by Cause, FilterLIFE, Diary of a Kidney Warrior (Kidney Care UK), REIMAGINE (UCSD). Sent as drafted (William link).
+
+## 2026-12-03 (Thu) — Save One Person units, MEDIA STATIONS ONLY (invite to start a recurring "Save One Person unit" segment; no fees; 15-min call; inline logo + "What X gains" + press footer; William link as donor example)
+All 10 saved as Gmail drafts ~06:15 ET; waiting for Lauren's OK (nothing sent). Emails verified printed on each station's own page.
+| Date | Theme | Org | Contact | Email/form | Source URL | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-03 | Unit (media) | Univision 23 Miami (WLTV) | news assignment desk | noticias23@televisaunivision.com | https://www.univision.com/local/miami-wltv/somos-univision-23-miami | draft r-7469137805170403508 |
+| 2026-12-03 | Unit (media) | Univision 41 Nueva York (WXTV) | assignment desk | WXTV-Assignmentdesk@televisaunivision.com | https://www.univision.com/local/nueva-york-wxtv/quienes-somos-univision-41-nueva-york | draft r6300092624649235498 |
+| 2026-12-03 | Unit (media) | Univision Tampa Bay (WVEA) + Univision Orlando (WVEN) | Gianncarlo Cifuentes (news + community relations, both stations) | gcifuentes@televisaunivision.com | https://www.univision.com/local/tampa-wvea/contactenos-en-univision-tampa-bay | draft r-447506573233496148 |
+| 2026-12-03 | Unit (media) | Univision 45 Houston (KXLN) | news assignment desk | univision45@televisaunivision.com | https://www.univision.com/local/houston-kxln/somos-univision-45-houston | draft r1555443025309223763 |
+| 2026-12-03 | Unit (media) | WCTV Eyewitness News (Tallahassee, Gray) | news releases/community events | news@wctv.tv | https://www.wctv.tv/about-us/contact-us/ | draft r1188840885094101043 |
+| 2026-12-03 | Unit (media) | Atlanta News First (WANF, Gray) | news tips | news@wanf.com | https://www.atlantanewsfirst.com/about-us/contact-us/ | draft r7735117417235465203 |
+| 2026-12-03 | Unit (media) | WSMV 4 (Nashville, Gray) | news tips | tips@wsmv.com | https://www.wsmv.com/about-us/contact-us/ | draft r6742428721702493149 (WSMV ran Walker Danek story Nov 29) |
+| 2026-12-03 | Unit (media) | FOX 8 WVUE (New Orleans, Gray) | news | news@fox8live.com | https://www.fox8live.com/about-us/contact-us/ | draft r2723204238563073457 |
+| 2026-12-03 | Unit (media) | WCVB Channel 5 (Boston, Hearst) | newsroom | newsroom@wcvb.com | https://www.wcvb.com/article/contact-us/3618504 | draft r2073324516568189027 |
+| 2026-12-03 | Unit (media) | KSTP 5 (Minneapolis-St. Paul, Hubbard) | news releases ("KSTP News Tip" subject) | newsreply@kstp.com | https://kstp.com/contact-5-eyewitness-news/ | draft r-1261351680195356673 |
+Note: TelevisaUnivision corporate (abernstein@) was pitched Oct 17; these are station-level unit invites.
+Skipped, already in Gmail Sent: WCJB (tv20news@wcjb.com), KCTV5 (newsdesk@kctv5.com), WJHG (news@wjhg.com), WBAL (news@wbaltv.com).
+Unit ideas for later Thursdays (verified emails, not contacted): Univision Washington DC noticiasdc@televisaunivision.com (https://www.univision.com/local/washington-dc-wfdc/contactenos-en-univision-washington-dc); WLOX producers@wlox.com (https://www.wlox.com/2021/05/03/contact-us/); KPRC 2 news@kprc.com and WDIV newsroom@wdiv.com (Cloudflare-hidden, confirm in a browser). Form-only: WFLA (https://www.wfla.com/submit-news-tips-and-story-ideas/), Bay News 9 (phone 727-329-2400), Spectrum News 13 (https://mynews13.com/fl/orlando/about-us/story-submission).
+Correction: all 10 Thu Nov 26 unit drafts were SENT (Gmail Sent, Nov 27).
+Replies since last run: Humana (sponsorshiprequests@humana.com, Dec 2) DECLINED the $25K sponsorship — do not contact again. DaVita Village Giving (Alec Anderson, Dec 2) DECLINED ("not soliciting further proposals for partnerships with transplant organizations") — do not re-pitch. Mariame Guilavogui (Urgent Requests, f.diallo68@icloud.com, Dec 2) asks to remove her phone number from her page and how to remove her story later; reply drafted r7666322680434789142 for Lauren's OK (phone number NOT yet removed from site). Spectrum Designs (Caden Kenney-McGowan, Dec 2) 3rd follow-up; still waiting on Lauren (draft r7279467565873969728). Veloxis: auto-replies only. BOUNCED: office.us@upnano.com (Dec 1, blocked; already noted).
+Still unsent older drafts (not re-offered: other themes/tasks already re-offered them): Mon Nov 23 share-the-alert (10), Mon Nov 30 share-the-alert (8), Nov 30 grant drafts, Dec 1 tee/sponsor drafts.
