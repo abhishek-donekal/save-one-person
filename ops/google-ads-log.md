@@ -203,3 +203,6 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Google for Nonprofits: org "Save One Person" Verified; Ad Grants status "Approved", Customer ID 684-224-8625. No website field to edit in the profile.
 - Ads UI: enabled = SOP Grant - Living Kidney Donors ($329/day, Max conv, Eligible) + Help William Find a Kidney Donor ($120/day, Max conv, Eligible). 0 impr Nov 26-Dec 2. Conversions page: no data yet (expected while ads aren't serving).
 - Also sent Rajani a follow-up at 11:57 AM in case 4-0316000041441.
+
+## 2026-12-03 2:30 PM ET: scheduled reply check
+- Gmail: no Google reply yet. Follow-up and the official reactivation form were already sent today (11:57 AM / ~12:10 PM, see above), so no new draft. No Ads changes.
