@@ -56,7 +56,8 @@ Miami Shores Presbyterian, Perrine SDA (health ministry), First Baptist Fort Lau
 | 2026-11-24 | public/social/2026-11-24/go-bless-yourself-thanksgiving-donate.mp4 (= tee-videos/2026-11-23-thanksgiving.mp4 + donate banner) | aunt asks why you're single; parade crowd; last slice of pie; packed train home | proposed for Tue Nov 24 tee post, awaiting Lauren's OK |
 | 2026-11-26 | public/social/tee-videos/2026-11-26.mp4 (22s, 9:16, vid13.py/sfx13.py, "THIS HOLIDAY" + holiday donate banner whole time) | package says "delivered" (...wherever it really went); someone holds the subway doors (...stand clear, with love); dog walker with 9 dogs blocks you (...all nine of them); holiday window crowd on Fifth Ave (...the view is worth it) | made, not yet posted (for the next Tue/Thu tee post) |
 | 2026-12-01 | public/social/tee-videos/2026-12-01.mp4 (22s, 9:16, vid14.py/sfx14.py, "THIS HOLIDAY" + holiday donate banner whole time) | umbrella flips inside out (...it was a $5 umbrella); neighbor drills at 6 AM (...rise and shine!); slow walker on the subway stairs (...we will all get there); skating rink line is 2 hours (...hot cocoa helps) | PROPOSED Thu Dec 3 (copy public/social/2026-12-03/go-bless-yourself-holiday-tee.mp4), awaiting Lauren OK; not posted |
-Ideas not yet used: Times Square crowd jam (no characters!); your cab driver takes the long way (no brand names); the guy who claps when the plane lands at LaGuardia; the deli guy calls you 'boss' and gets your order wrong.
+| 2026-12-03 | public/social/tee-videos/2026-12-03.mp4 (22s, 9:16, vid15.py/sfx15.py, "THIS HOLIDAY" + holiday donate banner whole time; commit 706d1cc, Vercel success) | cab takes the long way (...enjoy the scenic route); someone claps when the plane lands (...welcome home!); your tree won't fit up the walk-up (...lift with love); the deli gets your order wrong again (...thanks, boss!) | made, not yet posted (for the next Tue/Thu tee post) |
+Ideas not yet used: Times Square crowd jam (no characters!); elevator stops on every floor; holiday lights blow the fuse; the 'quick' Costco-size line at the post office in December.
 
 ## 2026-11-17 — Outreach drafts (NYC focus), awaiting Lauren's OK (Gmail drafts)
 | Org | Email | Type | Hook | Status |
@@ -179,3 +180,28 @@ Video placements prepared (submit only after Lauren's OK; no accounts/passwords 
 - Maybe later: NYC Media PSA submissions https://www.nyc.gov/site/media/about/submissions.page (non-commercial only, so would need a mission-only cut, not a shop spot).
 Backups for later: Kehilath Jeshurun Bikur Cholim (personal email, skip unless needed), Palm Beach County BNA (thero261@aol.com), NYC official holiday gift guide nyc.gov/holidays (unconfirmed), Lime & Cocoa (unverified).
 Checked and skipped: Cool Hunting (no email), PNANY (no public email), Transplant Support Organization (Westchester, phone only), Greenpointers (hidden emails), Good News FL, PB Parenting, Palm Beach Illustrated, Edible South Florida, WSFL Inside South Florida.
+
+## 2026-12-03 (Thu) — Tee Promoter
+- Gmail check: none of the 10 Dec 1 tee emails got a reply or bounce yet. No "no thanks" so far.
+- Spectrum Designs: followed up TWICE (Shaun Conner Dec 1, Caden Kenney-McGowan Dec 2) asking about Jay's Nov 27 email. Our reply draft r7279467565873969728 is STILL UNSENT (waiting on Lauren's OK + her editable design files + Printful blank/base cost).
+- Seen (another task's Dec 1 merch inquiries, not this task): Bonfire (Savannah, Dec 2: free campaign platform; nonprofit verification needs Lauren's login + EIN docs) and Minuteman Press Philadelphia (Dec 1: asks which items, designs, monthly volume, store platform). Lauren to decide; don't double-contact them from here.
+- New video: public/social/tee-videos/2026-12-03.mp4 (see Videos table). Uses the same original upbeat synth music as earlier tee videos; asked Lauren if OK given her Dec 2 music rule.
+
+### Outreach drafts, awaiting Lauren's OK (Gmail drafts; inline logo at top + "What X gains"; signature.html footer)
+| Org | Email | Type | Hook | Source | Gmail draft | Status |
+|---|---|---|---|---|---|---|
+| Uncommon Goods Corporate Gifting | corporateorders@uncommongoods.com | partner (corporate gifting) | "Better to Give" $1 per purchase to shopper's chosen nonprofit | https://www.uncommongoods.com/corporateOrder | r3791465405478226365 | draft |
+| NKF Serving Greater New York (Susanne Igneri, Kidney Walks) | susanne.igneri@kidney.org | group order (kidney foundation) | 2026 NYC Kidney Walk, Foley Sq, Nov 8 (honoree Matt Barr); ask = 2027 walk teams | https://www.kidney.org/offices/nkf-serving-greater-new-york/contact | r-9010399560012244500 | draft |
+| Hadassah Florida regions | floridarequests@hadassah.org | group order (women's org) | Yachad Boca Circle Holiday Boutique Dec 11; Broward event Dec 13 | https://www.hadassah.org/region/greater-miami | r-796625281142281105 | draft |
+| Hebrew Academy (RASG), Miami Beach | hebrewacademy@rasg.org | group order (school) | MS Chesed Minimester, Purim bags for Chai Lifeline families | https://www.hebrewacademymiami.org/?p=6546 | r1755489669848384564 | draft |
+| Busted Halo (Jen Sawyer, EIC) | Jen@bustedhalo.com | press (faith gift guide) | Ultimate Catholic Gift Guide 2025 ("Da Pope" charity shirt) | https://bustedhalo.com/about/ | r-4763515430827569713 | draft |
+| The Good Newsroom (Archdiocese of NY) | thegoodnewsroom@archny.org | press (faith media NYC) | Fr. Enrique Salvo's St. Patrick's gift shop favorites video (Dec 2025) | https://directory-ccm.journalism.cuny.edu/outlet/?id=461 | r-6326645166866633186 | draft |
+| Vital City (Liz Glazer) | info@vitalcitynyc.org | press (NYC gift guide) | "The Urban Optimist's Holiday Gift Guide" (Dec 2025) | https://www.vitalcitynyc.org/the-urban-optimist-holiday-gift-guide/ | r-8877478570037649064 | draft |
+| BK Reader | info@bkreader.com | video placement (community / Local Voices) | invites community calendar + Local Voices posts | https://directory-ccm.journalism.cuny.edu/outlet/?id=86 | r6026188301058212218 | draft |
+
+Video placements prepared (Lauren posts herself / submit only after OK; we never create accounts or enter passwords):
+- Greater Miami Jewish Federation "It's Happening In Miami" Community Post: https://jewishmiami.org/communitypost/happening (needs a free account Lauren makes herself; title, date, description, optional image; rules https://jewishmiami.org/guidelines/ no duplicate posts).
+- QPTV PSA (Queens 501(c)(3)s only, 30s 1920x1080 video) https://qptv.org/psa: probably not eligible (not Queens-based). BRIC Brooklyn Free Speech TV shorts https://www.bricartsmedia.org/tv-shows-videos/brooklyn-free-speech-tv: rules unclear.
+Held for later (needs samples/line sheet, so only after tees arrive): Museum of the City of New York Shop (shop@mcny.org, https://shop.mcny.org/pages/submissions-policy).
+Backups for later: Boca Raton Observer (info@bocaratonobserver.com, decoded), Temple Moses (contact@templemoses.com, decoded), Epicenter-NYC (hello@epicenter-nyc.com), Coral Gables Congregational UCC (German Christmas Market Dec 6; no email found).
+Checked and skipped: St. John's University (Northwell already contacted), Next City, NYP/Jupiter gift shops (phone only), Books & Books, Chai Lifeline Southeast (no email).
