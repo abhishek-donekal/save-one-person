@@ -205,3 +205,4 @@ Video placements prepared (Lauren posts herself / submit only after OK; we never
 Held for later (needs samples/line sheet, so only after tees arrive): Museum of the City of New York Shop (shop@mcny.org, https://shop.mcny.org/pages/submissions-policy).
 Backups for later: Boca Raton Observer (info@bocaratonobserver.com, decoded), Temple Moses (contact@templemoses.com, decoded), Epicenter-NYC (hello@epicenter-nyc.com), Coral Gables Congregational UCC (German Christmas Market Dec 6; no email found).
 Checked and skipped: St. John's University (Northwell already contacted), Next City, NYP/Jupiter gift shops (phone only), Books & Books, Chai Lifeline Southeast (no email).
+- 2026-12-04 2:45 PM: Printful order 1175 (Grace Hakim): reported tote (shipment 87568126) + mug (87568127) as not received, asked for reships (Lauren OK). 6 Quick Store orders today total $365.89, profit $116.67. Quick Store retail prices differ from site (mug $14, tote $32).
