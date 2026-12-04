@@ -89,3 +89,18 @@ Update Dec 3, 3:30 PM: SENT all 7 drafts above (Molina, Synovus, Thermo Fisher/O
 | 2026-12-03 | TransMedics | general inbox | info@transmedics.com | transmedics.com contact page | sent |
 | 2026-12-03 | Paragonix Technologies (Getinge) | marketing inbox | marketing@paragonixtechnologies.com | businesswire.com/news/home/20231128566214/en | sent |
 All: standard $25K Presenting Sponsor tier only; added "sponsors have no role in choosing patients or shaping content, and we never mention products"; "call with our team".
+
+## 2026-12-04 (Fri) — 10 more $25K Presenting Sponsor pitches (Lauren: "do fundraising letters send out 10"; send-on-own, no promises)
+| Date | Company | Contact | Email | Source | Status |
+|---|---|---|---|---|---|
+| 2026-12-04 | XVIVO (organ perfusion, Kidney Assist Transport) | general inbox | info@xvivogroup.com | XVIVO field safety notice PDF | sent ~10:50 AM |
+| 2026-12-04 | Bridge to Life (organ preservation) | general inbox | info@B2LL.com | Bridge to Life HOPE brochure (ce.mayo.edu) | sent |
+| 2026-12-04 | Vera Therapeutics (IgAN) | Corporate Communications | corporatecommunications@veratx.com | Vera press releases 2026 | sent |
+| 2026-12-04 | Apellis (now Biogen; C3G) | Tracy Vineis, media | media@apellis.com | Apellis news releases | sent |
+| 2026-12-04 | Akebia Therapeutics (dialysis) | Mercedes Carrasco | mcarrasco@akebia.com | Akebia 2026 press releases | sent |
+| 2026-12-04 | Innovative Renal Care (dialysis, ~250 centers) | Amanda Reed, VP Marketing & Comms | Amanda.Reed@InnovativeRenal.com | IRC/Rockwell press release Jul 2025 | sent |
+| 2026-12-04 | Alnylam (primary hyperoxaluria) | media | media@alnylam.com | Alnylam fact sheets | sent |
+| 2026-12-04 | Rockwell Medical (hemodialysis products) | IR/corporate affairs | IR@RockwellMed.com | IRC/Rockwell press release Jul 2025 | sent |
+| 2026-12-04 | Satellite Healthcare (nonprofit dialysis) | Marsha Dodd | doddm@satellitehealth.com | BusinessWire 2022 (may be stale) | sent |
+| 2026-12-04 | OrganOx (Terumo) | Emma Yang, Health+Commerce (media agency) | emma@healthandcommerce.com | OrganOx/ProCure release | sent, asked to forward |
+Checked and skipped: Organ Recovery Systems (no public email), U.S. Renal Care (admissions inbox only), Dialyze Direct, Renalytix (no contact).
