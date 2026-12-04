@@ -206,3 +206,7 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 
 ## 2026-12-03 2:30 PM ET: scheduled reply check
 - Gmail: no Google reply yet. Follow-up and the official reactivation form were already sent today (11:57 AM / ~12:10 PM, see above), so no new draft. No Ads changes.
+
+## 2026-12-04 6:50 AM — site changes for the Ad Grants review (Lauren OK)
+- Removed expired HolidayBanner ("raising $5,000") and GivingTuesdayBanner.
+- Moved "Gifts That Give" out of the header menu; footer link renamed from "Shop" to "Gifts That Give". Put it back in the top menu after Google approves saveonepersonnow.org.
