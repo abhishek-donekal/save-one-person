@@ -210,3 +210,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 ## 2026-12-04 6:50 AM — site changes for the Ad Grants review (Lauren OK)
 - Removed expired HolidayBanner ("raising $5,000") and GivingTuesdayBanner.
 - Moved "Gifts That Give" out of the header menu; footer link renamed from "Shop" to "Gifts That Give". Put it back in the top menu after Google approves saveonepersonnow.org.
+
+## 2026-12-04 daily check (scheduled run)
+- Gmail (last 2 days): Google auto-reply Dec 3 12:06 PM ET to our reactivation form, new case 7-7240000041746: "processing your request... expect an email from one of our support agents within the next 5 business days" (so by ~Dec 10). Not a request for info. No new reply on case 4-0316000041441.
+- Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 27-Dec 3: 0 clicks, 0 impr, $0. Grant still treated as deactivated (Rajani Nov 30) until Google says otherwise.
+- No changes made. CHIEF_OF_STAFF.md status not changed.
