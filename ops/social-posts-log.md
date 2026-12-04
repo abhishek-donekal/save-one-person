@@ -160,3 +160,4 @@ NEWVIDEO 2026-12-04
 - 2026-12-04 10:35 AM: Lauren 'do billionaire follow up spot' -> Billionaire ep 2 'Every Newsroom Gets One' SCHEDULED today 7:33 PM ET: IG (Madisyn collab)+FB reel+TikTok 454302394, YouTube Short (SUBSCRIBE end) 454302449. Not on her personal FB.
 - 2026-12-04 12:05 PM: Lauren loved ep2, asked for bigger website address -> bottom band URL 78px + donate line 44px, end-card URL 64px. Files replaced; Metricool posts re-pointed.
 - 2026-12-04 12:02 PM: Lauren 'let's use your line' -> ep2 end-card headline now 'Enough talk. Let's save one.' (approved tagline; don't use Branson's or Nike's slogans). Voiceover line 'or a medical miracle' pending Luvvoice captcha (Lauren must click).
+- 2026-12-04 12:11 PM: Metricool ep2 posts re-pointed to updated videos: IG/FB/TT 454450590, YT 454450623 (still 7:33 PM). Medical-miracle VO still waiting on Lauren's captcha click.
