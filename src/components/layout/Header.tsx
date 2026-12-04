@@ -15,7 +15,6 @@ const NAV_LINKS: { href: string; label: string; external?: boolean }[] = [
   { href: '/media', label: 'Media' },
   { href: '/future', label: 'Future' },
   { href: '/faq', label: 'FAQ' },
-  { href: '/shop', label: 'Gifts That Give' },
   { href: '/contact', label: 'Contact' },
 ]
 
