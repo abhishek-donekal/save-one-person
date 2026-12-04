@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import { ORG_EIN } from '@/lib/org'
 import DonateForm from './DonateForm'
-import GivingTuesdayBanner from '@/components/ui/GivingTuesdayBanner'
 
 export const metadata: Metadata = {
   title: 'Donate: Help Patients Find a Living Donor',
@@ -35,7 +34,6 @@ export default function DonatePage() {
       </div>
 
       {/* Giving Tuesday 2026 link: hides itself after Dec 2, 2026 */}
-      <GivingTuesdayBanner />
 
       <div className="page-content">
         <div className="container">
