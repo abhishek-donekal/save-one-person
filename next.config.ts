@@ -59,6 +59,7 @@ const nextConfig: NextConfig = {
       { source: "/walker", destination: "/urgent-requests/walker-danek", permanent: false },
       { source: "/gavin", destination: "/urgent-requests/gavin-durham", permanent: false },
       { source: "/karen", destination: "/urgent-requests/karen-zabriskie", permanent: false },
+      { source: "/brittany", destination: "/urgent-requests/brittany-hood", permanent: false },
       // ---- Static WordPress pages -> new IA ----
       { source: "/about-us", destination: "/about", permanent: true },
       { source: "/ambassadors", destination: "/", permanent: false }, // Ambassadors page taken down
