@@ -215,3 +215,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail (last 2 days): Google auto-reply Dec 3 12:06 PM ET to our reactivation form, new case 7-7240000041746: "processing your request... expect an email from one of our support agents within the next 5 business days" (so by ~Dec 10). Not a request for info. No new reply on case 4-0316000041441.
 - Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 27-Dec 3: 0 clicks, 0 impr, $0. Grant still treated as deactivated (Rajani Nov 30) until Google says otherwise.
 - No changes made. CHIEF_OF_STAFF.md status not changed.
+
+## 2026-12-05 daily check (scheduled run)
+- Gmail (last 3 days): nothing new since Dec 3. Noted for the record: Rajani's Dec 3 12:08 PM ET reply on case 4-0316000041441 (after our 11:57 follow-up) was the same "deactivated for Website Policy / cannot approve saveonepersonnow.org" template as Nov 30, with no new specifics. Official reactivation case 7-7240000041746 (Dec 3 auto-reply): agent reply expected within 5 business days (~Dec 10).
+- Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 28-Dec 4: 0 clicks, 0 impr, $0. Still treated as deactivated.
+- No changes made. CHIEF_OF_STAFF.md status not changed.
