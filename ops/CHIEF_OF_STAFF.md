@@ -22,6 +22,9 @@ Wednesday/Friday social-post tasks read. Lauren (the founder) can change any rul
 - Go Bless Yourself is a separate business, but Lauren wants it featured in the weekly Save One Alert email.
 - Only email people on Lauren's own opted-in list. No cold emails, no scraped addresses.
 
+## Save One Alert variety (Lauren, Dec 6, 2026)
+- Don't use Torrey Greene's miracle story in every Save One Alert. Rotate the archive/feature panel each week (e.g. Elaine on FOX 5, Save One Person units, Madisyn Shipman, other success stories).
+
 ## Monday — Chief of Staff
 1. **Pick the TWO People of the Week** (Lauren, 2026-11-16). **William Fritts is ALWAYS Person of the Week #1
    until he finds a living kidney donor.** Person #2 rotates: read `ops/person-of-the-week-log.md` and pick the
