@@ -104,3 +104,19 @@ All: standard $25K Presenting Sponsor tier only; added "sponsors have no role in
 | 2026-12-04 | Satellite Healthcare (nonprofit dialysis) | Marsha Dodd | doddm@satellitehealth.com | BusinessWire 2022 (may be stale) | sent |
 | 2026-12-04 | OrganOx (Terumo) | Emma Yang, Health+Commerce (media agency) | emma@healthandcommerce.com | OrganOx/ProCure release | sent, asked to forward |
 Checked and skipped: Organ Recovery Systems (no public email), U.S. Renal Care (admissions inbox only), Dialyze Direct, Renalytix (no contact).
+
+## Dec 7 (Mon) batch - drafted Dec 5, queued to send Monday ~9 AM ET
+Same $25K Presenting Sponsor offer, "call with our team", no personal promises. Letters in /home/claude/pitches2/.
+| Company | To | Source / hook |
+|---|---|---|
+| Hansa Biopharma | media@hansabiopharma.com | press contact; highly sensitized patients |
+| Eledon Pharmaceuticals | jurban@cglife.com (agency) | press release contact; graft longevity |
+| ProKidney | audrafriis@sambrown.com (agency) | press release contact; CKD |
+| Unicycive | info@unicycive.com | website; dialysis patients |
+| Dialysis Clinic, Inc. | information@dciinc.org | website; nonprofit dialysis provider |
+| Immucor | marketinginformation@immucor.com | website; transplant diagnostics |
+| Nipro Medical | info@nipromed.com | website; Doral FL (local angle) |
+| B. Braun | allison.longenhagen@bbraunusa.com | press contact |
+| Calliditas Therapeutics | asa.hillsten@calliditas.com | IR contact; IgA nephropathy |
+| Outset Medical | media@outsetmedical.com | press release contact (Jennifer Sipple); Tablo dialysis |
+Travere skipped (grant target, don't pitch).
