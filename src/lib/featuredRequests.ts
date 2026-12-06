@@ -3,6 +3,46 @@
 // unless a database row with the same slug exists, which takes precedence.
 export const FEATURED_REQUESTS = [
   {
+    id: 'featured-mason-burke',
+    slug: 'mason-burke',
+    patient_name: 'Mason Burke',
+    title: '2-Year-Old Mason Burke of Las Vegas, Nevada Needs a Living Kidney Donor',
+    medical_condition: 'Renal Dysplasia (Stage 4 Chronic Kidney Disease)',
+    story_text: `💛 Mason Burke, 2 years old, needs a living kidney donor.
+
+Mason is a happy, adventurous little boy from Las Vegas, Nevada. He was born with renal dysplasia, a condition that affects how the kidneys develop. When he was only a few months old, a virus led to hospital bloodwork and an ultrasound that showed both of his kidneys were smaller than normal.
+
+Today Mason has stage 4 chronic kidney disease. He takes medication three times a day and has bloodwork every month. So far he has avoided dialysis, and his family's hope is a preemptive transplant from a living kidney donor. His mom and dad are not able to donate.
+
+His mom, Shannen, says: "This is his entire life. This is all he'll ever know." Because he is so young, he will likely need more than one transplant in his lifetime.
+
+Mason adores his big brothers and runs around like he has all the energy in the world. "I will take all the energy he's got," Shannen says.
+
+🩺 HOW YOU CAN HELP MASON
+
+1. Get screened to be his living kidney donor. Mason's transplant team is at Lucile Packard Children's Hospital Stanford. To register as his donor, call transplant coordinator Johanna Smith at 650-724-8236. Starting the screening does not commit you to donating.
+
+2. Not a match? Through a paired kidney exchange, you can donate to someone else while another person donates to Mason.
+
+3. Can't donate? Please share Mason's story. His family says you don't have to be the one who can help: sharing his story could put it in front of someone who is.
+
+Mason's family shares updates in the Facebook group "Mighty Mason needs a Kidney."
+
+As reported by 8 News Now (KLAS), December 4, 2026.
+
+No one should die because their story wasn't told.`,
+    image_url: '/images/urgent/mason-burke.jpg' as string | null,
+    donor_form_url: 'https://kidneysforkids.org/kidney-stories/mason-burke/',
+    donor_form_label: "Be Mason's Living Kidney Donor →",
+    contact_phone: '650-724-8236',
+    social_other: 'https://www.facebook.com/groups/1615738413401675',
+    donation_goal: null,
+    donation_raised: 0,
+    urgent: true,
+    published: true,
+    status: 'open',
+  },
+  {
     id: 'featured-walker-danek',
     slug: 'walker-danek',
     patient_name: 'Walker Danek',

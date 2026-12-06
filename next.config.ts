@@ -57,6 +57,7 @@ const nextConfig: NextConfig = {
         permanent: false,
       },
       { source: "/walker", destination: "/urgent-requests/walker-danek", permanent: false },
+      { source: "/mason", destination: "/urgent-requests/mason-burke", permanent: false },
       { source: "/gavin", destination: "/urgent-requests/gavin-durham", permanent: false },
       { source: "/karen", destination: "/urgent-requests/karen-zabriskie", permanent: false },
       { source: "/brittany", destination: "/urgent-requests/brittany-hood", permanent: false },
