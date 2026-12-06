@@ -1,0 +1,67 @@
+{
+ "src": "public/social/shorts/short-26.mp4",
+ "out": "public/social/week-2026-12-07/short-thu-organ-donation.mp4",
+ "yt_out": "public/social/week-2026-12-07/yt-thu-organ-donation.mp4",
+ "box": [
+  214,
+  349,
+  292,
+  383
+ ],
+ "title": [
+  "DID YOU",
+  "KNOW?"
+ ],
+ "segs": [
+  [
+   11.76,
+   17.46
+  ],
+  [
+   22.08,
+   39.2
+  ]
+ ],
+ "caps": [
+  [
+   11.76,
+   13.6,
+   "The problem is, in the U.S.,"
+  ],
+  [
+   13.6,
+   17.46,
+   "17 people die a day waiting for an organ donor."
+  ],
+  [
+   22.08,
+   23.4,
+   "So the problem is,"
+  ],
+  [
+   23.4,
+   25.86,
+   "there's so much wait time looking for that miracle match,"
+  ],
+  [
+   26.12,
+   30.68,
+   "waiting for someone to die in order to save a person's life."
+  ],
+  [
+   30.94,
+   32.4,
+   "That's the problem."
+  ],
+  [
+   32.4,
+   35.08,
+   "There's so much time that a person has to wait,"
+  ],
+  [
+   35.52,
+   38.2,
+   "and we want to change that."
+  ]
+ ]
+}
