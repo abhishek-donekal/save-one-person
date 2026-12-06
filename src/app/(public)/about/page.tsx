@@ -67,8 +67,8 @@ const CTO: Person = {
   image: `${STORAGE}/team/cto-abhishek.jpg`,
   body: [
     'Abhishek holds a Master’s in Data Science & Artificial Intelligence from Florida International University (FIU) and works as an AI Engineer, designing and implementing intelligent systems that turn data into real-world impact.',
-    'As Chief Technology Officer, he leads technology and the entire digital platform for Save One Person — architecting the website, site-wide search, the native shop, and the AI-powered outreach that brings urgent patient stories to the right people at the right time.',
-    'His focus is building a fast, reliable, and modern foundation so the mission can scale — using automation and AI to reach more donors, share more stories, and ultimately help save more lives.',
+    'As Chief Technology Officer, he leads technology and the entire digital platform for Save One Person, architecting the website, site-wide search, the native shop, and the AI-powered outreach that brings urgent patient stories to the right people at the right time.',
+    'His focus is building a fast, reliable, and modern foundation so the mission can scale, using automation and AI to reach more donors, share more stories, and ultimately help save more lives.',
   ],
 }
 
