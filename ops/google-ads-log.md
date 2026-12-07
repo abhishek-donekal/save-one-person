@@ -225,3 +225,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail (last 3 days): nothing new from Google. Reactivation case 7-7240000041746: only the Dec 3 auto-reply (agent reply expected by ~Dec 10). Case 4-0316000041441: no new reply.
 - Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 29-Dec 5: 0 clicks, 0 impr, $0. Still treated as deactivated.
 - No changes made. CHIEF_OF_STAFF.md status not changed.
+
+## 2026-12-07 daily check (scheduled run)
+- Gmail (last 2-3 days): nothing new from Google. Reactivation case 7-7240000041746: still only the Dec 3 auto-reply (agent reply expected by ~Dec 10). Case 4-0316000041441: no new reply.
+- Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 7-Dec 6: 0 clicks, 2 impr, $0. Still treated as deactivated.
+- No changes made. CHIEF_OF_STAFF.md status not changed.
