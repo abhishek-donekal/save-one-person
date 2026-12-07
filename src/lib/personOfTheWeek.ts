@@ -4,10 +4,10 @@
 // Set `enabled: false` to turn the pop-up off.
 export const PERSON_OF_THE_WEEK = {
   enabled: true,
-  weekOf: '2026-11-30-walker',
-  name: 'Walker Danek',
-  headline: '19-month-old Walker needs a living kidney donor.',
-  detail: 'Stage 4 kidney disease. Any blood type can help. One person could be his Christmas miracle.',
-  slug: 'walker-danek',
-  image: '/images/urgent/walker-danek.jpg',
+  weekOf: '2026-12-07',
+  name: 'Mason Burke',
+  headline: '2-year-old Mason needs a living kidney donor.',
+  detail: 'Stage 4 kidney disease. His mom and dad can’t donate. You could be his holiday miracle.',
+  slug: 'mason-burke',
+  image: '/images/urgent/mason-burke.jpg',
 }

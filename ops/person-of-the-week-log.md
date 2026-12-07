@@ -1,4 +1,5 @@
 # Person of the Week log (newest first)
+- 2026-12-07: Mason Burke (pop-up, posts + weekly Save One Alert; Lauren chose him Dec 6) — mason-burke. William Fritts still pinned first on Urgent Requests.
 - 2026-12-02: SAVE ONE PERSON ALERT video: Walker Danek (newest on Urgent Requests, needs a living kidney donor) — walker-danek. Tall + wide v4 videos in public/social/2026-12-02/; Metricool drafts 450791728 (YT), 450791744 (IG+TikTok), 450791777 (FB) for Wed 12-02 1:03 PM ET, awaiting Lauren's OK.
 - 2026-11-30: William Fritts (#1, pop-up, weekOf 2026-11-30) — help-william-find-a-living-kidney-donor
 - 2026-11-30: Gavin Durham (#2, posts + weekly Save One Alert) — gavin-durham. (Nicholas Rodriguez not used: still waiting for Lauren's YES and no page yet.) Live Urgent Requests API could not be reached from the cloud run; order taken from the site's built-in list.
