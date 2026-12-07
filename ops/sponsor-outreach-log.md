@@ -120,3 +120,5 @@ Same $25K Presenting Sponsor offer, "call with our team", no personal promises. 
 | Calliditas Therapeutics | asa.hillsten@calliditas.com | IR contact; IgA nephropathy |
 | Outset Medical | media@outsetmedical.com | press release contact (Jennifer Sipple); Tablo dialysis |
 Travere skipped (grant target, don't pitch).
+
+- 2026-12-07 9:13 AM ET | SENT all 10 Dec 7 sponsor letters ($25K 2027 Presenting Sponsor, no promises, ask for a call with our team; inline logo + press footer FOX 5 / Tony Robbins Podcast / 1010 WINS): Hansa Biopharma, Eledon (via CG Life), ProKidney (via Sam Brown), Unicycive, Dialysis Clinic Inc., Immucor, Nipro Medical, B. Braun, Calliditas, Outset Medical. Gmail msg ids 1a250d9fb72405ad, 1a250da37ea76f3f, 1a250da6cf6824ca, 1a250daa3979351a, 1a250dadb960854b, 1a250db11bbb9026, 1a250db468a7b572, 1a250db7d947efa6, 1a250dbb460eff3e, 1a250dbeb6f2a7b6.
