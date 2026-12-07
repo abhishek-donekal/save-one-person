@@ -195,3 +195,21 @@ NEWVIDEO 2026-12-07
 | 2026-12-07 | Mon | Person of the Week: William Fritts (#1, type O, /help-william) + Mason Burke (#2, 2, Las Vegas, stage 4 CKD, Stanford coordinator Johanna Smith 650-724-8236, /mason), per ops/this-week.md. Living-donor ask only, banner /become-a-donor, no money. Script ops/social/potw-graphic-2026-12-07.py; captions public/social/2026-12-07/captions.txt. Mason newsroom drama not used (voice still pending) | public/social/2026-12-07/person-of-the-week-william-mason.jpg (1080x1350; commit 26558d9, Vercel success) | PROPOSED: sent to Lauren ~6 AM ET; proposed 5:00 PM ET (12:03 Short #19 draft + 7:03 PM approved stress/gratitude already today); personal FB asked (Monday share day); nothing scheduled |
 2026-12-07 Short #19 sent for OK (drafts: IG+TT 456874387, FB 456874577, YT 456874592; 12:03 PM)
 - 2026-12-07 7:25 AM: Lauren asked for Mason as BREAKING NEWS with voiceover + how to reach out. Built public/social/dramas/potw-mason-breaking.mp4 (28.5s, Luvvoice Jenny VO, top banner 'HOW TO HELP: Call Stanford Children's 650-724-8236', end card How to Help box + saveonepersonnow.org/mason) and -youtube (31.5s w/ SUBSCRIBE). Shown to Lauren; not scheduled.
+
+## 2026-12-07 (Mon) — Weekly fundraising pitches: 10 Gmail DRAFTS waiting for Lauren's OK (nothing sent)
+Checked first: Gmail Sent + all ops logs (excluded Nexstar and Community Foundation of Broward, both already emailed). Each letter: inline heart logo, "What X gains" section, ask for the organization (no patient tie), "living kidney donor", press footer FOX 5 (Elaine DeLeon) / Tony Robbins Podcast / 1010 WINS Top 50 Heroes. From: Save One Person.
+| Org | To | Source of email | Ask | Gmail draft |
+|---|---|---|---|---|
+| Orlando Health (also has online Community Sponsorship Form) | CommunityRelations@OrlandoHealth.com | orlandohealth.com/about-us/community-involvement/community-sponsorship | $25K Presenting Sponsor | r6160719024042458367 |
+| AmeriHealth Caritas (Florida Medicaid plan) | cvickers@amerihealthcaritas.com (Dir. Community Investment) | amerihealthcaritas.com/community-investment | $25K | r-9007714716990021412 |
+| Healthfirst (NYC) | pressinquiries@healthfirst.org (Bill Abrams) | healthfirst.org newsroom (Westchester SC sponsorship) | $25K | r4322193782915759874 |
+| EmblemHealth (NYC) | neighborhood@emblemhealth.com | emblemhealth.com/news (heart health / BoardCon) | $25K | r8450404115242464199 |
+| Strive Health (kidney care; living-donor leave) | nleatherman@strivehealth.com | strivehealth.com/news | $25K | r8306254727401960249 |
+| Interwell Health (kidney care) | media@interwellhealth.com | interwellhealth.com news | $25K | r-3181496421949848273 |
+| OPKO Health (Miami HQ) | contact@opko.com | opko.com/company | $25K | r7528185543309141941 |
+| Jabil Cares Foundation (St. Pete; 2026-27 grants open) | JabilCares_Foundation@Jabil.com | jabil.com/.../jabil-cares-foundation.html | $25K grant | r2667478898750138488 |
+| Monogram Health (in-home CKD care) | Jacob.Westfall@MonogramHealth.com | GlobeNewswire release Mar 10 2026 | $25K | r8193124075380728654 |
+| Cross Country Healthcare (Boca Raton; now private) | kvargasinka@crosscountry.com | BusinessWire release Mar 2026 | $25K | r-503188329913540545 |
+Portal-only (offered to prepare, nothing submitted): Dr. Scholl Foundation (LOI Jan 1-31, 2027, grantinterface); Marino Family Charitable Foundation (Boca; Wells Fargo CyberGrants, by May 31); MVP Health Care (Benevity form); Community Foundation for Palm Beach & Martin (LOI due Dec 18, weak fit).
+Checked and rejected (don't re-research): Fox Corp, Paramount, Charter, iHeart, Audacy, Cox, Channel 7/Ansin, Gray, Graham, TEGNA, Gannett, Fidelis, Simply/Empire, HCA, BayCare, MetroPlus, ChenMed (form only), Leon Medical (no email), Devoted, MasTec, HEICO, Brown & Brown, Hertz, Darden, Florida Crystals, TD SYNNEX, Popular, Citi Fdn, MetLife Fdn, Con Ed, Loews, Somatus (email hidden).
+Replies since Dec 3: no real funder replies; auto-replies only (DCI, Calliditas, Molina, Thermo Fisher, American Airlines). Bounce: media@egenesis.com.
