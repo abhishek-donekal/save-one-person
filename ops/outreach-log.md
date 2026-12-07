@@ -454,3 +454,17 @@ Found in Gmail: 40 drafts created ~00:00-00:07 ET Dec 7 by another task (10 fund
 Replies since last run: none needing an answer (Divine In Our Time and Inspire Hope already answered by Lauren Dec 4). BOUNCED: media@egenesis.com (Dec 4). Auto-replies: WCTV, American Airlines, Molina, Thermo Fisher. Still waiting on Lauren: Mariame reply draft r7666322680434789142.
 Still unsent older Share-the-Alert drafts re-offered today: Nov 30 (8) and Nov 23 (10).
 - 2026-12-07 (Mon Chief of Staff run) | DRAFT Save One Alert Mason Burke updated: Elaine FOX 5 panel replaces Torrey, Save One Person unit panel + Kindle books added, Giving Tuesday thank-you in Lauren's note. Live preview https://www.saveonepersonnow.org/newsletter-preview.html; inline-image preview emailed to save1person@aol.com only. Pop-up = Mason (weekOf 2026-12-07). Kit draft NOT created and welcome email NOT replaced: Kit connector says a paid Kit plan is required; send after OK via Kit web app. Not sent to anyone.
+
+## 2026-12-07 (Mon) — Podcasts (Lauren approved "SEND OUT PODCAST PITCHES"; guest pitch, 3 angles each, inline logo + press footer, no money ask)
+| Date | Type | Show | Contact | Email | Source | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-07 | Podcast | Let's Talk Transplant (Mike Lollo) | show RSS owner | hidukemedia@gmail.com | rss.buzzsprout.com/2438116.rss | SENT 1a251255f91e941a |
+| 2026-12-07 | Podcast | Let's Talk Hope (Gift of Hope) | producer Rivet360 (RSS) | podcastadmin@rivet360.com | feeds.transistor.fm/lets-talk-hope | SENT 1a25125933997a7c |
+| 2026-12-07 | Podcast | Hot Topics in Kidney Health (NKF) | show inbox | NKFpodcast@kidney.org | episode notes | SENT 1a25125c640f3559 |
+| 2026-12-07 | Podcast | Gift of Life: The Organ Transplant Podcast | show inbox | giftoflifepodcast@gmail.com | episode notes | SENT 1a25125f8221678c |
+| 2026-12-07 | Podcast | The Journey Continues (NKFI, Monica Fox) | producer Rivet360 (RSS) | nkfi@rivet360.com | feeds.transistor.fm/the-journey-continues | SENT 1a251262b2f3ce93 |
+| 2026-12-07 | Podcast | The Miracle Files (Holly Worthington & Emily Jones) | story inbox | themiraclefilespodcast@gmail.com | episode notes | SENT 1a251265c020c92f |
+| 2026-12-07 | Podcast | The Miracle Path Podcast (Kylie & Julie) | show inbox | themiraclepathpodcast@gmail.com | RSS | SENT 1a251268d3ec138c |
+| 2026-12-07 | Podcast | Witness the Wonder (Christina Smith) | show inbox | witnessthewonder@outlook.com | podseeker listing | SENT 1a25126c16d0231f |
+| 2026-12-07 | Podcast | Kidney Kings (Sam Yates) | RSS owner | sam@yatespro.com | rss.buzzsprout.com/2552970.rss | SENT 1a25126f087f31e0 |
+Only 9 verified emails found. Skipped (already pitched/form only/no email): Everyday Miracles, Kidney Transplant Conversations, Donor Diaries, Transplant Talks, Spirit Radio Stories of Hope (form), This Thing Called Life, Life Donated, Gifted Life (form), Miracle Voices (form), GPS (Christ-centered evangelism, poor fit).
