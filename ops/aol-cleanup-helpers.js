@@ -9,10 +9,15 @@ window.KEEP={test:t=>{const n=t.replace(/0/g,'o').replace(/[íìï1|]/g,'i');ret
 window.rowsInfo=()=>[...document.querySelectorAll('main [role=row]')].map(r=>{const t=[...r.querySelectorAll('[title*="@"]')].map(e=>e.getAttribute('title'));const em=(t[0]||'');return {r,dom:em.split('@').pop().toLowerCase(),from:em.toLowerCase(),txt:r.innerText.replace(window.STRIP,'').replace(/\s+/g,' '),cb:r.querySelector('input[type=checkbox]')}});
 window.doSearch=async q=>{const i=document.querySelector('input[aria-label=Search]');const set=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set;i.focus();set.call(i,q);i.dispatchEvent(new Event('input',{bubbles:true}));await sleep(300);i.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',code:'Enter',keyCode:13,bubbles:true}));await sleep(3800);};
 window.scroller=()=>{let sc=document.querySelector('main [role=grid]');while(sc&&sc.scrollHeight<=sc.clientHeight+5)sc=sc.parentElement;return sc;};
+// Strict keep filter for known bulk marketers (Dec 6 night): keeps only real-account/personal rows.
+window.KS=/\bRe:|\bFwd?:|receipt|invoice|order (#|confirm|number|no\.)|your order|payment (received|confirm)|refund|security code|passcode|password|statement is|save one person|donat/i;
+// Never select Lauren's own mail (search shows her sent rows as "me" / save1person@aol.com).
+window.ME=x=>x.from=='save1person@aol.com'||/^me\b/i.test(x.txt);
+// Scope searches to the Inbox: https://mail.aol.com/f/search?keyword=from%3A<domain>&folders=1 (folders=4 = Recently Deleted). Plain search spans ALL folders incl. Sent.
 window.LOG=window.LOG||{};window.KEPT=window.KEPT||{};
 window.delDom=async(domain,domRe,keep)=>{keep=keep||KEEP;domRe=domRe||new RegExp('(^|\\.)'+domain.replace(/\./g,'\\.')+'$');await doSearch('from:'+domain);let total=0;const keptSet=new Set();
  for(let round=0;round<80;round++){const sc=scroller();if(sc)sc.scrollTop=0;await sleep(600);let ticked=0;const seenK=new Set();
-  for(let s=0;s<4;s++){for(const x of rowsInfo()){const k=x.from+'|'+x.txt.slice(0,80);if(seenK.has(k))continue;seenK.add(k);if(!domRe.test(x.dom))continue;if(keep.test(x.txt)){keptSet.add(x.txt.slice(0,70));continue;}if(x.cb&&!x.cb.checked){x.cb.click();ticked++;await sleep(40);}}if(ticked>=40)break;const sc2=scroller();if(!sc2)break;const b=sc2.scrollTop;sc2.scrollTop+=sc2.clientHeight*0.9;await sleep(700);if(sc2.scrollTop==b)break;}
+  for(let s=0;s<4;s++){for(const x of rowsInfo()){const k=x.from+'|'+x.txt.slice(0,80);if(seenK.has(k))continue;seenK.add(k);if(ME(x))continue;if(!domRe.test(x.dom))continue;if(keep.test(x.txt)){keptSet.add(x.txt.slice(0,70));continue;}if(x.cb&&!x.cb.checked){x.cb.click();ticked++;await sleep(40);}}if(ticked>=40)break;const sc2=scroller();if(!sc2)break;const b=sc2.scrollTop;sc2.scrollTop+=sc2.clientHeight*0.9;await sleep(700);if(sc2.scrollTop==b)break;}
   if(!ticked)break;[...document.querySelectorAll('header button')].find(b=>b.getAttribute('aria-label')=='Delete').click();total+=ticked;await sleep(2500);}
  LOG[domain]=(LOG[domain]||0)+total;KEPT[domain]=keptSet.size;return domain+': deleted '+total+', kept '+keptSet.size;};
 window.runQ=async list=>{window.QOUT=window.QOUT||[];for(const d of list){try{QOUT.push(await delDom(d));}catch(e){QOUT.push(d+' ERR '+e);}}QOUT.push('DONE');};
