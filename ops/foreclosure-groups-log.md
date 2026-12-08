@@ -18,3 +18,14 @@ Posted as the Page "South Florida Foreclosure Report" (never Lauren's name). Lau
 | 2026-12-07 (run 2) | Miami Real Estate Investor | facebook.com/groups/MiamiRealEstateInvestor | 42.9K | Skipped (not joined): rules allow property listings only |
 | 2026-12-07 (run 2) | Miami Real Estate Investments | facebook.com/groups/MREIG | 21K | Skipped (not joined): rules ban self-promotion/links |
 | 2026-12-07 (run 2) | Palm Beach County, South Florida Real Estate Deals | facebook.com/groups/235374777467976 | 9.7K | Skipped (not joined): rules ban self-promotion/links |
+| 2026-12-08 | Florida Real Estate Connections & Investors | facebook.com/groups/1914161822244920 | 43K | Joined, NOT posted: admins review each member before first post |
+| 2026-12-08 | Broward County - Buy - Sell - Rent - Invest Real Estate Properties | facebook.com/groups/800299180313157 | 49.7K | Skipped (not joined): rules allow FL property for sale/rent only |
+| 2026-12-08 | Florida Real estate Investors/cash buyer | facebook.com/groups/939189196804053 | 109K | Skipped (not joined): no posts in last month (posts appear held) |
+| 2026-12-08 | Cash Buyers Florida | facebook.com/groups/360564564552519 | 80.2K | Posted (7 auctions Dec 8-10), REMOVED immediately (auto-moderation) |
+| 2026-12-08 | Florida Foreclosure Wholesale Distressed Property Cash Buyers List | facebook.com/groups/floridaforeclosurewholesaledistressedpropertylist | 35.3K | Posted (reworded), PENDING admin approval |
+
+### Status check 2026-12-08 ("Your content" in each group)
+None of the Dec 7 posts are published:
+- Removed: South Florida Off Market Deals; miami real estate investors (1548432032097696); South Florida Real Estate Investors 91K (1 removed, 1 pending)
+- Pending admin approval: Miami Real Estate Investors (145208608836348); FLORIDA FORECLOSURES; Wholesalers and Investors Miami Florida
+- No Facebook-level spam warning in notifications. Run stopped after 2 posts: link posts from the Page are being removed or held, so more volume risks a spam flag. Needs Lauren's call on approach.
