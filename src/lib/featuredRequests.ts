@@ -95,7 +95,7 @@ I dream of finishing college, becoming a physician assistant, traveling, and wat
 
 🩺 HOW YOU CAN HELP MARIAME
 
-1. Get screened to be her living kidney donor. Mariame's transplant team is at Penn Medicine. Fill out Penn's free, confidential screening form (button above), or call Penn Medicine at 215-662-6200. Starting the screening does not commit you to donating.
+1. Get screened to be her living kidney donor. Mariame's transplant team is at Penn Medicine. Fill out Penn's free, confidential screening form (button above), or call Penn Medicine at 215-662-6200. You can also apply through Lehigh Valley Health Network's living donor referral: https://www.lvhn.org/livingdonor. Starting the screening does not commit you to donating.
 
 2. Mariame's blood type is O+. The transplant team will tell you if you could be a match.
 
@@ -104,11 +104,11 @@ I dream of finishing college, becoming a physician assistant, traveling, and wat
 4. Can't donate? Please share Mariame's story. Someone you know could be her match.
 
 No one should die because their story wasn't told.`,
-    image_url: '/images/urgent/mariame-guilavogui.jpg' as string | null,
+    image_url: '/images/urgent/mariame-guilavogui-photo.jpg' as string | null,
     donor_form_url: 'http://penntransplant.donorscreen.org',
     donor_form_label: "Be Mariame's Living Kidney Donor (Penn Medicine) →",
     contact_email: 'f.diallo68@icloud.com',
-    contact_phone: '610-507-0904',
+    contact_phone: null as string | null,
     social_other: null as string | null,
     donation_goal: null,
     donation_raised: 0,
