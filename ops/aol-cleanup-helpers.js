@@ -31,3 +31,12 @@ window.runQ=async list=>{window.QOUT=window.QOUT||[];for(const d of list){const 
 // Delete one sender ADDRESS only (e.g. store-news@amazon.com) while keeping the brand's order/shipping addresses:
 window.ME0=window.ME0||window.ME;window.ADDR=null;window.ME=x=>ME0(x)||(ADDR&&x.from!==ADDR);
 window.delAddr=async(addr,keep)=>{ADDR=addr;try{return await delDom(addr,/./,keep||KS);}finally{ADDR=null;}};
+// Dec 8 01:14 run: delete by sender DISPLAY NAME across rotating spoof domains (row text starts with the sender name).
+// Usage: runQ([{match:'"Go Viral Story"',re:/^\W?Go\s?Viral\s?Story/i}, 'domain.com', ...]). NEVER domain-delete oknotify2.com (OkCupid) or talklinecommunications.com (Jewish charities).
+window.delMatch=async(q,rowRe,keep)=>{keep=keep||KS;history.pushState({},'','/f/search?keyword='+encodeURIComponent(q)+'&folders=1');dispatchEvent(new PopStateEvent('popstate',{state:{}}));await sleep(5000);let total=0;
+ for(let round=0;round<200;round++){const sc=scroller();if(sc)sc.scrollTop=0;await sleep(600);let ticked=0;const seenK=new Set();
+  for(let s=0;s<25;s++){for(const x of rowsInfo()){const k=x.from+'|'+x.txt.slice(0,80);if(seenK.has(k))continue;seenK.add(k);if(ME(x)||!rowRe.test(x.txt)||keep.test(x.txt))continue;if(x.cb&&!x.cb.checked){x.cb.click();ticked++;await sleep(40);}}if(ticked>=40)break;const sc2=scroller();if(!sc2)break;const b=sc2.scrollTop;sc2.scrollTop+=sc2.clientHeight*0.9;await sleep(700);if(sc2.scrollTop==b)break;}
+  if(!ticked)break;for(const x of rowsInfo()){if(x.cb&&x.cb.checked&&(ME(x)||!rowRe.test(x.txt)||keep.test(x.txt)))x.cb.click();}[...document.querySelectorAll('header button')].find(b=>b.getAttribute('aria-label')=='Delete').click();total+=ticked;await sleep(2500);}
+ LOG['match:'+q]=(LOG['match:'+q]||0)+total;return 'match '+q+': deleted '+total;};
+window.runQ=async list=>{window.QOUT=window.QOUT||[];for(const d of list){if(d&&typeof d==='object'&&d.re){try{QOUT.push(await delMatch(d.match,d.re));}catch(e){QOUT.push(d.match+' ERR '+e);}continue;}const [dd,k]=Array.isArray(d)?d:[d];try{QOUT.push(await delDom(dd,null,k));}catch(e){QOUT.push(dd+' ERR '+e);}}QOUT.push('DONE');};
+// Never start a second runQ while one is running (two chained starts ran concurrently on Dec 8).
