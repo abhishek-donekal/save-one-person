@@ -29,6 +29,11 @@ export default async function SuccessStoriesPage() {
           <p style={{ marginTop: 24, fontSize: 18, color: 'rgba(255,255,255,0.75)', lineHeight: 1.7 }}>
             Behind every statistic is a human being. These are the stories of people who found hope, found their match, and got a second chance at life — because someone heard their story.
           </p>
+          <p style={{ marginTop: 16, fontSize: 15 }}>
+            <Link href="/blog/strangers-who-said-yes-living-kidney-donors-found-through-the-media" style={{ color: 'var(--emerald-soft)', fontWeight: 600 }}>
+              Read: Strangers who said yes, 6 living donors found through TV, radio and the news →
+            </Link>
+          </p>
         </div>
       </div>
 

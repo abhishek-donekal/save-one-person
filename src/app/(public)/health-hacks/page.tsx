@@ -4,8 +4,8 @@ import { HEALTH_HACKS, YOUTUBE_CHANNEL } from '@/lib/healthHacks'
 import DonateCallout from '@/components/ui/DonateCallout'
 
 export const metadata: Metadata = {
-  title: 'Health Hacks Videos by Lauren Finkelstein',
-  description: 'Quick, practical Health Hacks videos from Save One Person founder Lauren Finkelstein on healthy living for mind, body and faith.',
+  title: 'Health Hacks: Quick Healthy-Living Tips from Lauren Finkelstein',
+  description: 'Free short Health Hacks videos from Save One Person founder Lauren Finkelstein: simple everyday habits for food, energy, mind, body and faith. Personal tips, not medical advice.',
   alternates: { canonical: '/health-hacks' },
 }
 

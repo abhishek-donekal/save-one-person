@@ -13,7 +13,10 @@ export const metadata: Metadata = {
   title: { absolute: 'Save One Person — Help Someone Find a Living Kidney Donor' },
   description:
     'Save One Person uses TV, radio and online stories to help people find living kidney donors, liver donors, bone marrow matches, and other life-saving miracles.',
-  alternates: { canonical: '/' },
+  alternates: {
+    canonical: '/',
+    languages: { en: 'https://www.saveonepersonnow.org/', es: 'https://www.saveonepersonnow.org/es' },
+  },
 }
 
 const DONATE_URL = '/donate'

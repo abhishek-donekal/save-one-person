@@ -4,10 +4,13 @@ import DonorSignupForm from './DonorSignupForm'
 import { NMDP_URL, GIFT_URL } from '@/lib/org'
 
 export const metadata: Metadata = {
-  title: 'Become a Living Kidney Donor',
+  title: 'Become a Living Kidney Donor: Free Sign-Up, No Commitment',
   description:
-    'Sign up to be a living kidney donor. When someone needs a kidney, Save One Person will reach out. Signing up never commits you to donate.',
-  alternates: { canonical: '/become-a-donor' },
+    'Sign up in one minute to be a living kidney donor. When a patient needs a kidney, Save One Person reaches out, and the transplant center handles all testing. Signing up never commits you.',
+  alternates: {
+    canonical: '/become-a-donor',
+    languages: { en: 'https://www.saveonepersonnow.org/become-a-donor', es: 'https://www.saveonepersonnow.org/es/hazte-donante' },
+  },
 }
 
 export default function BecomeADonorPage() {
@@ -19,6 +22,9 @@ export default function BecomeADonorPage() {
           <h1 className="display-lg">Be a living kidney donor.</h1>
           <p style={{ marginTop: 24, fontSize: 18, color: 'rgba(255,255,255,0.8)', lineHeight: 1.7 }}>
             Most people can live a full, healthy life with one kidney. Join our list of people willing to donate a kidney, and when someone needs one, we&apos;ll reach out to you.
+          </p>
+          <p style={{ marginTop: 16, fontSize: 14, color: 'rgba(255,255,255,0.6)' }}>
+            <Link href="/es/hazte-donante" lang="es" hrefLang="es" style={{ color: 'inherit', textDecoration: 'underline' }}>Leer en español</Link>
           </p>
         </div>
       </div>

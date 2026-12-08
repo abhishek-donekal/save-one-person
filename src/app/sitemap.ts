@@ -29,6 +29,11 @@ const STATIC_ROUTES: { path: string; changeFrequency: MetadataRoute.Sitemap[numb
   { path: '/help-william', changeFrequency: 'weekly', priority: 0.9 },
   { path: '/shop', changeFrequency: 'weekly', priority: 0.7 },
   { path: '/meaningful-holiday-gifts', changeFrequency: 'weekly', priority: 0.8 },
+  { path: '/donate-your-birthday', changeFrequency: 'monthly', priority: 0.5 },
+  { path: '/honor-card', changeFrequency: 'monthly', priority: 0.5 },
+  { path: '/es', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/es/hazte-donante', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/es/william', changeFrequency: 'weekly', priority: 0.8 },
   { path: '/privacy', changeFrequency: 'yearly', priority: 0.3 },
 ]
 

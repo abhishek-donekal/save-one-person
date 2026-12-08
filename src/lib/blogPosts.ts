@@ -29,6 +29,85 @@ export interface StaticBlogPost {
 
 export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
   {
+    id: 'static-2026-12-08-strangers-who-said-yes',
+    slug: 'strangers-who-said-yes-living-kidney-donors-found-through-the-media',
+    title: 'Strangers Who Said Yes: 6 Real Stories of Living Donors Found Through TV, Radio and the News',
+    seo_title: 'Living Kidney Donor Success Stories: Strangers Who Said Yes',
+    seo_description:
+      'Real success stories: strangers who saw a Save One Alert on PIX11, 1010 WINS or in the news and became living kidney donors. How one story can save a life.',
+    excerpt:
+      'A woman in Oklahoma. A woman in the Bronx. A mother of five in London. None of them knew the person they saved until a Save One Alert reached them. Here are their stories.',
+    featured_image_url:
+      'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/wp/2025/04/handtouchinghand.jpg',
+    image_alt: 'Two hands reaching toward each other: a living donor and the stranger they saved',
+    author: 'Save One Person',
+    category: 'Success Stories',
+    published_at: '2026-12-08T12:00:00-05:00',
+    tags: ['Success stories', 'Living kidney donor', 'Save One Alert', 'PIX11', '1010 WINS', 'Kidney swap'],
+    share_text: 'Strangers who saw one story on TV or the radio and became living kidney donors. Read their stories:',
+    show_donate: true,
+    related: [
+      { href: '/success-stories', label: 'All success stories' },
+      { href: '/become-a-donor', label: 'Join our living kidney donor list' },
+      { href: '/blog/how-living-kidney-donation-works', label: 'How living kidney donation works, step by step' },
+      { href: '/blog/not-a-match-you-can-still-help-paired-kidney-exchange', label: 'Not a match? How a kidney swap still helps' },
+      { href: '/how-to-share-a-story', label: 'How to share someone’s story (ready-to-copy posts)' },
+    ],
+    content: `People often ask us the same question: does sharing a story on TV or the radio really find a living donor? Would a stranger actually give a kidney to someone they have never met?
+
+The answer is yes. It has happened again and again. Here are six real stories from our [Success Stories](/success-stories) page, where one story reached one person, and that person said yes.
+
+## 1. Tami read a Save One Alert in Oklahoma
+
+**John Schoueten** of New Jersey had been in renal failure for two years. **Tami Brody**, who lived in Oklahoma, read a Save One Alert about him. She contacted him after she met the first basic criteria, went through testing, and was found to be a match.
+
+After a successful surgery at New York Presbyterian, John is alive and healthy, and several years later he works for the United States Army. [Read John and Tami's story](/success-stories/john-gets-his-life-saved-by-tami-after-she-reads-save-one-alert).
+
+## 2. Regina heard about Stuart on 1010 WINS
+
+In 2004, **Stuart Zimmer** was 36 and on dialysis, with dangerously high blood pressure and terrible migraines. His wife sent out an appeal, and it reached Save One Person. Lauren shared it with her media contacts, and Alice Stockton Rossini at 1010 WINS put his story on the air. It brought in hundreds of calls from people asking about donating.
+
+**Regina Grebb** from the Bronx turned out to be the needle in the haystack. She donated her kidney, and both Stuart and Regina did well after the transplant. [Read Stuart and Regina's story](/success-stories/1010-wins-radio-picks-up-save-one-alert-and-stuart-gets-a-kidney).
+
+## 3. A doctor who needed saving
+
+**Dr. Ronald Richman** spent his career as an internist in New York caring for others. Then he needed a kidney himself. PIX11's Howard Thompson featured his Save One Alert on *Help Me Howard*, and a total stranger from Florida gave him a kidney.
+
+Four years after his transplant, Dr. Richman was doing great, grateful for his health, for his wife Karen, and for the chance to watch his children grow into adults. [Read Dr. Richman's story](/success-stories/donor-match-for-dr-ronald-richman-md).
+
+## 4. From Brooklyn to London to Israel
+
+A Save One Alert about **Richard Woontyler**, a Brooklyn father of eight who needed a kidney, was shared by 1010 WINS and Vos Iz Neias. A London mother of five named **Tzivia** saw it and stepped forward. In the end, she matched with someone else: **Hodaya Amran**, a 10-year-old girl in Israel.
+
+The transplant was a success, and both donor and child are doing well. From Brooklyn to London to Israel: one story crossed an ocean. [Read Hodaya and Tzivia's story](/success-stories/save-one-alert-saves-another-child).
+
+## 5. Different faiths, one gift
+
+**Hershey Fellig**, a religious Jewish man from Los Angeles, needed a kidney. **Marisa**, a devout Catholic woman in Alabama, read about him in a Save One Alert and became his living donor. After the match was made, NBC News covered their story. [Read Hershey and Marisa's story](/success-stories/marisa-gives-kidney-to-a-stranger).
+
+## 6. Bonnie started a chain that saved up to eight lives
+
+**Bonnie LaRossa** watched a Save One Alert on PIX11 and decided to donate a kidney. She gave through a kidney swap program, and her one decision set off a chain of transplants. We later learned that her gift helped save up to eight lives. [Watch Bonnie's story](/success-stories/bonnie-larossa-saved-8-lives-kidney-swap).
+
+Want to know how a swap works? Read [Not a Match? You Can Still Help](/blog/not-a-match-you-can-still-help-paired-kidney-exchange).
+
+## What these stories have in common
+
+None of these donors knew the person they helped. They found out because a story was told: on the radio, on TV, in the news, or in an email alert. Then they took one small step. They called, wrote, or asked a transplant center about testing.
+
+Starting that step does not commit anyone to donate. Every donor in these stories went through a full medical evaluation at a transplant center first, and the transplant team made every medical decision. You can read the whole path, step by step, in [How Living Kidney Donation Works](/blog/how-living-kidney-donation-works), and check the most common worries in our [Myth vs Fact](/living-kidney-donation-myths-facts) guide.
+
+## The next success story is waiting to be written
+
+Right now, three-year-old [William Fritts](/help-william) needs a living kidney donor with type O blood. Two-year-old [Mason Burke](/urgent-requests/mason-burke) of Las Vegas needs one too. Their pages explain exactly how to ask their transplant teams about testing. And [many more people](/urgent-requests) are waiting.
+
+You might be the person who can help. Or you might know them. Every donor above was found because someone shared a story, so the most powerful thing you can do today might be to send William's or Mason's story to three people.
+
+At Save One Person, we believe no one should die because their story wasn't told.
+
+This article is for general information and is not medical advice. To learn whether you could be a living donor, talk with a transplant center.`,
+  },
+  {
     id: 'static-2026-12-01-not-a-match-paired-exchange',
     slug: 'not-a-match-you-can-still-help-paired-kidney-exchange',
     title: 'Not a Match? You Can Still Help Someone Get a Kidney: How Paired Exchange Works',
@@ -46,6 +125,7 @@ export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
     share_text: 'Not a match for someone who needs a kidney? You can still help. Here is how a kidney swap works:',
     show_donate: true,
     related: [
+      { href: '/blog/strangers-who-said-yes-living-kidney-donors-found-through-the-media', label: 'Strangers who said yes: 6 real living donor stories' },
       { href: '/become-a-donor', label: 'Join our living kidney donor list' },
       { href: '/ready-to-help', label: 'Not a match? Join the Ready to Help list' },
       { href: '/blog/how-living-kidney-donation-works', label: 'How living kidney donation works, step by step' },
@@ -241,6 +321,7 @@ Even in the hardest seasons, there are small miracles: a kind nurse, a good day,
     share_text: 'Ever wondered how living kidney donation actually works? This simple step-by-step guide explains it:',
     show_donate: true,
     related: [
+      { href: '/blog/strangers-who-said-yes-living-kidney-donors-found-through-the-media', label: 'Strangers who said yes: 6 real living donor stories' },
       { href: '/become-a-donor', label: 'Join our living kidney donor list' },
       { href: '/living-kidney-donation-myths-facts', label: 'Myth vs Fact: Living Kidney Donation' },
       { href: '/blog/how-to-find-a-living-kidney-donor', label: 'How to find a living kidney donor' },

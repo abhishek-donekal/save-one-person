@@ -10,7 +10,10 @@ export const metadata: Metadata = {
   title: 'Could You Be William’s Living Kidney Donor?',
   description:
     '3-year-old William Fritts needs a living kidney donor. Learn how you could be his donor, or share his story to help find the one person who is.',
-  alternates: { canonical: PAGE_URL },
+  alternates: {
+    canonical: PAGE_URL,
+    languages: { en: PAGE_URL, es: 'https://www.saveonepersonnow.org/es/william' },
+  },
   openGraph: {
     title: 'Could You Be William’s Living Kidney Donor?',
     description: '3-year-old William needs a living kidney donor. You could be his match, or share to help find who is.',
@@ -32,6 +35,9 @@ export default function HelpWilliamPage() {
           <p style={{ marginTop: 24, fontSize: 18, color: 'rgba(255,255,255,0.75)', lineHeight: 1.7, maxWidth: 720 }}>
             William Fritts is 3 years old and needs a living kidney donor. You could be the person who
             gives him his childhood back. And if you&apos;re not a match, sharing his story could reach the one person who is.
+          </p>
+          <p style={{ marginTop: 16, fontSize: 14, color: 'rgba(255,255,255,0.6)' }}>
+            <Link href="/es/william" lang="es" hrefLang="es" style={{ color: 'inherit', textDecoration: 'underline' }}>Leer en español</Link>
           </p>
         </div>
       </div>
