@@ -208,3 +208,28 @@ Backups for later: Boca Raton Observer (info@bocaratonobserver.com, decoded), Te
 Checked and skipped: St. John's University (Northwell already contacted), Next City, NYP/Jupiter gift shops (phone only), Books & Books, Chai Lifeline Southeast (no email).
 - 2026-12-04 2:45 PM: Printful order 1175 (Grace Hakim): reported tote (shipment 87568126) + mug (87568127) as not received, asked for reships (Lauren OK). 6 Quick Store orders today total $365.89, profit $116.67. Quick Store retail prices differ from site (mug $14, tote $32).
 - 2026-12-08 (daily social post task): public/social/tee-videos/2026-12-03.mp4 proposed as the Tue Dec 8 post (copy public/social/2026-12-08/go-bless-yourself-holiday-tee.mp4), awaiting Lauren OK; NOT posted. tee-videos/2026-12-01.mp4 (proposed Dec 3) also still unposted.
+
+## 2026-12-08 (Tue) — Tee Promoter
+- Gmail check: all 8 Dec 3 tee drafts were SENT Dec 4 (~11:54 AM ET). No replies, bounces or "no thanks" from them yet. No other tee replies.
+- Lauren replied "Ok" (Dec 3) to the whole "Still waiting for your OK" list, which included item 5 "Is the upbeat synth music OK?" for tee videos -> treat the tee-video synth music as approved.
+- Spectrum Designs: 4th follow-up (Briana Bogorodea, Dec 7) offering a call. Old reply draft r7279467565873969728 still unsent (needs Lauren's design files + Printful cost). NEW short holding reply drafted (r-1015115001018688940, to bbogorodea@ cc Jay): thanks, files coming, asks for call times. Awaiting Lauren's OK.
+- Not ours: media@egenesis.com bounce (another task). Bonfire/Minuteman Press threads belong to another task.
+- New video: public/social/tee-videos/2026-12-08.mp4 (see Videos table; commit 5985355, Vercel success).
+
+### Outreach drafts, awaiting Lauren's OK (Gmail drafts; inline logo at top + "What X gains"/"Why it fits"; signature.html footer)
+| Org | Email | Type | Hook | Source | Gmail draft | Status |
+|---|---|---|---|---|---|---|
+| TisBest Philanthropy | sales@tisbest.org | partner (corporate charity gift cards) | Charity Gift Cards for corporate holiday gifts; ask = feature SOP in a holiday collection | https://www.tisbest.org/business-solutions/corporate-holiday-gifts/ | r8406190117121124523 | draft |
+| NBNA Greater Fort Lauderdale Broward Chapter (Pres. Cynthia Eugene-Joseph) | gflbcc.nbna@gmail.com | group order (nurses) | founded 2015; member thank-you gift | https://nbna.org/?p=4340 | r-6238579059528924408 | draft |
+| Miami-Dade County Council PTA/PTSA | vp.organization@mdccpta.net | group order (PTAs) | $1,000 Senior Scholarships; teacher-gift idea for unit PTAs | https://www.givemiamiday.org/organization/mdccpta | r489642573001228260 | draft |
+| The Boca Raton Observer (publisher Linda Behmoiras) | info@bocaratonobserver.com | press (gift guide) | Dec 2025 "Center Stage" eras gift guide ("Healing Era") | https://bocaratonobserver.com/culture/cheers-to-the-season/ (email decoded by Dec 3 run) | r4120658702778458573 | draft |
+| Epicenter NYC | hello@epicenter-nyc.com | press NYC (newsletter) | Jackson Heights newsletter since 2020, small biz section | https://epicenter-nyc.com/contact-us | r4525609789392251947 | draft |
+| Norwood News (Bronx; EIC Síle Moloney) | norwoodnews@norwoodnews.org | press/video placement | Neighborhood Notes round-ups | https://www.norwoodnews.org/about/ | r1400144471584924499 | draft |
+| The Wave (Rockaway) | editor@rockawave.com | video placement (community news) | Rockaway Peninsula paper | https://directory-ccm.journalism.cuny.edu/outlet/?id=42 | r-1079437873195588157 | draft |
+
+Video placements prepared (submit only after Lauren's OK; we never create accounts or enter passwords):
+- Miami's Community Newspapers press-release form https://communitynewspapers.com/submit-a-press-release/ (no account; name, email, phone, up to 2,000 chars). Michael Miller never answered the Nov 19 email, so this is now OK to use (per the Nov 19 note).
+- QNS (Schneps Queens) story-idea form (schnepsmedia.typeform.com, linked from https://www.qns.com/contact-us/; no account). Note: Schneps also owns Brooklyn Paper (EIC pitched Nov 19).
+- Patch Queens Bulletin Board https://patch.com/new-york/queens/bulletinboard (Lauren posts herself with her own Patch login).
+Checked and skipped: Temple Moses (no email on site now), Hitex Marketing Group (Miami promo distributor with strong giving program; no public email found; site needs approval), Mazel & More Judaica at The Hub (phone only), Centre[3] Tees (Ontario), BKNY Printing (no email), Queens Post (now redirects to QNS), InsideHook Miami (2022, no email), Jewish Press (already in outreach-log).
+Backups for later: Bronx Times (tips@bxtimes.com; Schneps), Hitex (call 1566 NW 108 Ave, Miami), Cleveland Clinic FL is in sponsor log (skip).
