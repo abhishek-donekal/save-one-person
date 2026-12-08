@@ -15,10 +15,10 @@ window.KS=/\bRe:|\bFwd?:|receipt|invoice|order (#|confirm|number|no\.)|your orde
 window.ME=x=>x.from=='save1person@aol.com'||/^me\b/i.test(x.txt);
 // Scope searches to the Inbox: https://mail.aol.com/f/search?keyword=from%3A<domain>&folders=1 (folders=4 = Recently Deleted). Plain search spans ALL folders incl. Sent.
 window.LOG=window.LOG||{};window.KEPT=window.KEPT||{};
-window.delDom=async(domain,domRe,keep)=>{keep=keep||KEEP;domRe=domRe||new RegExp('(^|\\.)'+domain.replace(/\./g,'\\.')+'$');await doSearch('from:'+domain);let total=0;const keptSet=new Set();
+window.delDom=async(domain,domRe,keep)=>{keep=keep||KS;domRe=domRe||new RegExp('(^|\\.)'+domain.replace(/\./g,'\\.')+'$');await doSearch('from:'+domain);let total=0;const keptSet=new Set();
  for(let round=0;round<80;round++){const sc=scroller();if(sc)sc.scrollTop=0;await sleep(600);let ticked=0;const seenK=new Set();
-  for(let s=0;s<4;s++){for(const x of rowsInfo()){const k=x.from+'|'+x.txt.slice(0,80);if(seenK.has(k))continue;seenK.add(k);if(ME(x))continue;if(!domRe.test(x.dom))continue;if(keep.test(x.txt)){keptSet.add(x.txt.slice(0,70));continue;}if(x.cb&&!x.cb.checked){x.cb.click();ticked++;await sleep(40);}}if(ticked>=40)break;const sc2=scroller();if(!sc2)break;const b=sc2.scrollTop;sc2.scrollTop+=sc2.clientHeight*0.9;await sleep(700);if(sc2.scrollTop==b)break;}
-  if(!ticked)break;[...document.querySelectorAll('header button')].find(b=>b.getAttribute('aria-label')=='Delete').click();total+=ticked;await sleep(2500);}
+  for(let s=0;s<25;s++){for(const x of rowsInfo()){const k=x.from+'|'+x.txt.slice(0,80);if(seenK.has(k))continue;seenK.add(k);if(ME(x))continue;if(!domRe.test(x.dom))continue;if(keep.test(x.txt)){keptSet.add(x.txt.slice(0,70));continue;}if(x.cb&&!x.cb.checked){x.cb.click();ticked++;await sleep(40);}}if(ticked>=40)break;const sc2=scroller();if(!sc2)break;const b=sc2.scrollTop;sc2.scrollTop+=sc2.clientHeight*0.9;await sleep(700);if(sc2.scrollTop==b)break;}
+  if(!ticked)break;for(const x of rowsInfo()){if(x.cb&&x.cb.checked&&(ME(x)||!domRe.test(x.dom)||keep.test(x.txt))){x.cb.click();}}[...document.querySelectorAll('header button')].find(b=>b.getAttribute('aria-label')=='Delete').click();total+=ticked;await sleep(2500);}
  LOG[domain]=(LOG[domain]||0)+total;KEPT[domain]=keptSet.size;return domain+': deleted '+total+', kept '+keptSet.size;};
 window.runQ=async list=>{window.QOUT=window.QOUT||[];for(const d of list){try{QOUT.push(await delDom(d));}catch(e){QOUT.push(d+' ERR '+e);}}QOUT.push('DONE');};
 // scan(query,max): scroll a result list and aggregate "count/keepHits domain :: samples" into a string
@@ -26,3 +26,8 @@ window.scan=async(q,max=600)=>{if(q)await doSearch(q);const seen=new Map();let s
 // Dec 7-8 night: Inbox-scoped SPA search (no reload, helpers stay loaded). Wait for rows from the searched domain.
 window.doSearch=async(q,folder)=>{history.pushState({},'','/f/search?keyword='+encodeURIComponent(q)+'&folders='+(folder||1));dispatchEvent(new PopStateEvent('popstate',{state:{}}));const d=q.replace(/^from:/,'').toLowerCase();for(let i=0;i<20;i++){await sleep(500);const r=rowsInfo();if(r.length&&r.some(x=>x.dom.endsWith(d)))return r.length;}await sleep(1000);return rowsInfo().length;};
 // In delDom use up to 25 scroll steps per round (not 4) so domains whose newest rows are all kept are not reported as 0, and untick any checked row that is not from the domain or is Lauren's own before pressing Delete. Default keep filter: KS.
+// Dec 8 00:13 run: patches above applied in-file (25 scroll steps, untick guard, default KS). runQ accepts [domain, keepRegex] pairs.
+window.runQ=async list=>{window.QOUT=window.QOUT||[];for(const d of list){const [dd,k]=Array.isArray(d)?d:[d];try{QOUT.push(await delDom(dd,null,k));}catch(e){QOUT.push(dd+' ERR '+e);}}QOUT.push('DONE');};
+// Delete one sender ADDRESS only (e.g. store-news@amazon.com) while keeping the brand's order/shipping addresses:
+window.ME0=window.ME0||window.ME;window.ADDR=null;window.ME=x=>ME0(x)||(ADDR&&x.from!==ADDR);
+window.delAddr=async(addr,keep)=>{ADDR=addr;try{return await delDom(addr,/./,keep||KS);}finally{ADDR=null;}};
