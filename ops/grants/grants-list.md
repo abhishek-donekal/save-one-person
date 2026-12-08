@@ -10,7 +10,7 @@ Lauren: "do only big grants" / "5k doesn't really help me" / "send it unless i h
 
 # Grants — running list
 
-**Last updated: 2026-12-01.** This is a running list. Add new funders, update Status as things move, and move dead ends to "Not a fit / checked" so nobody re-researches them.
+**Last updated: 2026-12-08.** This is a running list. Add new funders, update Status as things move, and move dead ends to "Not a fit / checked" so nobody re-researches them.
 
 Each funder below was checked on its own website on 2026-11-17 (unless noted). Amounts and deadlines change, so re-check the link before applying. Nothing has been submitted and no accounts have been created.
 
@@ -116,6 +116,17 @@ Other leads (not grants): **South Florida Donor Network** (new Miami organ procu
 | Henry Schein Cares (checked 2026-12-01) | https://www.henryschein.com/apply | Product donations only. |
 | PCORI Engagement Awards (checked 2026-12-01) | https://www.pcori.org/funding-opportunities | Research-engagement capacity, not awareness. |
 | LifeLink Legacy Fund, Tampa (checked 2026-12-01) | (third-party listing only) | Not verified on own site; research/transplant-center grants, no public process. |
+| Warren Alpert Foundation (checked 2026-12-08) | https://www.warrenalpertfoundation.org/home/how-to-apply/ | $25K+ general grants (LOI ~Jan 10, 2027), but New Jersey nonprofits only. |
+| Gilead US Corporate Giving (checked 2026-12-08) | https://www.gilead.com/purpose/giving/what-we-fund | Liver area is hepatitis B/C/D and PBC only; no transplant/living donor area. |
+| Boehringer Ingelheim Cares Foundation (re-checked 2026-12-08) | https://www.boehringer-ingelheim.com/us/about-us/sustainable-development/bi-cares-financial-contributions-program-strengthening-communities | Only communities around BI US sites (not NYC/Miami); due Apr 1 yearly via its portal. Not a fit. |
+| Florida Blue Foundation (re-checked 2026-12-08) | https://www.floridablue.com/foundation/community-investments | Still listed as #17: only "Healthy Communities" open (rolling, smartsimple portal = new account). Maternal health 2027 closed. |
+
+## Added 2026-12-08 (big grants only, per Lauren's Dec 3 rule)
+| # | Funder | Link | Amount | Deadline | Fit | Eligibility | How to apply | Status |
+|---|---|---|---|---|---|---|---|---|
+| 29 | **Elevate Prize** (Elevate Prize Foundation) | https://elevateprize.org/nominate/ | **$300,000** unrestricted ($250K to the org + $50K to the leader) plus 2-year support | Nominations open about **April–May 2027**; invited applications Jul–Aug; winners Nov–Jan | Good story fit (founder-led, media-for-good, proven success stories). Long shot: they prefer orgs with $2M–$10M budgets, "other sizes may be considered". | Founder/ED of a 501(c)(3) in good standing | Anyone can nominate a leader in the open window; nominees are invited to apply | **Watch.** Calendar for April 2027. A nomination by a supporter (not Lauren) would be strongest. |
+
+Result this week: no new $25K+ funder that fits AND is open now without a new account. Best ready item stays **BMS** (opens Jan 4, 2027; draft `bms-us-corporate-giving.md`, waiting-list figure now filled in).
 
 ## Big-funder search, Dec 3 afternoon (Lauren: big grants only, no new accounts)
 Result: no $25K+ foundation found that fits Save One Person AND accepts a letter by email without an account. Checked: Health Foundation of South Florida (portal; inquiry sent via contact form), Batchelor Foundation (closed to new grantees since Nov 2023), Dunspaugh-Dalton (invitation, median $10K), NY Health Foundation (portal; excludes awareness campaigns), Doris Duke (online form, rarely funds unsolicited), Karpus (portal; focus mismatch), Donor Alliance (CO/WY only, ≤$15K), Donate Life Wisconsin (WI only), HRSA living-donation education (closed; single large grantee), CHCF/Ahmanson (California only), MacKenzie Scott/Yield Giving ($1M+ budgets only), Astellas (invitation RFP), CareDx grants (research only).

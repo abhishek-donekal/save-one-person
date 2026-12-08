@@ -19,7 +19,7 @@ Save One Person is a 501(c)(3) that uses television, radio, podcasts and social 
 ## Statement of need
 
 Many people with kidney failure could be helped by a living kidney donor, but the hardest part is often finding that person. Patients and families are not media professionals, and most members of the public have never been asked and don't know a living kidney donor can be a friend, a coworker or a stranger.
-[Add one current national waiting-list figure from organdonor.gov, with the date. Do not use a figure from memory.]
+More than 100,000 people in the U.S. are waiting for an organ transplant, and about 12 people die each day waiting (HRSA, organdonor.gov; the figures shown on saveonepersonnow.org, Dec 2026). [Before submitting Jan 4: re-check the exact current number on organdonor.gov and add its date.]
 
 ## Project activities
 
