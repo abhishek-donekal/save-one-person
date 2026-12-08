@@ -15,6 +15,7 @@ Check this file AND Gmail "Sent" before choosing targets (some earlier outreach 
 - 2026-11-19 AutoNation (Community@autonation.com): "unable to support this request". DECLINED.
 - 2026-11-11 HealthWell Foundation: marked our email as unsolicited. DECLINED.
 - 2026-11-24 Florida Blue / Florida Blue Foundation (Michelle Hamilton, CSR): unable to be Presenting Sponsor. DECLINED.
+- 2026-12-07 Zortrax (office@zortrax.com): no sponsorships in 2026. DECLINED.
 - 2026-12-01 DOVE Transplant (Sharyn Kreitzer, sharynkreitzer@dovetransplant.org): "no need to partner at the moment". DECLINED.
 - 2026-11-30 Mindray North America Grants Committee (GrantsCommittee@mindray.com): "would not be able to support your request". DECLINED.
 - 2026-11-27 Li Ka Shing Foundation (general@lksf.org): declined the Oct 21 $1.5M Media Alliance proposal ("focusing on existing projects"). DECLINED.
@@ -468,3 +469,23 @@ Still unsent older Share-the-Alert drafts re-offered today: Nov 30 (8) and Nov 2
 | 2026-12-07 | Podcast | Witness the Wonder (Christina Smith) | show inbox | witnessthewonder@outlook.com | podseeker listing | SENT 1a25126c16d0231f |
 | 2026-12-07 | Podcast | Kidney Kings (Sam Yates) | RSS owner | sam@yatespro.com | rss.buzzsprout.com/2552970.rss | SENT 1a25126f087f31e0 |
 Only 9 verified emails found. Skipped (already pitched/form only/no email): Everyday Miracles, Kidney Transplant Conversations, Donor Diaries, Transplant Talks, Spirit Radio Stories of Hope (form), This Thing Called Life, Life Donated, Gifted Life (form), Miracle Voices (form), GPS (Christ-centered evangelism, poor fit).
+
+## 2026-12-08 (Tue) — 3D printing / medical 3D partners (3D Innovation Partner $5,000/3 mo; big cos also offered $25K Presenting)
+10 Gmail drafts saved ~06:00 ET with inline logo (cid:att0) + "What X gains" + press footer (FOX 5 / Tony Robbins Podcast / 1010 WINS); no patient link (money ask). Waiting for Lauren's OK; nothing sent. Every email seen on the source page (checked by research helpers).
+| Date | Theme | Org | Contact | Email/form | Source URL | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-08 | 3D | Redwire (BioFabrication Facility, space bioprinting; also $25K) | Tere Riley, media contact | tere.riley@redwirespace.com | https://www.businesswire.com/news/home/20250828913799/en/ | draft r-93114198748698507 |
+| 2026-12-08 | 3D | Aprecia Pharmaceuticals (first FDA-approved 3D-printed medicine) | general inbox | contact@aprecia.com | https://aprecia.com/wp-content/uploads/2026/06/Aprecia_x_-Battelle-2.pdf | draft r4729065091261184386 |
+| 2026-12-08 | 3D | TISSIUM (COAPTIUM CONNECT, 3D-printed chamber) | press contact (YourStory PR agency) | tissium@yourstorypr.com | https://www.globenewswire.com/news-release/2025/06/23/3103902/0/en/ | draft r-1028647529975452278 |
+| 2026-12-08 | 3D | BellaSeno (3D-printed resorbable breast scaffolds) | media contact (AKAMPION agency) | info@akampion.com | https://www.globenewswire.com/news-release/2025/01/14/3009039/0/en/ | draft r-7846125538990804505 |
+| 2026-12-08 | 3D | Boston Micro Fabrication (BMF) | Laura Galloway, Dir. Marketing (media contact) | lgalloway@bmf3d.com | https://bmf3d.com/news/bmf-strategic-management-changes-2026/ | draft r568404462322161386 |
+| 2026-12-08 | 3D | Align Technology (also $25K) | Madelyn Valente, press contact | mvalente@aligntech.com | https://aligntech.gcs-web.com/news-releases/news-release-details/align-technology-hosts-2026-invisalignr-ortho-summit-showcasing | draft r-967237545446566689 |
+| 2026-12-08 | 3D | Stryker (also $25K) | Niamh Grano, media contact | niamh.grano@stryker.com | https://www.stryker.com/us/en/about/news/2026/stryker-showcases-continued-innovation-across-orthopaedics-at-aaos-2026-annual-meeting.html | draft r-2168972484909111291 |
+| 2026-12-08 | 3D | Enovis / LimaCorporate ProMade (also $25K) | Cristina Pasquino, media contact | Cristina.Pasquino@enovis.com | https://ir.enovis.com/node/20926 | draft r-7342399185487473531 |
+| 2026-12-08 | 3D | Dentsply Sirona (Primeprint; also $25K) | Public Relations | Publicrelations@dentsplysirona.com | https://investors.dentsplysirona.com/node/32271/pdf | draft r-4897039591136792493 |
+| 2026-12-08 | 3D | Nikon SLM Solutions (metal 3D-printed implants; also $25K) | press inbox | press@nikon-slm-solutions.com | https://nikon-slm-solutions.com/newsroom/nikon-slm-solutions-and-interspectral-partner-to-deliver-advanced-quality-assurance-and-process-monitoring-for-metal-additive-manufacturing/ | draft r-5186409865885156565 |
+| 2026-12-08 | 3D | FabRx (3D-printed medicines, UK) | web form | https://fabrx.co.uk/contact | same | form text given to Lauren |
+Also contacted by another task Dec 7 (NOT logged before; do not re-pitch): Ricoh 3D for Healthcare (mediarelations@ricoh-usa.com), Bambu Lab, Shapeways, BigRep, Xometry, Raise3D, Nano Dimension (press@nano-di.com BOUNCED), Zortrax, Velo3D, Snapmaker. And Dec 1 (Gmail Sent, unlogged): Tess Biotech, Voxcell, Genesis Tissue, TissueGenix, Printess, Axolotl, RevoBio, AD Bioink, UpNano, Pixl.bio, Organo-Biotech, Regensis, Cloztalk.
+Old unsent Dec 1 drafts (Bioink Co info@bioinkco.com, Matrixcell info@matrixcellbio.com, FoldInk info@foldink.bio): old format (no inline logo/"gains" section, donate link) — offered to Lauren for deletion.
+Checked, no usable email (ideas for later): BIOLIFE4D (only 2020 personal bio address), Healshape (site blocked, no news since 2022), Matricelf (email hidden; Sept 2026 FDA feedback), Spectroplast, Adaptiiv (FDA 510(k) TrueFit Bolus Feb 2026), CurifyLabs (sites blocked).
+Replies since last run: Zortrax (office@zortrax.com, Dec 7) DECLINED: no sponsorships in 2026. Kidney Kings (Sam Yates) open to a PRE-INTERVIEW, asked how we heard of the show -> reply DRAFTED r3342660769974638250 for Lauren's OK. BOUNCED: press@nano-di.com, univision45@televisaunivision.com.
