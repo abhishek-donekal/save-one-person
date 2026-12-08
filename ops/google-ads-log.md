@@ -230,3 +230,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail (last 2-3 days): nothing new from Google. Reactivation case 7-7240000041746: still only the Dec 3 auto-reply (agent reply expected by ~Dec 10). Case 4-0316000041441: no new reply.
 - Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 7-Dec 6: 0 clicks, 2 impr, $0. Still treated as deactivated.
 - No changes made. CHIEF_OF_STAFF.md status not changed.
+
+## 2026-12-08 daily check (scheduled run)
+- Gmail (last 2-3 days): nothing new from Google. Our follow-up to Rajani went out today 8:46 AM ET (msg 1a255e7f5c9f778a, case 4-0316000041441: paid course/workbook/kit removed; mentions additional-domain case 7-7240000041746). Last Google reply is still Rajani's Dec 3 template. Reactivation case 7-7240000041746: only the Dec 3 auto-reply (agent reply expected by ~Dec 10).
+- Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 8-Dec 7: 0 clicks, 2 impr, $0. Still treated as deactivated.
+- No changes made. CHIEF_OF_STAFF.md status not changed.
