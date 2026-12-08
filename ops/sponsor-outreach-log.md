@@ -126,3 +126,6 @@ Travere skipped (grant target, don't pitch).
 - 2026-12-08 check-in: Zortrax DECLINED (Dec 7: no new sponsorships/donations in 2026) — do not re-pitch in 2026. Nano Dimension press@nano-di.com BOUNCED — need new contact. Univision Washington DC address bounced (televisaunivision postmaster).
 - 2026-12-08: Kidney Kings (Sam Yates) wants a pre-interview; Lauren replied Dec 7 night proposing Fri Dec 11.
 - 2026-12-08: Mariame Guilavogui page updated per her requests (her photo, LVHN living donor link added, phone removed; commit d20ca5e) and replied to her.
+
+- 2026-12-08 (Tue funder batch) SENT 2 only: Otsuka America (grants@otsuka-us.com, corporate contributions & sponsorships; msg 1a25617740c366c4); Mendez National Institute of Transplantation Foundation (nicole@mnitf.org, Exec Director Nicole Mendez; msg 1a25617a9fedbb58). $25K 2027 Presenting Sponsor, no promises, call with our team.
+  Checked & excluded today: Ardelyx (portal only), Boehringer Ingelheim/BI Cares (portal only, local to its sites), American Kidney Fund & NKF (they raise funds, not funders), Mourning/Lopez (sent Nov 17), F.M. Kirby (no unsolicited), Xometry (pitched Dec 7).
