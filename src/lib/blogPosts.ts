@@ -130,8 +130,6 @@ This article is for general information and is not medical advice. Every transpl
     share_text: 'Need a miracle? This simple way to pray for one might help someone you love:',
     show_donate: true,
     related: [
-      { href: '/miracle-course/free-lesson', label: 'Free lesson: Day 1 of How to Create a Miracle' },
-      { href: '/miracle-course', label: 'The 12-day online course: How to Create a Miracle' },
       { href: '/success-stories', label: 'Real miracles from Save One Person' },
       { href: '/urgent-requests', label: 'People who need a miracle right now' },
     ],
@@ -168,8 +166,6 @@ The surest way to find a miracle is to be one for someone else. Pick one person 
 - Add: "And I will do my part by..."
 - Do one small action before bed.
 
-This is Day 1 of my 12-day online course, **How to Create a Miracle**. You can [try the Day 1 lesson free](/miracle-course/free-lesson), or [see the full course](/miracle-course).
-
 ## If you know someone who needs a miracle
 
 Save One Person shares the stories of people who need a living organ donor or a medical miracle, so the person who can save them finds out. [Read this week's urgent requests](/urgent-requests) and share one story with three people. That's a prayer with legs.`,
@@ -192,8 +188,6 @@ Save One Person shares the stories of people who need a living organ donor or a 
     share_text: 'For anyone with a loved one who is sick right now, this is worth reading:',
     show_donate: true,
     related: [
-      { href: '/miracle-course/free-lesson', label: 'Free lesson: Day 1 of How to Create a Miracle' },
-      { href: '/miracle-course', label: 'The 12-day online course: How to Create a Miracle' },
       { href: '/urgent-requests/submit', label: 'Does your loved one need a living donor? Tell us their story' },
       { href: '/blog/how-to-find-a-living-kidney-donor', label: 'How to find a living kidney donor' },
     ],
@@ -226,10 +220,6 @@ Ask friends to take on specific jobs: meals, rides, sharing a story online, sitt
 ## Notice the miracles you already have
 
 Even in the hardest seasons, there are small miracles: a kind nurse, a good day, a stranger who offers to help. Write three down each night. Gratitude doesn't replace hope; it keeps you steady while you hope.
-
-## A 12-day path for hard times
-
-I put everything I've learned about miracles into a 12-day online course, **How to Create a Miracle**: a short lesson, a practice and a few journal questions each day. [Try Day 1 free](/miracle-course/free-lesson), or [see the full course](/miracle-course).
 
 *If you or someone you love is struggling emotionally, please reach out to a doctor, counselor or someone you trust. You don't have to carry this alone.*`,
   },

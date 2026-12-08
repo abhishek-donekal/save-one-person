@@ -23,7 +23,6 @@ const STATIC_ROUTES: { path: string; changeFrequency: MetadataRoute.Sitemap[numb
   { path: '/faq', changeFrequency: 'monthly', priority: 0.5 },
   { path: '/living-kidney-donation-myths-facts', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/how-to-share-a-story', changeFrequency: 'weekly', priority: 0.7 },
-  { path: '/miracle-course', changeFrequency: 'monthly', priority: 0.5 },
   { path: '/contact', changeFrequency: 'monthly', priority: 0.5 },
   { path: '/donate', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/giving-tuesday', changeFrequency: 'weekly', priority: 0.8 },

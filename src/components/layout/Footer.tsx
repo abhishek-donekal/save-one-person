@@ -52,7 +52,6 @@ export default function Footer() {
               { href: '/living-kidney-donation-myths-facts', label: 'Myth vs Fact: Kidney Donation' },
               { href: '/how-to-share-a-story', label: 'How to Share a Story' },
               { href: '/faq', label: 'FAQ' },
-              { href: '/miracle-course', label: 'Online Course: How to Create a Miracle' },
               { href: '/shop', label: 'Gifts That Give' },
               { href: '/contact', label: 'Contact' },
               { href: '/privacy', label: 'Privacy Policy' },
