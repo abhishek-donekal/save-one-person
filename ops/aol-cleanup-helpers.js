@@ -40,3 +40,6 @@ window.delMatch=async(q,rowRe,keep)=>{keep=keep||KS;history.pushState({},'','/f/
  LOG['match:'+q]=(LOG['match:'+q]||0)+total;return 'match '+q+': deleted '+total;};
 window.runQ=async list=>{window.QOUT=window.QOUT||[];for(const d of list){if(d&&typeof d==='object'&&d.re){try{QOUT.push(await delMatch(d.match,d.re));}catch(e){QOUT.push(d.match+' ERR '+e);}continue;}const [dd,k]=Array.isArray(d)?d:[d];try{QOUT.push(await delDom(dd,null,k));}catch(e){QOUT.push(dd+' ERR '+e);}}QOUT.push('DONE');};
 // Never start a second runQ while one is running (two chained starts ran concurrently on Dec 8).
+// Dec 8 03:13 run: guard real insurer/government domains in every sweep, and use 8 scroll steps per delMatch round (25 was 3x slower, same results).
+window.REALDOM=/(^|\.)(libertymutual|geico|progressive|statefarm|allstate|healthcare\.gov|medicare\.gov|ssa\.gov|irs\.gov|aarp|uhc|humana|aetna|cigna|bcbs|floridablue|travelers|nationwide|usaa|farmers|chubb|metlife|prudential|globelife|mutualofomaha|lemonade|selectquote|fidelitylife|alltrustfl|inmomentfeedback|ahs|oknotify2|talklinecommunications)\b/;window.ME1=window.ME1||window.ME;window.ME=x=>ME1(x)||REALDOM.test(x.dom);
+window.delMatch=new Function('return '+delMatch.toString().replace('s<25;','s<8;').replace('await sleep(5000)','await sleep(3500)'))();
