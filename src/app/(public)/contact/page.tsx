@@ -22,7 +22,7 @@ export default function ContactPage() {
 
       <div className="page-content">
         <div className="container">
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 64, alignItems: 'start' }}>
+          <div className="contact-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 64, alignItems: 'start' }}>
             {/* Left: contact info */}
             <div>
               <div className="section-label">Direct Contact</div>

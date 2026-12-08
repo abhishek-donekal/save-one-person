@@ -2108,3 +2108,17 @@ footer {
   .media-hero-text h1 { font-size: 34px; }
   .media-guide-band { flex-direction: column; align-items: flex-start; }
 }
+
+/* Mobile overflow fix (2026-12-08 checkup): long button labels (nowrap) and 1fr grid columns
+   pushed content past the screen edge on phones (it was clipped by body overflow-x: hidden). */
+.donor-grid > *, .donate-grid > *, .william-grid > *, .contact-grid > * { min-width: 0; }
+@media (max-width: 900px) {
+  .contact-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 40px !important; }
+  .donate-grid, .william-grid { grid-template-columns: minmax(0, 1fr) !important; }
+}
+@media (max-width: 640px) {
+  .btn { white-space: normal; text-align: center; justify-content: center; }
+}
+@media (max-width: 400px) {
+  .site-nav .nav-actions button { width: 40px; height: 40px; }
+}
