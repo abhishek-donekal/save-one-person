@@ -246,3 +246,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
   - Phrase keywords (8): "donante de riñón", "donar un riñón en vida", "cómo donar un riñón", "donante de riñón en vida", "trasplante de riñón donante vivo", "ser donante de riñón", "donar riñón a un niño", "necesito un donante de riñón"
   - RSA headlines: Hazte Donante de Riñón | Donar un Riñón en Vida | Inscribirte No Te Obliga | Salva una Vida | Organización Sin Fines de Lucro | Un Niño Necesita un Riñón | Así Funciona la Donación. Descriptions: "Únete a nuestra lista de donantes en vida. Te avisamos cuando alguien te necesite." / "El centro de trasplantes hace todas las pruebas. Puedes detenerte en cualquier momento."
 - No budget, billing, terms or settings touched.
+
+## 2026-12-09 daily check (scheduled run)
+- Gmail (last 3 days): nothing new from Google. Last item is our Dec 8 8:46 AM ET follow-up on case 4-0316000041441. Reactivation case 7-7240000041746: still only the Dec 3 auto-reply (agent reply expected by ~Dec 10).
+- Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 9-Dec 8: 0 clicks, 2 impr, $0. Still treated as deactivated.
+- No changes made. CHIEF_OF_STAFF.md status not changed.
