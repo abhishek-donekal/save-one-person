@@ -1,0 +1,22 @@
+{
+ "photo": "/home/claude/save-one-person/ops/video/patient-appeals/mason-burke-alert-photo.jpg",
+ "crop": [115, 0, 440, 700],
+ "valign": 0.0,
+ "name": "Mason",
+ "side": "left",
+ "band1": "HELP MASON FIND A",
+ "band2": "LIVING KIDNEY DONOR",
+ "caps": [
+  ["MEET MASON BURKE", "2 YEARS OLD, FROM LAS VEGAS, NEVADA"],
+  ["BORN WITH RENAL DYSPLASIA", "BOTH HIS KIDNEYS ARE SMALLER THAN NORMAL"],
+  ["STAGE 4 KIDNEY DISEASE", "MEDICINE 3 TIMES A DAY, BLOODWORK EVERY MONTH"],
+  ["HE NEEDS A LIVING DONOR", "HIS MOM AND DAD ARE NOT ABLE TO DONATE"],
+  ["A TRANSPLANT BEFORE DIALYSIS", "THAT IS HIS FAMILY'S HOPE"],
+  ["COULD YOU BE HIS DONOR?", "CALL STANFORD AT 650-724-8236 TO BE SCREENED"],
+  ["“THIS IS HIS ENTIRE LIFE”", "SHANNEN, MASON'S MOM. PLEASE SHARE HIS STORY."]
+ ],
+ "seg": 4.6,
+ "music": "/tmp/pa/music.wav",
+ "out": "/tmp/pa/alert-mason-burke.mp4",
+ "out_wide": "/tmp/pa/alert-mason-burke-wide.mp4"
+}
