@@ -31,3 +31,8 @@ None of the Dec 7 posts are published:
 - Removed: South Florida Off Market Deals; miami real estate investors (1548432032097696); South Florida Real Estate Investors 91K (1 removed, 1 pending)
 - Pending admin approval: Miami Real Estate Investors (145208608836348); FLORIDA FORECLOSURES; Wholesalers and Investors Miami Florida
 - No Facebook-level spam warning in notifications. Run stopped after 2 posts: link posts from the Page are being removed or held, so more volume risks a spam flag. Needs Lauren's call on approach.
+
+### 2026-12-09 run: no posts (on hold)
+- No new groups joined, nothing posted. The Dec 9 hold note above is still in force and Lauren hasn't chosen a new approach; the scheduled prompt still asks for link posts, which admins have removed or held every time.
+- Check: FLORIDA FORECLOSURES "Your content" now shows no posts (the Dec 7 post that was pending appears to have been declined). Notifications: no spam warning or page limit; no post-approval notices.
+- Running total of posts that actually went live: 0 confirmed.
