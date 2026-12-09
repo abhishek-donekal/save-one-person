@@ -246,3 +246,10 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
   - Phrase keywords (8): "donante de riñón", "donar un riñón en vida", "cómo donar un riñón", "donante de riñón en vida", "trasplante de riñón donante vivo", "ser donante de riñón", "donar riñón a un niño", "necesito un donante de riñón"
   - RSA headlines: Hazte Donante de Riñón | Donar un Riñón en Vida | Inscribirte No Te Obliga | Salva una Vida | Organización Sin Fines de Lucro | Un Niño Necesita un Riñón | Así Funciona la Donación. Descriptions: "Únete a nuestra lista de donantes en vida. Te avisamos cuando alguien te necesite." / "El centro de trasplantes hace todas las pruebas. Puedes detenerte en cualquier momento."
 - No budget, billing, terms or settings touched.
+
+## 2026-12-09 ~8:20 AM ET: morning Ads checkup (scheduled run)
+- Gmail (last 1 day): only our own Dec 8 8:46 AM ET follow-up to Rajani (case 4-0316000041441). No new Google reply. Last Google word is still Rajani's Dec 3 template (deactivated for Website Policy, saveonepersonnow.org not approved). Reactivation case 7-7240000041746: agent reply expected by ~Dec 10.
+- Ads UI (684-224-8625): no deactivation banner (old "Your account is unsuspended" notice + generic security prompt, not acted on). Enabled: SOP Grant - Living Kidney Donors ($229/day) and Help William Find a Kidney Donor ($100/day), both Max conversions, Eligible. Nov 9-Dec 8: 0 clicks, 0 impr on both (account 2 impr), 0 conversions. Ads: SOP Grant 12 RSAs in 6 groups, Help William 20 RSAs, 2 per group; all final URLs on saveonepersonnow.org mission pages (home, about, donate, health-hacks, become-a-donor, urgent-requests, myths-facts); no "8 lives", no saveoneperson.org, no shop URLs. Conversion goals show "Needs attention" (no data while not serving).
+- Website: home, /shop, /donate OK. Shop = 2 books, Go Bless Yourself tee + hoodie/hat/tote/mug, donations (monthly "Miracle Maker" gifts via Kit), states proceeds go to Save One Person. No memberships/coaching/third-party offers.
+- Note: the Dec 8 ready-to-build RSA 2 headline "One Alert, Eight Lives" breaks the no-"8 lives" rule; drop it before building.
+- No changes made.
