@@ -58,7 +58,8 @@ Miami Shores Presbyterian, Perrine SDA (health ministry), First Baptist Fort Lau
 | 2026-12-01 | public/social/tee-videos/2026-12-01.mp4 (22s, 9:16, vid14.py/sfx14.py, "THIS HOLIDAY" + holiday donate banner whole time) | umbrella flips inside out (...it was a $5 umbrella); neighbor drills at 6 AM (...rise and shine!); slow walker on the subway stairs (...we will all get there); skating rink line is 2 hours (...hot cocoa helps) | PROPOSED Thu Dec 3 (copy public/social/2026-12-03/go-bless-yourself-holiday-tee.mp4), awaiting Lauren OK; not posted |
 | 2026-12-03 | public/social/tee-videos/2026-12-03.mp4 (22s, 9:16, vid15.py/sfx15.py, "THIS HOLIDAY" + holiday donate banner whole time; commit 706d1cc, Vercel success) | cab takes the long way (...enjoy the scenic route); someone claps when the plane lands (...welcome home!); your tree won't fit up the walk-up (...lift with love); the deli gets your order wrong again (...thanks, boss!) | made, not yet posted (for the next Tue/Thu tee post) |
 | 2026-12-08 | public/social/tee-videos/2026-12-08.mp4 (22s, 9:16, vid16.py/sfx16.py, "THIS HOLIDAY" + holiday donate banner whole time) | elevator stops on every floor (...free cardio!); holiday lights blow the fuse (...stay bright!); post office line out the door (...sealed with love.); Times Square crowd won't budge (...Happy New Year!) | PROPOSED Thu Dec 10 (copy public/social/2026-12-10/go-bless-yourself-holiday-tee.mp4), awaiting Lauren OK; not posted |
-Ideas not yet used: Black Friday-style sample sale line; your MetroCard/OMNY tap fails; the snow turns to gray slush; the neighbor's holiday music through the wall; holiday party small talk; the bagel place is out of everything bagels.
+| 2026-12-10 | public/social/tee-videos/2026-12-10.mp4 (22s, 9:16, vid17.py/sfx17.py, "THIS HOLIDAY" + holiday donate banner whole time; commit f6dedd5) | OMNY tap says "try again" (...third time's the charm!); snow turns to gray slush (...puddle-jump with joy!); neighbor's holiday music through the wall (...free concert!); out of everything bagels (...bless the sesame.) | made, not yet posted (for the next Tue/Thu tee post) |
+Ideas not yet used: Black Friday-style sample sale line; holiday party small talk; the Rockettes line wraps the block; the gift-wrap line at the store; your Secret Santa gives you a candle again; the hot cocoa costs $9.
 
 ## 2026-11-17 — Outreach drafts (NYC focus), awaiting Lauren's OK (Gmail drafts)
 | Org | Email | Type | Hook | Status |
@@ -233,3 +234,24 @@ Video placements prepared (submit only after Lauren's OK; we never create accoun
 - Patch Queens Bulletin Board https://patch.com/new-york/queens/bulletinboard (Lauren posts herself with her own Patch login).
 Checked and skipped: Temple Moses (no email on site now), Hitex Marketing Group (Miami promo distributor with strong giving program; no public email found; site needs approval), Mazel & More Judaica at The Hub (phone only), Centre[3] Tees (Ontario), BKNY Printing (no email), Queens Post (now redirects to QNS), InsideHook Miami (2022, no email), Jewish Press (already in outreach-log).
 Backups for later: Bronx Times (tips@bxtimes.com; Schneps), Hitex (call 1566 NW 108 Ave, Miami), Cleveland Clinic FL is in sponsor log (skip).
+
+## 2026-12-10 (Thu) — Tee Promoter
+- Gmail check: all 7 Dec 8 tee drafts were SENT Dec 8 (~4:10 PM ET). No replies, bounces or "no thanks" from them yet.
+- Spectrum Designs: CLOSED. Lauren declined Dec 9 ("staying with our current print-on-demand setup"); Jay replied kindly Dec 9. Do not contact again unless Lauren asks. Old unsent drafts r7279467565873969728 and r-1015115001018688940 are obsolete (Lauren can delete them).
+- Not ours: daniel.falcone@djf-realestate.com delivery delay (housing task); Bonfire/Minuteman (other task).
+- New video: public/social/tee-videos/2026-12-10.mp4 (see Videos table).
+
+### Outreach drafts, awaiting Lauren's OK (Gmail drafts; inline logo at top + "Why it fits"/"What X gains"; signature.html footer)
+| Org | Email | Type | Hook | Source | Gmail draft | Status |
+|---|---|---|---|---|---|---|
+| The Village Sun (Lincoln Anderson, EIC) | news@thevillagesun.com | press NYC | downtown characters & causes; ask = short item / holiday roundup | https://thevillagesun.com/about-us | r-8594408848661971063 | draft |
+| The Haitian Times | editor@haitiantimes.com | press NYC + South Florida | readers in NY (45%) and SoFla (35%); kidney disease hits Black families hard | https://directory-ccm.journalism.cuny.edu/outlet/?id=43 | r511490316090287371 | draft |
+| Doral Family Journal (Maria Alejandra Pulgar) | info@doralfamilyjournal.com | press Miami (bilingual) | Apr 2025 "Miracles, Hope, and Healing for Transplant Patients and Donors" (LAORA) | https://doralfamilyjournal.com/contacto/ | r1107522530304210471 | draft |
+| Bronx Times newsroom | tips@bxtimes.com | video placement (Around Town) | "Around Town: News from your neighbors"; ready-to-run blurb included | https://www.bxtimes.com/about | r9197226400673049166 | draft |
+| Temple Israel of West Palm Beach (Chesed Caring: Beryle Goverman; Tikkun Olam: Jane Herring, Janice Rosenberg) | tioffice@temple-israel.com | group order (synagogue) | Chesed Caring volunteers visit ill congregants | https://temple-israel.com/get-involved/committees/ | r312838326346693467 | draft |
+| St. James' Church, Madison Ave (Pastoral Care) | pastoralcare@stjames.org | group order (church) | Lay Eucharistic Visitors + Healing Prayer Ministry | https://www.stjames.org/pastoral-care/ | r118281558642278844 | draft |
+| Marigold & Grey (corporate gifting) | hello@marigoldgrey.com | partner (corporate gifting) | ready-to-ship boxes + Add-Your-Own-Logo; ask = add tee/mug for 2027 client gifting | https://marigoldgrey.com/blogs/marigold-blog/nyc-corporate-conference-welcome-gifts | r7511280423752750242 | draft |
+
+Video placements this run: Bronx Times "Around Town" (email above, blurb included) and The Village Sun news tips (email above). Still waiting from Dec 8 (submit only after Lauren's OK; we never create accounts/passwords): Community Newspapers press-release form, QNS story-idea form, Patch Queens Bulletin Board (Lauren posts herself).
+Checked and skipped: Good Good Good (already in outreach-log), LiveOnNY (grant letter Dec 2), Riverside Church + Jackson Health Foundation (outreach-log), Telemundo/Univision (outreach/sponsor logs), Sacred Heart gift store (Tampa, out of area), NYP/NYC H+H gift shops (phone only), Tranqui Prints (no public email), Caroo (no give-back program), Kidney Association of South Florida (no email), Miami New Times contact page (would not load), ABC7 LI community journalist (Long Island only).
+Backups for later: The Story Exchange gift guide (Candice Helfand-Rogers; no email found), Miami Kids Magazine (no email found), Coney Island Hospital Auxiliary (phone 718-616-3161), PIX11 "New York Living" (no public email).
