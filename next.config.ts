@@ -56,6 +56,9 @@ const nextConfig: NextConfig = {
         destination: "https://goblessyourself.org/",
         permanent: false,
       },
+      // Seasonal pages taken down (Giving Tuesday is over; gift guide was a store-style page).
+      { source: "/giving-tuesday", destination: "/donate", permanent: false },
+      { source: "/meaningful-holiday-gifts", destination: "/shop", permanent: false },
       { source: "/walker", destination: "/urgent-requests/walker-danek", permanent: false },
       { source: "/mason", destination: "/urgent-requests/mason-burke", permanent: false },
       { source: "/gavin", destination: "/urgent-requests/gavin-durham", permanent: false },
