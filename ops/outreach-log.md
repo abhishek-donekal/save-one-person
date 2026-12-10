@@ -507,6 +507,27 @@ Skipped, already contacted: Transplant Radio (Eurofins Viracor marketing, emaile
 Checked, no usable email (ideas): Living Well with Kidney Disease (Dialysis Patient Citizens), The Gifted Life (LOPA), LyfeTalks (TransplantLyfe, Airtable form), Infinite Hope (inactive 2022), RadiEight (inactive 2023), #BeTheGift Connections, Extraordinary Conversations (Toby Campbell; masked email), Kidney Kinship (DJ Ace, UK), Passionistas Project, Your Palm Beach Guide (Palm Beach Chamber).
 Replies since last run: Cedars-Sinai (Jillian Scholten) "No thanks" Dec 8 -> DECLINED. Inspire Hope (Sammy) passed Dec 8 (Christ-focused show) -> DECLINED. Chris Klug Foundation (Dec 8): doesn't make asks for individuals; offers its "Beyond the Gift" story program (chrisklugfoundation.org/share-your-journey) for Walker's family. Hansa Biopharma (Tyler Seville): intro call booked Mon Jan 4, 11 AM ET (Teams invite received). Kidney Kings (Sam Yates): pre-interview Fri Dec 11, 1:00 PM ET on Zoom (invite received); old reply draft r3342660769974638250 now stale (Lauren replied herself).
 
+## 2026-12-10 (Thu) — Save One Person units, MEDIA STATIONS ONLY (invite to start a recurring "Save One Person unit" segment; no fees; 15-min call; inline logo + "What X gains" + press footer; William link as donor example)
+All 10 saved as Gmail drafts ~05:50 ET; waiting for Lauren's OK (nothing sent). Every email seen printed on the outlet's own page (research helper).
+| Date | Theme | Org | Contact | Email/form | Source URL | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-10 | Unit | WQCS 88.9 FM / IRSC Public Media (Fort Pierce, NPR) | newsroom | news@wqcs.org | https://www.wqcs.org/contact-wqcs-staff | draft r8353128283872801636 |
+| 2026-12-10 | Unit | WUWF Public Media (Pensacola, NPR) | newsroom | news@wuwf.org | https://www.wuwf.org/how-can-i-promote-my-cause | draft r4418323823320597840 |
+| 2026-12-10 | Unit | WFIT 89.5 FM (Melbourne, NPR, Florida Tech) | Terri Wright, Director of Community Outreach | twright@fit.edu | https://www.wfit.org/contact-us | draft r-8365682483751710216 |
+| 2026-12-10 | Unit | New Jersey 101.5 WKXW (Townsquare) | newsroom (press releases) | contact@nj1015.com | https://nj1015.com/contact-nj-1015-newsroom/ | draft r-7738078685243228719 |
+| 2026-12-10 | Unit | WSHU Public Radio (CT/Long Island, NPR) | news | news@wshu.org | https://www.wshu.org/contact-us | draft r-2102875285475439542 |
+| 2026-12-10 | Unit | THE CITY (NYC nonprofit news site) | general inquiries | info@thecity.nyc | https://www.thecity.nyc/contact/ | draft r5890123305770178187 |
+| 2026-12-10 | Unit | WCNC Charlotte (Tegna) | news department | desk@wcnc.com | https://wcnc.com/contact-us | draft r3931512020189472204 |
+| 2026-12-10 | Unit | KSDK 5 On Your Side (St. Louis, Tegna) | news tips | tips@ksdk.com | https://ksdk.com/article/about-us/text-email-news-tips-ksdk-5-on-your-side-st-louis-missouri/63-fe9c9538-e1be-4bc7-b61c-c6ed852b8323 | draft r6136752005259428207 |
+| 2026-12-10 | Unit | KING 5 (Seattle, Tegna) | news tips | newstips@king5.com | https://static.king5.com/tips | draft r-460060573576101256 |
+| 2026-12-10 | Unit | WAFB 9News (Baton Rouge, Gray) | news tips | news@wafb.com | https://www.wafb.com/page/contact-us | draft r279712280077118232 |
+Skipped, already contacted (Gmail Sent): Cleveland 19 WOIO (19tips@woio.com), Miami New Times (editorial@miaminewtimes.com). Skipped Scripps stations (open Scripps corporate thread): WFTX FOX 4 news@fox4now.com, WXYZ news@wxyz.com, ABC15 newsroom@abc15.com, KSHB newsdesk@kshb.com, WMAR newsroom@wmar.com, KGTV kgtv_assignmentdesk@kgtv.com (all verified on their contact pages; use if the Scripps thread closes).
+Ideas for later Thursdays (verified, not contacted): WCAX news@wcax.com (https://www.wcax.com/about-us/contact-us). WQCS "In Focus" host Justin Breckenridge jbreckenridge@irsc.edu (nonprofit bookings). Form-only: WFLX FOX 29 https://www.wflx.com/news/tips/, South Florida CW http://sflcw.com/contact/, amNY (form via https://www.amny.com/contact-us/), KHOU, WUSA9, 11Alive (text line).
+Replies since last run: Prusa Research (press@prusa3d.com, Ondrej Drebota, Dec 9) DECLINED the 3D sponsorship. Carnival (community@carnival.com, Dec 9) DECLINED the 2027 Presenting Sponsorship. Spectrum Designs (Jay Marquez, Dec 9) gracious close after Lauren passed; nothing needed. Chris Klug Foundation (Dec 9 copy of the Dec 8 reply; Beyond the Gift program for Walker). Google Ad Grants (Rajani, Dec 9 4:30 PM, case 4-0316000041441): says account still deactivated for Website Policy and saveonepersonnow.org not approved; Ads task owns the fix. Delivery delay to daniel.falcone@djf-realestate.com (not from this task).
+Note: Dec 8 (3D) and Dec 9 (podcast) drafts are no longer in Gmail Drafts (sent or deleted by another run).
+
 ## Declined (add to list above)
 - 2026-12-08 Cedars-Sinai Newsroom (Jillian Scholten): "No thanks." DECLINED.
 - 2026-12-08 Inspire Hope podcast (Samuel Bernard): passes on interview. DECLINED.
+- 2026-12-09 Prusa Research (press@prusa3d.com): declined 3D Innovation Partner. DECLINED.
+- 2026-12-09 Carnival Cruise Line (community@carnival.com): declined 2027 Presenting Sponsorship. DECLINED.
