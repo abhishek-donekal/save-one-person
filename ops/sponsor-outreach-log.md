@@ -129,3 +129,26 @@ Travere skipped (grant target, don't pitch).
 
 - 2026-12-08 (Tue funder batch) SENT 2 only: Otsuka America (grants@otsuka-us.com, corporate contributions & sponsorships; msg 1a25617740c366c4); Mendez National Institute of Transplantation Foundation (nicole@mnitf.org, Exec Director Nicole Mendez; msg 1a25617a9fedbb58). $25K 2027 Presenting Sponsor, no promises, call with our team.
   Checked & excluded today: Ardelyx (portal only), Boehringer Ingelheim/BI Cares (portal only, local to its sites), American Kidney Fund & NKF (they raise funds, not funders), Mourning/Lopez (sent Nov 17), F.M. Kirby (no unsolicited), Xometry (pitched Dec 7).
+
+## 2026-12-10 (Thu) - 4 drafts waiting for Lauren's OK (nothing sent)
+Rotation this week: transplant centers (NYC, Philadelphia), Medicare insurer (Florida), bank (Miami + NY footprint). Every email below was seen printed on the source page (checked Dec 10). Each draft: logo at top (inline), "What X gains" section, $25k ask, Partners page link, signature.html footer, plain-text body. Only 4 this week: most other big names are portal-only, invitation-only, or already contacted.
+| Date | Company | Contact (name/role) | Email / portal | Source URL | Gmail draft | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-10 | Montefiore Einstein (Center for Transplantation, Bronx) | Office of Community Affairs (Marcos A. Crespo, SVP Community Affairs, named on page) | communityaffairs@montefiore.org | https://montefioreeinstein.org/community/team | r8202780332013249567 | drafted |
+| 2026-12-10 | Penn Medicine (Penn Transplant Institute) | Community Sponsorships inbox ("if you are requesting monetary support") | CommunitySponsorships@pennmedicine.upenn.edu | https://www.pennmedicine.org/supporting-our-communities/get-involved | r630770201664424083 | drafted |
+| 2026-12-10 | Santander US | Philanthropy Team inbox (grant portal also listed) | giving@santander.us | https://www.santanderbank.com/us/about/charitable-contributions-program | r-7891460336591519370 | drafted |
+| 2026-12-10 | Devoted Health (Medicare Advantage, big in Florida) | Press contact (Crosscut Strategies, Devoted's PR agency; asked to pass along) | devoted@crosscutstrategies.com | https://devoted.com/resources/2026-growth/ | r1900355808372493195 | drafted |
+
+Portal/form only (given to Lauren, nothing submitted):
+| 2026-12-10 | Novo Nordisk US (Ozempic CKD approval; NKF 2026 award) | corporate giving portal (sponsorships need an internal employee) | https://www.cybergrants.com/novonordisk/external_support (from https://www.novonordisk-us.com/whoweare/grants-and-corporate-giving.html) | - | portal |
+| 2026-12-10 | AstraZeneca US (AKF Champion member, kidney campaigns) | external funding portal | https://www.astrazeneca.com/partnering/external-funding.html | - | portal |
+| 2026-12-10 | Regeneron | patient-advocacy sponsorships portal | https://regeneron.versaic.com/ (from https://www.regeneron.com/about/grants) | - | portal |
+| 2026-12-10 | Gilead Sciences | sponsorship portal (3-6 months ahead; liver focus) | https://gilead-grants.steeprockinc.com/ | - | portal |
+| 2026-12-10 | Boston Scientific | Charitable Donations portal (YourCause) | https://www.bostonscientific.com/en-US/corporate-responsibility/giving/grants-donations-exhibits/charitable-donations.html | - | portal |
+| 2026-12-10 | Miami HEAT Charitable Fund | community request form (1 per fiscal year, 8 weeks ahead) | https://survey.alchemer.com/s3/7266137/d8f64907c99e (from https://www.nba.com/heat/community/requests) | - | form |
+| 2026-12-10 | Coca-Cola Beverages Florida | donations & sponsorship portal | https://cokefloridadonations.versaic.com/login (from https://cokeflorida.com/community) | - | portal |
+
+Checked and skipped (do not research again): Morgan Stanley, GSK, AbbVie, MetLife Foundation (no unsolicited proposals); Aflac, Highmark, Sutter, Kaiser, Corewell, Intermountain, Baylor S&W, Memorial Hermann, MassMutual (outside our areas); New York Life, Northwestern Mutual, Citi, Spirit Airlines, Viatris (wrong focus/no giving); Eli Lilly (grant office says no sponsorships); KeyBank (closed Nov-Dec, Miami-Dade not eligible; maybe Jan); ChenMed, UHealth/UM, Delta, Capital One, Prudential, Guardian, RWJBarnabas (no public contact found); Hilton Global Foundation, Kyowa Kirin NA, J&J (weak fit, portal).
+Ideas for later Thursdays: CSL Vifor patient-organisation grant window Dec 5 2026-Jan 22 2027 (CSL portal); Genentech reopens Jan 4 2027; Somatus (kidney care, 500k patients; press email hidden on PR Newswire); ChenMed (Miami HQ; no public email yet).
+Found in Gmail Sent but not logged here before (sent Dec 8-9, do NOT re-pitch): Orlando Health, AmeriHealth Caritas Florida, Healthfirst, EmblemHealth, Strive Health, Interwell Health, OPKO Health, Cross Country Healthcare, CSL Vifor (mediaeurope@csl.com.au).
+Replies check Dec 10, 6:00 AM ET: no new sponsor replies needing an answer. Hansa Biopharma call is booked Mon Jan 4, 11 AM ET (Lauren already confirmed). Carnival and Prusa declined Dec 9 (already logged in outreach-log).
