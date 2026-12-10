@@ -251,3 +251,10 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail (last 3 days): nothing new from Google. Last item is our Dec 8 8:46 AM ET follow-up on case 4-0316000041441. Reactivation case 7-7240000041746: still only the Dec 3 auto-reply (agent reply expected by ~Dec 10).
 - Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 9-Dec 8: 0 clicks, 2 impr, $0. Still treated as deactivated.
 - No changes made. CHIEF_OF_STAFF.md status not changed.
+
+## 2026-12-10 daily check (scheduled run)
+- Gmail (last 2 days): NEW Google reply Dec 9 11:30 AM ET from Rajani on case 4-0316000041441. Still "deactivated for Website Policy; cannot approve saveonepersonnow.org". Offers two paths: (1) pause/delete all ads pointing to saveonepersonnow.org and use only the approved domain, or (2) bring saveonepersonnow.org into compliance or request review of a different domain; then reply to that email and they will reactivate at $329/day. No specific pages named.
+- Our reply already went out Dec 10 1:38 AM ET (msg in thread 1a21459e9e899206, sent by another session): lists all site fixes and asks exactly which pages/policy parts fail, whether the domain change is the blocker, and offers a call/escalation. No new Google answer yet. Reactivation case 7-7240000041746: still only the Dec 3 auto-reply (agent reply was expected by ~Dec 10).
+- Note on option (1): saveoneperson.org forwards to saveonepersonnow.org, so pointing ads at it likely still lands on the unapproved domain. Not acted on.
+- Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 10-Dec 9: 0 clicks, 2 impr, $0. Still treated as deactivated.
+- No changes made. CHIEF_OF_STAFF.md status not changed.
