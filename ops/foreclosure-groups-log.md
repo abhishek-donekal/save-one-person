@@ -36,3 +36,9 @@ None of the Dec 7 posts are published:
 - No new groups joined, nothing posted. The Dec 9 hold note above is still in force and Lauren hasn't chosen a new approach; the scheduled prompt still asks for link posts, which admins have removed or held every time.
 - Check: FLORIDA FORECLOSURES "Your content" now shows no posts (the Dec 7 post that was pending appears to have been declined). Notifications: no spam warning or page limit; no post-approval notices.
 - Running total of posts that actually went live: 0 confirmed.
+
+### 2026-12-10 run: no posts (still on hold)
+- No new groups joined, nothing posted: Lauren still hasn't picked an approach after the Dec 7-8 link posts were removed/held.
+- Held posts, now 2+ days old: Florida Foreclosure Wholesale... (floridaforeclosurewholesaledistressedpropertylist) and Miami Real Estate Investors (145208608836348) both still "Pending, 1 post", 0 published.
+- Notifications: no spam warning or page limit. Unrelated: Florida Foreclosure Wholesale group post "Looking for wholesalers!"; welcome notices from Florida Foreclosure..., Cash Buyers Florida, Florida Real Estate... (joined Dec 8).
+- Running total of posts that actually went live: 0 confirmed.
