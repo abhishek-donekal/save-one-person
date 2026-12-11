@@ -258,3 +258,10 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Note on option (1): saveoneperson.org forwards to saveonepersonnow.org, so pointing ads at it likely still lands on the unapproved domain. Not acted on.
 - Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 10-Dec 9: 0 clicks, 2 impr, $0. Still treated as deactivated.
 - No changes made. CHIEF_OF_STAFF.md status not changed.
+
+## 2026-12-11 daily check (scheduled run, ~10 AM ET)
+- Gmail (last 2 days): Rajani (Dec 10 11:07 AM ET, case 4-0316000041441) and Surya (Dec 11 4:54 AM ET, NEW case 0-5793000041769) both sent the same answer: still deactivated for Website Policy; saveonepersonnow.org not approved; remove/pause all ads to saveonepersonnow.org (use only the approved domain) or fix/submit a domain, then reply and they restore $329/day.
+- Google Ads email Dec 11 12:13 AM ET "Ads disapproved (32)": "One website per ad group" (20 ads in Help William, 12 in SOP Grant - Living Kidney Donors; ads in one ad group had mixed domains, likely mid-switch) + 1 asset "Inappropriate content".
+- Another session already replied to BOTH threads Dec 11 9:46 AM ET saying all ads/sitelinks now use only saveoneperson.org and saveoneperson.org names itself the official address (site commit 4f51dc0); asked to reactivate. No Google answer yet.
+- Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 11-Dec 10: 0 clicks, 0 impr, $0. Ads list (Enabled+Paused filter) shows no ads. Still treated as deactivated.
+- No changes made by this run. CHIEF_OF_STAFF.md status not changed.
