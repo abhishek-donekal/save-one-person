@@ -4,7 +4,7 @@ import { LESSONS } from '@/lib/course/lessons'
 import LessonCard from '@/components/course/LessonCard'
 import NewsletterSignup from '@/components/layout/NewsletterSignup'
 
-const PAGE_URL = 'https://www.saveonepersonnow.org/miracle-course/free-lesson'
+const PAGE_URL = 'https://saveoneperson.org/miracle-course/free-lesson'
 const BUY_URL = '/miracle-course'
 const TITLE = 'Free Lesson: How to Pray for a Miracle (Day 1 of How to Create a Miracle)'
 const DESCRIPTION =

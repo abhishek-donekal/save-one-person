@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 
-const PAGE_URL = 'https://www.saveonepersonnow.org/es'
+const PAGE_URL = 'https://saveoneperson.org/es'
 
 export const metadata: Metadata = {
   title: 'En Español: Ayúdanos a Encontrar Donantes de Riñón en Vida',
@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     'Save One Person usa la televisión, la radio y las noticias para ayudar a personas que necesitan un donante de riñón en vida o un milagro médico. Descubre cómo ayudar.',
   alternates: {
     canonical: PAGE_URL,
-    languages: { en: 'https://www.saveonepersonnow.org/', es: PAGE_URL },
+    languages: { en: 'https://saveoneperson.org/', es: PAGE_URL },
   },
   openGraph: {
     title: 'Save One Person en Español',

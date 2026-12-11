@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'Save One Person uses TV, radio and online stories to help people find living kidney donors, liver donors, bone marrow matches, and other life-saving miracles.',
   alternates: {
     canonical: '/',
-    languages: { en: 'https://www.saveonepersonnow.org/', es: 'https://www.saveonepersonnow.org/es' },
+    languages: { en: 'https://saveoneperson.org/', es: 'https://saveoneperson.org/es' },
   },
 }
 

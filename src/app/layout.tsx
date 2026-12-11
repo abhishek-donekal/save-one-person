@@ -18,7 +18,7 @@ const fraunces = Fraunces({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.saveonepersonnow.org'),
+  metadataBase: new URL('https://saveoneperson.org'),
   title: {
     default: 'Save One Person — One Introduction Can Save a Life',
     template: '%s | Save One Person',
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://www.saveonepersonnow.org',
+    url: 'https://saveoneperson.org',
     siteName: 'Save One Person',
     title: 'Save One Person — One Introduction Can Save a Life',
     description:

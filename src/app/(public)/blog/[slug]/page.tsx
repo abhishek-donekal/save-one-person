@@ -8,7 +8,7 @@ import { getStaticBlogPost } from '@/lib/blogPosts'
 import HowYouCanHelp from '@/components/ui/HowYouCanHelp'
 import DonateCallout from '@/components/ui/DonateCallout'
 
-const SITE_URL = 'https://www.saveonepersonnow.org'
+const SITE_URL = 'https://saveoneperson.org'
 
 // **bold** and [text](url) inside a paragraph or list item.
 function inline(text: string) {

@@ -4,7 +4,7 @@ import CopyPost from '@/components/ui/CopyPost'
 import HowYouCanHelp from '@/components/ui/HowYouCanHelp'
 
 const PATH = '/how-to-share-a-story'
-const PAGE_URL = `https://www.saveonepersonnow.org${PATH}`
+const PAGE_URL = `https://saveoneperson.org${PATH}`
 
 export const metadata: Metadata = {
   title: 'How to Share Someone’s Story: Ready-to-Copy Posts',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 }
 
 const link = { color: 'var(--emerald)', fontWeight: 600 } as const
-const SITE = 'https://www.saveonepersonnow.org'
+const SITE = 'https://saveoneperson.org'
 
 type Person = {
   key: string

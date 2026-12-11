@@ -71,7 +71,7 @@ export default async function ProductPage({ params }: Props) {
       price: price,
       priceCurrency: 'USD',
       availability: available ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
-      url: `https://www.saveonepersonnow.org/shop/${product.handle}`,
+      url: `https://saveoneperson.org/shop/${product.handle}`,
     },
   }
 

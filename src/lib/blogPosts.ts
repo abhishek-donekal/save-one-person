@@ -116,7 +116,7 @@ This article is for general information and is not medical advice. To learn whet
       'Tested to donate a kidney but not a match? Through paired kidney exchange (a kidney swap), you can still help your loved one get a transplant. Here is how it works.',
     excerpt:
       'Being “not a match” is not the end of the story. Through a kidney swap, a willing donor who doesn’t match can still help the person they love get a kidney, and sometimes save several lives at once.',
-    featured_image_url: 'https://www.saveonepersonnow.org/images/miracles-happen.jpg',
+    featured_image_url: 'https://saveoneperson.org/images/miracles-happen.jpg',
     image_alt: 'Two people joined by a glowing heart with wings: one willing donor can start a chain of transplants',
     author: 'Save One Person',
     category: 'Living Donation',
@@ -201,7 +201,7 @@ This article is for general information and is not medical advice. Every transpl
       'Need a miracle? Here is a simple, practical way to pray for one, from Lauren Finkelstein, founder of Save One Person, who has watched strangers become living kidney donors.',
     excerpt:
       'You don’t need special words or a special place to pray for a miracle. Here are five simple steps, and the true story of a prayer that found a living kidney donor.',
-    featured_image_url: 'https://www.saveonepersonnow.org/images/miracles-light.jpg',
+    featured_image_url: 'https://saveoneperson.org/images/miracles-light.jpg',
     image_alt: 'Warm light shining through, a symbol of hope and miracles',
     author: 'Lauren Finkelstein',
     category: 'Miracles',
@@ -259,7 +259,7 @@ Save One Person shares the stories of people who need a living organ donor or a 
       'When someone you love is seriously ill, hope can feel impossible. Here are gentle, practical ways to hold on to hope, from the founder of Save One Person.',
     excerpt:
       'When someone you love is seriously ill, hope can feel foolish. It isn’t. Here are practical ways to hold on to it, and why sometimes hope is the most realistic thing you have.',
-    featured_image_url: 'https://www.saveonepersonnow.org/images/og-miracles.jpg',
+    featured_image_url: 'https://saveoneperson.org/images/og-miracles.jpg',
     image_alt: 'Save One Person: miracles happen when one story is shared',
     author: 'Lauren Finkelstein',
     category: 'Miracles',
@@ -312,7 +312,7 @@ Even in the hardest seasons, there are small miracles: a kind nurse, a good day,
       'Thinking about donating a kidney? Here is how living kidney donation works, step by step: the first call, the donor evaluation, surgery, recovery, costs and follow-up.',
     excerpt:
       'What actually happens when you offer to donate a kidney? A plain-language walk through every step, from your first call to a transplant center to life after donation.',
-    featured_image_url: 'https://www.saveonepersonnow.org/images/miracles-happen.jpg',
+    featured_image_url: 'https://saveoneperson.org/images/miracles-happen.jpg',
     image_alt: 'Two people joined by a glowing heart with wings: one story shared, one living donor found, one life saved',
     author: 'Save One Person',
     category: 'Living Donation',
@@ -396,7 +396,7 @@ This article is for general information and is not medical advice. Every transpl
       'Practical steps to find a living kidney donor: talk to your transplant center, choose a donor champion, share your story safely, use paired exchange, and know what donors pay (usually nothing).',
     excerpt:
       'Asking someone for a kidney is the hardest ask there is. These are the steps that work, from your transplant center to your story going public, plus what living donors need to know.',
-    featured_image_url: 'https://www.saveonepersonnow.org/images/miracles-light.jpg',
+    featured_image_url: 'https://saveoneperson.org/images/miracles-light.jpg',
     image_alt: 'A heart surrounded by a phone, newspaper, TV and microphone: sharing a story to find a living donor',
     author: 'Save One Person',
     category: 'Living Donation',
@@ -486,7 +486,7 @@ This article is for general information and is not medical advice. Always talk w
     category: 'Urgent Request',
     published_at: '2026-11-17T12:00:00-05:00',
     tags: ['William Fritts', 'Living kidney donor', 'Pediatric kidney transplant', 'Type O donor', 'Paired exchange'],
-    share_url: 'https://www.saveonepersonnow.org/help-william',
+    share_url: 'https://saveoneperson.org/help-william',
     share_text: '3-year-old William needs a living kidney donor. Could it be you? Please share:',
     show_donate: false,
     related: [

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 
-const PAGE_URL = 'https://www.saveonepersonnow.org/es/william'
+const PAGE_URL = 'https://saveoneperson.org/es/william'
 const WILLIAM_IMAGE = 'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/william-banner.jpg'
 const MATCH_EMAIL = 'kidneylivingdonor@kumc.edu'
 
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     'William Fritts tiene 3 años y necesita un donante de riñón en vida con sangre tipo O. Conoce su historia y cómo preguntar por las pruebas de compatibilidad, o compártela.',
   alternates: {
     canonical: PAGE_URL,
-    languages: { en: 'https://www.saveonepersonnow.org/help-william', es: PAGE_URL },
+    languages: { en: 'https://saveoneperson.org/help-william', es: PAGE_URL },
   },
   openGraph: {
     title: '¿Podrías Ser el Donante de Riñón de William?',

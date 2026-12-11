@@ -3,7 +3,7 @@ import Link from 'next/link'
 import DonorSignupForm from '../../become-a-donor/DonorSignupForm'
 import { NMDP_URL, GIFT_URL } from '@/lib/org'
 
-const PAGE_URL = 'https://www.saveonepersonnow.org/es/hazte-donante'
+const PAGE_URL = 'https://saveoneperson.org/es/hazte-donante'
 
 export const metadata: Metadata = {
   title: 'Hazte Donante de Riñón en Vida',
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     'Inscríbete como donante de riñón en vida. Cuando alguien necesite un riñón, Save One Person se comunicará contigo. Inscribirte nunca te obliga a donar.',
   alternates: {
     canonical: PAGE_URL,
-    languages: { en: 'https://www.saveonepersonnow.org/become-a-donor', es: PAGE_URL },
+    languages: { en: 'https://saveoneperson.org/become-a-donor', es: PAGE_URL },
   },
   openGraph: {
     title: 'Hazte Donante de Riñón en Vida',

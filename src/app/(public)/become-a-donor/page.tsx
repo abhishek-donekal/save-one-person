@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     'Sign up in one minute to be a living kidney donor. When a patient needs a kidney, Save One Person reaches out, and the transplant center handles all testing. Signing up never commits you.',
   alternates: {
     canonical: '/become-a-donor',
-    languages: { en: 'https://www.saveonepersonnow.org/become-a-donor', es: 'https://www.saveonepersonnow.org/es/hazte-donante' },
+    languages: { en: 'https://saveoneperson.org/become-a-donor', es: 'https://saveoneperson.org/es/hazte-donante' },
   },
 }
 

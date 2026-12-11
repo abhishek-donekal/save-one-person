@@ -83,7 +83,7 @@ export default function Footer() {
               <a href="mailto:Save1Person@aol.com">Save1Person@aol.com</a>
             </li>
             <li>
-              <a href="https://www.saveonepersonnow.org" target="_blank" rel="noopener noreferrer">
+              <a href="https://saveoneperson.org" target="_blank" rel="noopener noreferrer">
                 www.saveonepersonnow.org
               </a>
             </li>

@@ -11,11 +11,11 @@ export const metadata: Metadata = {
   alternates: { canonical: '/video' },
   openGraph: {
     type: 'video.other',
-    url: 'https://www.saveonepersonnow.org/video',
+    url: 'https://saveoneperson.org/video',
     title: TITLE,
     description: DESC,
     images: [{ url: '/images/og-miracles.jpg', width: 1200, height: 630, alt: 'Miracles happen — Save One Person' }],
-    videos: [{ url: 'https://www.saveonepersonnow.org/videos/save-one-person.mp4', secureUrl: 'https://www.saveonepersonnow.org/videos/save-one-person.mp4', type: 'video/mp4', width: 1920, height: 1080 }],
+    videos: [{ url: 'https://saveoneperson.org/videos/save-one-person.mp4', secureUrl: 'https://saveoneperson.org/videos/save-one-person.mp4', type: 'video/mp4', width: 1920, height: 1080 }],
   },
   twitter: { card: 'summary_large_image', title: TITLE, description: DESC, images: ['/images/og-miracles.jpg'] },
 }

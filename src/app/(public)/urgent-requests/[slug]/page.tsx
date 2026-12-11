@@ -26,11 +26,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: seoTitle(patientTitle(data?.title, data?.patient_name), 'Urgent Request'),
     description: data ? `${data.patient_name} needs help: ${data.medical_condition}. Read their story, see if you could be a living donor, and share it. One share could reach the person who saves a life.` : undefined,
-    alternates: { canonical: `https://www.saveonepersonnow.org/urgent-requests/${slug}` },
+    alternates: { canonical: `https://saveoneperson.org/urgent-requests/${slug}` },
     openGraph: data ? {
       title: data.title,
       description: `${data.patient_name} urgently needs a living donor. Please read and share — one share could reach the person who saves a life.`,
-      url: `https://www.saveonepersonnow.org/urgent-requests/${slug}`,
+      url: `https://saveoneperson.org/urgent-requests/${slug}`,
       images: liveImage(data.image_url) ? [{ url: liveImage(data.image_url) as string }] : ['/images/og-miracles.jpg'],
     } : undefined,
   }

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react'
 
-const SITE = 'https://www.saveonepersonnow.org'
+const SITE = 'https://saveoneperson.org'
 
 type Props = {
   /** Path on this site to share, e.g. "/video" or "/urgent-requests/brittany-hood" */

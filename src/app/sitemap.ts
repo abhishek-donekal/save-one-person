@@ -3,7 +3,7 @@ import type { MetadataRoute } from 'next'
 import { createClient } from '@/lib/supabase/server'
 import { STATIC_BLOG_POSTS } from '@/lib/blogPosts'
 
-const SITE_URL = 'https://www.saveonepersonnow.org'
+const SITE_URL = 'https://saveoneperson.org'
 
 const STATIC_ROUTES: { path: string; changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency']; priority: number }[] = [
   { path: '/', changeFrequency: 'weekly', priority: 1.0 },

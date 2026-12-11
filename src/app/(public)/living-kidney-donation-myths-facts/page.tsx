@@ -3,7 +3,7 @@ import Link from 'next/link'
 import HowYouCanHelp from '@/components/ui/HowYouCanHelp'
 
 const PATH = '/living-kidney-donation-myths-facts'
-const PAGE_URL = `https://www.saveonepersonnow.org${PATH}`
+const PAGE_URL = `https://saveoneperson.org${PATH}`
 
 export const metadata: Metadata = {
   title: 'Myth vs Fact: Living Kidney Donation',

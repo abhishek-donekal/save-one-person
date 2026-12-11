@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import { LESSONS } from '@/lib/course/lessons'
 
-const PAGE_URL = 'https://www.saveonepersonnow.org/miracle-course'
+const PAGE_URL = 'https://saveoneperson.org/miracle-course'
 const BUY_URL = 'https://save-one-person-inc.kit.com/products/how-to-create-a-miracle'
 const TITLE = 'How to Create a Miracle: Online Course with Lauren Finkelstein'
 const DESCRIPTION =

@@ -4,7 +4,7 @@ import { useState } from 'react'
 
 export default function ShareButtons({ title, handle }: { title: string; handle: string }) {
   const [copied, setCopied] = useState(false)
-  const url = `https://www.saveonepersonnow.org/shop/${handle}`
+  const url = `https://saveoneperson.org/shop/${handle}`
 
   async function copy() {
     try {

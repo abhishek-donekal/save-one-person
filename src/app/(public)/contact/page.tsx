@@ -31,7 +31,7 @@ export default function ContactPage() {
                 {[
                   { icon: '📞', label: 'Phone', value: '917-572-6385', href: 'tel:9175726385', external: false },
                   { icon: '✉️', label: 'Email', value: 'Save1Person@aol.com', href: 'mailto:Save1Person@aol.com', external: false },
-                  { icon: '🌐', label: 'Website', value: 'saveonepersonnow.org', href: 'https://www.saveonepersonnow.org', external: true },
+                  { icon: '🌐', label: 'Website', value: 'saveonepersonnow.org', href: 'https://saveoneperson.org', external: true },
                 ].map((item) => (
                   <a key={item.label} href={item.href} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} className="hover-border-emerald" style={{ display: 'flex', gap: 16, alignItems: 'flex-start', padding: 20, border: '1.5px solid var(--border)', borderRadius: 'var(--r-2xl)', background: 'var(--white)', textDecoration: 'none' }}>
                     <span style={{ fontSize: 24 }}>{item.icon}</span>

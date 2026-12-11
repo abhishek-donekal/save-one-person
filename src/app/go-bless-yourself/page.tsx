@@ -71,7 +71,7 @@ export default async function GoBlessYourselfPage() {
           Go Bless Yourself is a project of <strong>Save One Person</strong>, a nonprofit that uses media and storytelling to
           connect patients who need living kidney donors, liver donors and bone marrow matches with the people who can save them.
         </p>
-        <a href="https://www.saveonepersonnow.org" className="gby-link">Visit Save One Person →</a>
+        <a href="https://saveoneperson.org" className="gby-link">Visit Save One Person →</a>
       </section>
 
       <footer className="gby-foot">

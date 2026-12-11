@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import SaveOneAlertSignup from '@/components/ui/SaveOneAlertSignup'
 
-const PAGE_URL = 'https://www.saveonepersonnow.org/help-william'
+const PAGE_URL = 'https://saveoneperson.org/help-william'
 const STORY_PATH = '/urgent-requests/help-william-find-a-living-kidney-donor'
 const WILLIAM_IMAGE = 'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/william-banner.jpg'
 
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     '3-year-old William Fritts needs a living kidney donor. Learn how you could be his donor, or share his story to help find the one person who is.',
   alternates: {
     canonical: PAGE_URL,
-    languages: { en: PAGE_URL, es: 'https://www.saveonepersonnow.org/es/william' },
+    languages: { en: PAGE_URL, es: 'https://saveoneperson.org/es/william' },
   },
   openGraph: {
     title: 'Could You Be William’s Living Kidney Donor?',

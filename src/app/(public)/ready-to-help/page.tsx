@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Not a match? You could still save a life.',
     description: 'Join the Save One Person Ready to Help list. When someone else needs a living donor, we’ll reach out.',
-    url: 'https://www.saveonepersonnow.org/ready-to-help',
+    url: 'https://saveoneperson.org/ready-to-help',
   },
 }
 
