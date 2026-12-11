@@ -16,6 +16,7 @@ const NAV_LINKS: { href: string; label: string; external?: boolean }[] = [
   { href: '/future', label: 'Future' },
   { href: '/faq', label: 'FAQ' },
   { href: '/contact', label: 'Contact' },
+  { href: '/shop', label: 'Shop' },
 ]
 
 const DONATE_URL = '/donate'
