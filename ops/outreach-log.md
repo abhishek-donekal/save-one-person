@@ -531,3 +531,4 @@ Note: Dec 8 (3D) and Dec 9 (podcast) drafts are no longer in Gmail Drafts (sent 
 - 2026-12-08 Inspire Hope podcast (Samuel Bernard): passes on interview. DECLINED.
 - 2026-12-09 Prusa Research (press@prusa3d.com): declined 3D Innovation Partner. DECLINED.
 - 2026-12-09 Carnival Cruise Line (community@carnival.com): declined 2027 Presenting Sponsorship. DECLINED.
+- 2026-12-10 (daily hand-welcome run) | No new Kit sign-ups in last 26h (newest confirmed subscriber Dec 6, checked in Kit web app). Nothing sent. Kit MCP/API refuses on free plan, so this task's API steps (form lookup, tagging, broadcast drafts) can't run; on a day with sign-ups the whole flow must be done in the Kit web app. Lauren notified once.
