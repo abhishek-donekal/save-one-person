@@ -175,3 +175,4 @@ Start EVERY video/Short the way a million-view Instagram Reel does. Model: Dr. W
 - A DIFFERENT person every week, and a new subject every week. Anyone already shown to Lauren in a preview counts as used (Mariame + Brittany were previewed Dec 7; Mason sent Dec 9; Jeffrey Sorrell = Dec 14).
 - Anyone named in an email (patients, success-story people like John Schoueten) must have their picture in it. If there's no real photo of them, use a different story that has one. Always graphics.
 - Previews: render the whole email to one JPG and show it in the chat + email it to save1person@aol.com as one picture (inline + attachment). Inline multi-image previews didn't show in her AOL.
+- (Dec 12) NEVER use the Hershey (Heshy) Fellig / Marisa story: Hershey has died. The blog post "Strangers Who Said Yes" still includes him (needs Lauren's call). Health Hack she likes: The Power of Breath (nl-health-hack-breath.jpg, youtube.com/shorts/3vb-8rkRXzg).
