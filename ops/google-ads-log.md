@@ -265,3 +265,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Another session already replied to BOTH threads Dec 11 9:46 AM ET saying all ads/sitelinks now use only saveoneperson.org and saveoneperson.org names itself the official address (site commit 4f51dc0); asked to reactivate. No Google answer yet.
 - Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 11-Dec 10: 0 clicks, 0 impr, $0. Ads list (Enabled+Paused filter) shows no ads. Still treated as deactivated.
 - No changes made by this run. CHIEF_OF_STAFF.md status not changed.
+
+## 2026-12-12 daily check (scheduled run, ~3 PM ET)
+- Gmail (last 2 days): nothing new from Google. Last items are our Dec 11 9:46 AM ET replies on cases 4-0316000041441 and 0-5793000041769, plus the Dec 11 "Ads disapproved (32)" email (already logged). No Google answer yet.
+- Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 12-Dec 11: 0 clicks, 0 impr, $0. Notifications bell shows an undated "Your account is unsuspended" item, most likely the old Nov 27 one; with no Google email and Google support still saying deactivated on Dec 11, NOT treated as reactivated.
+- No changes made. CHIEF_OF_STAFF.md status not changed.
