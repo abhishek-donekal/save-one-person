@@ -250,3 +250,4 @@ Replies since Dec 3: no real funder replies; auto-replies only (DCI, Calliditas,
 - New: Stress 90-second rule re-cut, Mon Dec 14 12:33 PM, FB/IG(collab Madisyn)/TT + YT Short.
 - Theta Healing (Sun 12:03 PM) still DRAFT: needs re-cut + Lauren's OK.
 - Site: "Shop" added to top menu.
+- 2026-12-12 Short #24 "Tips to Alkalize Your Body": NOT sent for OK (~5:55 AM ET). No 12:03 PM drafts exist in Metricool for today; per the Dec 11 log, #24's slot is Lauren's approved Lemon Water Short at 7:03 PM (IG+TT 464584423, FB 464584443, YT 464584469, live). All of today's posts are already approved/live; Lauren offline for Shabbat. No message, no email, nothing changed in Metricool.
