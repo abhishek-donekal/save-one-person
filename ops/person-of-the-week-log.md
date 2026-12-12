@@ -17,4 +17,4 @@
 - 2026-12-05: Brittany Hood — Sunday Stars drama (Dec 6 slot, pending Lauren's OK) — brittany-hood (/brittany)
 
 - 2026-12-11: John 'JJ' Gillen — Saturday rockstar drama (pending Lauren's OK) — john-jj-gillen (/jj)
-- 2026-12-14: Jeffrey Sorrell (#2, weekly Save One Alert) — jeffrey-sorrell (drafted Dec 12, pending Lauren's OK; Mariame and Brittany were previewed Dec 7, so not reused)
+- 2026-12-14: Jeffrey Sorrell (#2, weekly Save One Alert) — jeffrey-sorrell (SCHEDULED Mon Dec 14 8 AM; Mariame and Brittany were previewed Dec 7, so not reused)
