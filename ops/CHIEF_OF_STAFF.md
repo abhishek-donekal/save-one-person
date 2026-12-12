@@ -171,7 +171,7 @@ Start EVERY video/Short the way a million-view Instagram Reel does. Model: Dr. W
 - What works on our YouTube (Nov 18-Dec 2): real people + big questions (William 770, "I Asked God for a Sign" 677, "Active at 93" 547, Sauna 344). Org-promo Shorts flop (<30 views). Avg watch 2-7 sec, so the hook is everything.
 
 ## Save One Alert rules (Lauren, Dec 12, 2026)
-- OPEN every Save One Alert with the Person of the Week (their alert graphic with their REAL photo, then the how-to-help box), before Lauren's note.
+- Order: header, then "Hi, it's Lauren!" note, then RIGHT AWAY the Person of the Week (alert graphic with their REAL photo + how-to-help box). (Lauren, Dec 12 5:46 PM)
 - A DIFFERENT person every week, and a new subject every week. Anyone already shown to Lauren in a preview counts as used (Mariame + Brittany were previewed Dec 7; Mason sent Dec 9; Jeffrey Sorrell = Dec 14).
 - Anyone named in an email (patients, success-story people like John Schoueten) must have their picture in it. If there's no real photo of them, use a different story that has one. Always graphics.
 - Previews: render the whole email to one JPG and show it in the chat + email it to save1person@aol.com as one picture (inline + attachment). Inline multi-image previews didn't show in her AOL.
