@@ -16,3 +16,4 @@ Source: Supabase project kglvtgohmfulykkspfmj, table urgent_requests, filter sub
 | Dec 3, 2026 | Hannah Klenck | Kidney, liver, bone marrow | O- | hannahklenck@usf.edu, 904-351-9178 | Tampa, FL |
 | Sep 27, 2026 | Heather Holland | Kidney, liver, bone marrow | ? | HeatherEHolland73@gmail.com | — |
 Sent list (Hannah, Raylin, Heather) to Chaya at kidneymitzvah@aol.com Dec 13 (Lauren's request). Rent/debt requesters (Alba Salazar, Kamilla, "nowruz") got a kind "that's not what we do" reply Dec 13. Mariame photo re-requested Dec 13.
+- Dec 13 12:35 AM: emailed Hannah Klenck, Raylin Reyes, Heather Holland (Lauren's OK) a thank-you + screening links for William Fritts (/help-william), Jeffrey Sorrell (nkr.org/WAF939), Zhong-Lin Lu (nkr.org/EFB886). Chaya not cc'd (Lauren: not needed).
