@@ -18,10 +18,24 @@ export default function AdminResetPasswordPage() {
   useEffect(() => {
     const supabase = createClient()
     const { data: sub } = supabase.auth.onAuthStateChange((event) => {
-      if (event === 'PASSWORD_RECOVERY' || event === 'SIGNED_IN') setReady(true)
+      if (event === 'PASSWORD_RECOVERY' || event === 'SIGNED_IN') {
+        setError(null)
+        setReady(true)
+      }
     })
-    supabase.auth.getSession().then(({ data }) => {
-      if (data.session) setReady(true)
+    supabase.auth.getSession().then(async ({ data }) => {
+      if (data.session) return setReady(true)
+      const code = new URLSearchParams(window.location.search).get('code')
+      if (!code) return
+      const { error } = await supabase.auth.exchangeCodeForSession(code)
+      if (error) {
+        // The client may already have used the code itself; only complain if no session came of it.
+        const { data: again } = await supabase.auth.getSession()
+        if (again.session) return setReady(true)
+        setError('This link could not be used. Links work once, in the same browser where you clicked "Forgot password?". Go back to the sign-in page and request a new one.')
+      } else {
+        setReady(true)
+      }
     })
     return () => sub.subscription.unsubscribe()
   }, [])
@@ -47,7 +61,11 @@ export default function AdminResetPasswordPage() {
     <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'var(--grad-navy)', padding: 24 }}>
       <div style={{ width: '100%', maxWidth: 440, background: 'white', borderRadius: 'var(--r-3xl)', padding: 40, boxShadow: '0 24px 64px rgba(0,0,0,0.3)' }}>
         <h1 style={{ fontFamily: "'Fraunces', serif", fontSize: 24, color: 'var(--navy)', marginBottom: 8 }}>Set a new password</h1>
-        {!ready ? (
+        {!ready && error ? (
+          <p style={{ fontSize: 14, color: '#991b1b' }}>
+            {error} <a href="/admin/login" style={{ color: 'var(--emerald)', fontWeight: 600 }}>Back to sign in</a>
+          </p>
+        ) : !ready ? (
           <p style={{ fontSize: 14, color: 'var(--muted)' }}>
             Checking your link… If nothing happens, open the newest &ldquo;reset password&rdquo; email again and click its link, or go back to the sign-in page and click &ldquo;Forgot password?&rdquo;.
           </p>
