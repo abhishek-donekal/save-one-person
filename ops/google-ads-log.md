@@ -270,3 +270,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail (last 2 days): nothing new from Google. Last items are our Dec 11 9:46 AM ET replies on cases 4-0316000041441 and 0-5793000041769, plus the Dec 11 "Ads disapproved (32)" email (already logged). No Google answer yet.
 - Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 12-Dec 11: 0 clicks, 0 impr, $0. Notifications bell shows an undated "Your account is unsuspended" item, most likely the old Nov 27 one; with no Google email and Google support still saying deactivated on Dec 11, NOT treated as reactivated.
 - No changes made. CHIEF_OF_STAFF.md status not changed.
+
+## 2026-12-13 daily check (scheduled run, ~4 PM ET)
+- Gmail (last 2 days): nothing new from Google Ads / Ad Grants support (only a Google Alert). Last items are still our Dec 11 9:46 AM ET replies on cases 4-0316000041441 and 0-5793000041769. No Google answer yet.
+- Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 13-Dec 12: 0 clicks, 0 impr, $0. Still treated as deactivated.
+- No changes made. CHIEF_OF_STAFF.md status not changed.
