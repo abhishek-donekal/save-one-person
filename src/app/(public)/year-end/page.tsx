@@ -10,22 +10,28 @@ export const metadata: Metadata = {
 
 const STORIES = [
   {
-    label: 'Read one Save One Alert',
-    title: 'A stranger in Oklahoma said yes',
-    body: 'Tami Brody read a Save One Alert about John Schoueten of New Jersey, who had been in kidney failure for two years. She got tested and was a match. Years later, John is alive and healthy.',
-    href: '/success-stories/john-gets-his-life-saved-by-tami-after-she-reads-save-one-alert',
-  },
-  {
     label: 'Heard on 1010 WINS',
     title: 'One radio story. Hundreds of calls.',
     body: 'When 1010 WINS aired Stuart Zimmer’s story, hundreds of people called to ask about donating. Regina Grebb from the Bronx was the one. She gave Stuart her kidney.',
     href: '/success-stories/1010-wins-radio-picks-up-save-one-alert-and-stuart-gets-a-kidney',
+    img: '/images/newsletter/year-end/photo-stuart.jpg',
+    alt: 'Regina Grebb and Stuart Zimmer, her living kidney donor recipient',
   },
   {
-    label: 'Seen on PIX11',
-    title: 'A doctor who needed saving',
-    body: 'Dr. Ronald Richman cared for patients his whole career. When he needed a kidney, PIX11’s Help Me Howard shared his story, and a total stranger from Florida gave him one.',
-    href: '/success-stories/donor-match-for-dr-ronald-richman-md',
+    label: 'One alert, three countries',
+    title: 'From Brooklyn to London to Israel',
+    body: 'One Save One Alert reached a mother of five in London. She gave her kidney to 10-year-old Hodaya Amran in Israel. Both are doing well.',
+    href: '/success-stories/save-one-alert-saves-another-child',
+    img: '/images/newsletter/year-end/photo-hodaya.jpg',
+    alt: 'Hodaya Amran, 10, who received a kidney from a living donor in London',
+  },
+  {
+    label: 'A miracle in Jerusalem',
+    title: 'Shlomo got his miracle',
+    body: 'Shlomo Rosenblum, who runs a home for at-risk teens with his wife Reena, lived with liver disease for 25 years. Today he has his new liver.',
+    href: '/success-stories/shlomo-got-his-miracle-a-liver',
+    img: '/images/newsletter/year-end/photo-shlomo.jpg',
+    alt: 'Shlomo Rosenblum and his wife Reena',
   },
 ]
 
@@ -66,6 +72,7 @@ export default function YearEndPage() {
           <section style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 18, marginBottom: 56 }}>
             {STORIES.map((s) => (
               <div key={s.title} style={{ background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 20, padding: 24, display: 'flex', flexDirection: 'column' }}>
+                <img src={s.img} alt={s.alt} width={600} height={450} style={{ width: '100%', height: 'auto', borderRadius: 14, marginBottom: 14, objectFit: 'cover' }} />
                 <div style={{ fontSize: 12, fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--emerald)' }}>{s.label}</div>
                 <h3 style={{ fontSize: 22, fontWeight: 800, color: 'var(--navy)', margin: '8px 0 10px' }}>{s.title}</h3>
                 <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--muted)', flex: 1 }}>{s.body}</p>
@@ -87,12 +94,12 @@ export default function YearEndPage() {
           </section>
 
           <section style={{ padding: 28, borderRadius: 20, background: '#fffbea', border: '1.5px solid #f2e3a6', marginBottom: 48, display: 'flex', gap: 24, alignItems: 'center', flexWrap: 'wrap' }}>
-            <img src="/images/urgent/mason-burke.jpg" alt="Mason Burke, 2, who needs a living kidney donor" width={160} height={160} style={{ borderRadius: 16, objectFit: 'cover', width: 160, height: 160 }} />
+            <img src="/images/urgent/walker-danek.jpg" alt="Walker Danek, 19 months old, who needs a living kidney donor" width={160} height={160} style={{ borderRadius: 16, objectFit: 'cover', width: 160, height: 160 }} />
             <div style={{ flex: 1, minWidth: 240 }}>
               <div style={{ fontSize: 12, fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#b45309' }}>Save One Person Alert</div>
-              <h2 style={{ fontSize: 24, fontWeight: 800, color: 'var(--navy)', margin: '6px 0 8px' }}>Mason Burke, 2, needs a living kidney donor</h2>
-              <p style={{ margin: '0 0 12px', fontSize: 16, lineHeight: 1.7, color: 'var(--muted)' }}>Could you be Mason’s miracle? Learn how to get tested, or share his story with three people.</p>
-              <Link href="/urgent-requests/mason-burke" className="btn btn-emerald">Help Mason</Link>
+              <h2 style={{ fontSize: 24, fontWeight: 800, color: 'var(--navy)', margin: '6px 0 8px' }}>Walker Danek, 19 months old, needs a living kidney donor</h2>
+              <p style={{ margin: '0 0 12px', fontSize: 16, lineHeight: 1.7, color: 'var(--muted)' }}>Could you be Walker’s miracle? Any blood type can help. Learn how to get tested, or share his story with three people.</p>
+              <Link href="/urgent-requests/walker-danek" className="btn btn-emerald">Help Walker</Link>
             </div>
           </section>
 
