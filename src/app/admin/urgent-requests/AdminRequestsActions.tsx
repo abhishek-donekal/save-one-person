@@ -25,7 +25,7 @@ export default function AdminRequestsActions({
   }
 
   const togglePublish = async () => {
-    await supabase.from('urgent_requests').update({ published: !published }).eq('id', requestId)
+    await supabase.from('urgent_requests').update(published ? { published: false } : { published: true, submission_status: 'approved' }).eq('id', requestId)
     router.refresh()
   }
 

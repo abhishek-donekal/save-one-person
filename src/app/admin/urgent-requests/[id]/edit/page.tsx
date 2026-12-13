@@ -27,6 +27,16 @@ export default async function EditUrgentRequestPage({ params }: Props) {
         <h1 style={{ fontFamily: "'Fraunces', serif", fontSize: 22, color: 'var(--navy)' }}>Edit Request — {req.patient_name}</h1>
       </div>
       <div className="admin-content">
+        {(req.submitter_email || req.contact_email || req.contact_phone) && (
+          <div className="admin-card" style={{ marginBottom: 16 }} id="submitter-contact">
+            <div style={{ fontWeight: 700, color: 'var(--navy)', marginBottom: 6 }}>Who sent this in</div>
+            {req.relationship_to_patient && <div>Relationship: {req.relationship_to_patient}</div>}
+            {req.submitter_email && <div>Submitted by: <a href={`mailto:${req.submitter_email}`}>{req.submitter_email}</a></div>}
+            {req.contact_email && <div>Contact email: <a href={`mailto:${req.contact_email}`}>{req.contact_email}</a></div>}
+            {req.contact_phone && <div>Contact phone: {req.contact_phone}</div>}
+            {req.submission_status && <div>Submission status: {req.submission_status}</div>}
+          </div>
+        )}
         <div className="admin-card">
           <UrgentRequestForm initial={req} />
         </div>
