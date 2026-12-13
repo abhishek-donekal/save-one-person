@@ -1,0 +1,57 @@
+{
+ "src": "public/social/shorts/short-29.mp4",
+ "box": [
+  216,
+  290,
+  288,
+  410
+ ],
+ "title": [
+  "DID YOU",
+  "KNOW?"
+ ],
+ "segs": [
+  [
+   48.9,
+   56.9
+  ],
+  [
+   3.1,
+   19.75
+  ]
+ ],
+ "caps": [
+  [
+   48.9,
+   52.3,
+   "You're not waiting for someone to die."
+  ],
+  [
+   52.4,
+   56.9,
+   "You're giving someone the opportunity to save a life while they're alive."
+  ],
+  [
+   3.15,
+   6.6,
+   "What is the solution if you need an organ donor?"
+  ],
+  [
+   6.6,
+   10.6,
+   "The solution is opening"
+  ],
+  [
+   10.9,
+   12.7,
+   "as many doors as possible"
+  ],
+  [
+   13.1,
+   19.7,
+   "and creating a wide net to get that miracle match."
+  ]
+ ],
+ "out": "public/social/week-2026-12-14/short-thu-29-solutions.mp4",
+ "yt_out": "public/social/week-2026-12-14/yt-thu-29-solutions.mp4"
+}

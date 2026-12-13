@@ -1,0 +1,62 @@
+{
+ "src": "public/social/shorts/short-31.mp4",
+ "box": [
+  0,
+  429,
+  720,
+  340
+ ],
+ "title": [
+  "HEALTH",
+  "HACK"
+ ],
+ "segs": [
+  [
+   41.0,
+   46.6
+  ],
+  [
+   13.4,
+   37.55
+  ]
+ ],
+ "caps": [
+  [
+   13.45,
+   17.0,
+   "Last weekend, I went to a healing retreat"
+  ],
+  [
+   17.0,
+   20.0,
+   "called Pranic Healing with Master Co."
+  ],
+  [
+   20.0,
+   23.4,
+   "It is about taking the universal energy"
+  ],
+  [
+   23.4,
+   26.6,
+   "and using your body as a conduit to heal others."
+  ],
+  [
+   28.2,
+   31.2,
+   "How do you do that? It's all about energetically,"
+  ],
+  [
+   31.9,
+   34.3,
+   "you know, cleaning the body"
+  ],
+  [
+   34.3,
+   37.5,
+   "from any dirty energy. All visualization,"
+  ]
+ ],
+ "out": "public/social/week-2026-12-14/short-fri-31-universal-energy.mp4",
+ "yt_out": "public/social/week-2026-12-14/yt-fri-31-universal-energy.mp4"
+}

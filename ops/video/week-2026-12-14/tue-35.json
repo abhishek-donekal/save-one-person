@@ -1,0 +1,72 @@
+{
+ "src": "public/social/shorts/short-35.mp4",
+ "box": [
+  186,
+  252,
+  354,
+  528
+ ],
+ "title": [
+  "HEALTH",
+  "HACK"
+ ],
+ "segs": [
+  [
+   11.8,
+   20.9
+  ],
+  [
+   30.25,
+   46.9
+  ]
+ ],
+ "caps": [
+  [
+   11.85,
+   14.0,
+   "Watch what you eat and care what you eat,"
+  ],
+  [
+   14.0,
+   18.6,
+   "and you just want to go out and binge or have something good."
+  ],
+  [
+   18.9,
+   20.9,
+   "Well, there's one little trick."
+  ],
+  [
+   30.3,
+   32.8,
+   "One simple thing everyone can do every day"
+  ],
+  [
+   32.8,
+   34.5,
+   "is to start off your day with"
+  ],
+  [
+   34.5,
+   38.0,
+   "water and lemon, two to four glasses,"
+  ],
+  [
+   38.0,
+   40.0,
+   "which alkalizes your body."
+  ],
+  [
+   40.0,
+   43.0,
+   "Then 30 minutes later, celery juice,"
+  ],
+  [
+   43.0,
+   46.8,
+   "which has mineral salts."
+  ]
+ ],
+ "out": "public/social/week-2026-12-14/short-tue-35-watch-what-you-eat.mp4",
+ "yt_out": "public/social/week-2026-12-14/yt-tue-35-watch-what-you-eat.mp4"
+}

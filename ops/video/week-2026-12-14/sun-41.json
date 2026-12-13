@@ -1,0 +1,77 @@
+{
+ "src": "public/social/shorts/short-41.mp4",
+ "box": [
+  160,
+  256,
+  400,
+  500
+ ],
+ "title": [
+  "HEALTH",
+  "HACK"
+ ],
+ "segs": [
+  [
+   35.4,
+   40.6
+  ],
+  [
+   11.4,
+   35.2
+  ]
+ ],
+ "caps": [
+  [
+   35.45,
+   37.6,
+   "I've done this challenge several times."
+  ],
+  [
+   37.9,
+   40.6,
+   "I have not been able to finish it."
+  ],
+  [
+   11.45,
+   12.2,
+   "What is 75 Hard?"
+  ],
+  [
+   12.2,
+   15.0,
+   "It's a way of being accountable,"
+  ],
+  [
+   15.0,
+   17.0,
+   "pushing yourself physically"
+  ],
+  [
+   17.0,
+   20.0,
+   "to see what you're capable of."
+  ],
+  [
+   20.8,
+   22.3,
+   "75 days of no sugar,"
+  ],
+  [
+   23.0,
+   26.0,
+   "a diet, drinking a gallon of water,"
+  ],
+  [
+   26.8,
+   30.8,
+   "reading 10 pages of a book a day,"
+  ],
+  [
+   31.6,
+   35.1,
+   "and exercising twice a day, once inside and once outside."
+  ]
+ ],
+ "out": "public/social/week-2026-12-14/short-sun-41-75-hard.mp4",
+ "yt_out": "public/social/week-2026-12-14/yt-sun-41-75-hard.mp4"
+}

@@ -1,0 +1,62 @@
+{
+ "src": "public/social/shorts/short-28.mp4",
+ "box": [
+  216,
+  290,
+  288,
+  440
+ ],
+ "title": [
+  "DID YOU",
+  "KNOW?"
+ ],
+ "segs": [
+  [
+   18.75,
+   24.5
+  ],
+  [
+   25.75,
+   48.1
+  ]
+ ],
+ "caps": [
+  [
+   18.8,
+   24.4,
+   "But it's a long, long line, and you have to wait for someone to die."
+  ],
+  [
+   25.8,
+   30.2,
+   "The positives: if you look for a living organ donor,"
+  ],
+  [
+   30.5,
+   34.3,
+   "register on our Save One Person website."
+  ],
+  [
+   34.3,
+   38.6,
+   "You're increasing your odds by letting people know"
+  ],
+  [
+   38.6,
+   43.7,
+   "you need a living organ donor, by publicizing your story, by getting it out there,"
+  ],
+  [
+   44.5,
+   46.4,
+   "finding an angel out there who wants to save a life."
+  ],
+  [
+   46.4,
+   48.0,
+   "You're increasing your odds."
+  ]
+ ],
+ "out": "public/social/week-2026-12-14/short-wed-28-consequences.mp4",
+ "yt_out": "public/social/week-2026-12-14/yt-wed-28-consequences.mp4"
+}
