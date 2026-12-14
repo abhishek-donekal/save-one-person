@@ -275,3 +275,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail (last 2 days): nothing new from Google Ads / Ad Grants support (only a Google Alert). Last items are still our Dec 11 9:46 AM ET replies on cases 4-0316000041441 and 0-5793000041769. No Google answer yet.
 - Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 13-Dec 12: 0 clicks, 0 impr, $0. Still treated as deactivated.
 - No changes made. CHIEF_OF_STAFF.md status not changed.
+
+## 2026-12-14 daily check (scheduled run, ~10:20 AM ET)
+- Gmail (last 2 days): nothing new from Google Ads / Ad Grants support. Last items are still our Dec 11 9:46 AM ET replies on cases 4-0316000041441 and 0-5793000041769. No Google answer yet.
+- Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 14-Dec 13: 0 clicks, 0 impr, $0. Still treated as deactivated.
+- No changes made. CHIEF_OF_STAFF.md status not changed.
