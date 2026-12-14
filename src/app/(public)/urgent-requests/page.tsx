@@ -18,20 +18,28 @@ export default async function UrgentRequestsPage() {
     .select('*')
     .eq('published', true)
     .eq('status', 'open')
-    .order('urgent', { ascending: false })
     .order('created_at', { ascending: false })
 
   const all = [
     ...FEATURED_REQUESTS.filter((f) => !(dbRequests || []).some((r) => r.slug === f.slug)),
     ...(dbRequests || []),
   ].map((r) => ({ ...r, image_url: liveImage(r.image_url, r.slug) }))
-  // Patients pinned to the top of the list, in this order (matched on slug or name).
-  const PINNED = ['zhong-lin-lu', 'jeffrey-sorrell', 'william fritts', 'help-william', 'gavin-durham']
-  const pinned = (r: { slug: string; patient_name: string }) =>
-    PINNED.some((p) => `${r.slug} ${r.patient_name}`.toLowerCase().includes(p))
-  const rank = (r: { slug: string; patient_name: string }) =>
-    PINNED.findIndex((p) => `${r.slug} ${r.patient_name}`.toLowerCase().includes(p))
-  const requests = [...all.filter(pinned).sort((a, b) => rank(a) - rank(b)), ...all.filter((r) => !pinned(r))]
+  // Newest people first. Database entries use the date they were posted; people
+  // built into the site use the date they were added below. Add each new one here.
+  const ADDED: Record<string, string> = {
+    'jeffrey-sorrell': '2026-12-12',
+    'mason-burke': '2026-12-06',
+    'brittany-hood': '2026-12-05',
+    'john-jj-gillen': '2026-12-04',
+    'mariame-guilavogui': '2026-12-02',
+    'walker-danek': '2026-12-01',
+    'gavin-durham': '2026-11-25',
+    'karen-zabriskie': '2026-11-23',
+    'deomat': '2026-11-21',
+  }
+  const added = (r: { slug: string; created_at?: string | null }) =>
+    r.created_at || ADDED[r.slug] || '2000-01-01'
+  const requests = [...all].sort((a, b) => (added(b) > added(a) ? 1 : added(b) < added(a) ? -1 : 0))
 
   return (
     <>
