@@ -1,5 +1,7 @@
 # 12 Days of Miracles (Dec 20–31, 2026)
 
+> **Dec 14 update (Lauren):** emails every other day only (Dec 20, 22, 24, 26, 29, 31), daily posts stay on social. No separate YouTube email; add a Subscribe on YouTube button to each email.
+
 Lauren OK'd Dec 14, 5:00 AM: "implement all, don't need my approval." Wants the money ask MORE aggressive.
 
 Each day: one success story (archive) = one course ingredient (same day number as the course).
