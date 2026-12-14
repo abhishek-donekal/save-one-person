@@ -55,14 +55,14 @@ export default async function HomePage() {
   const requestCount = openRequests.length
   // Patients pinned to the front of the homepage section, in this order.
   // Matched against the slug or name so it works for admin-dashboard entries too.
-  const PINNED = ['william']
+  const PINNED = ['zhong-lin-lu', 'william']
   const pinRank = (r: { slug: string; patient_name: string }) => {
     const key = `${r.slug} ${r.patient_name}`.toLowerCase()
     const i = PINNED.findIndex((p) => key.includes(p))
     return i === -1 ? PINNED.length : i
   }
   const spotlight = openRequests
-    .map((r) => ({ ...r, image_url: liveImage(r.image_url) }))
+    .map((r) => ({ ...r, image_url: liveImage(r.image_url, r.slug) }))
     .filter((r) => r.image_url)
     .map((r, i) => ({ r, i }))
     .sort((a, b) => pinRank(a.r) - pinRank(b.r) || a.i - b.i)

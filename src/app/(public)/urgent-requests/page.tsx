@@ -24,12 +24,14 @@ export default async function UrgentRequestsPage() {
   const all = [
     ...FEATURED_REQUESTS.filter((f) => !(dbRequests || []).some((r) => r.slug === f.slug)),
     ...(dbRequests || []),
-  ].map((r) => ({ ...r, image_url: liveImage(r.image_url) }))
+  ].map((r) => ({ ...r, image_url: liveImage(r.image_url, r.slug) }))
   // Patients pinned to the top of the list, in this order (matched on slug or name).
-  const PINNED = ['william fritts', 'help-william', 'gavin-durham']
+  const PINNED = ['zhong-lin-lu', 'jeffrey-sorrell', 'william fritts', 'help-william', 'gavin-durham']
   const pinned = (r: { slug: string; patient_name: string }) =>
     PINNED.some((p) => `${r.slug} ${r.patient_name}`.toLowerCase().includes(p))
-  const requests = [...all.filter(pinned), ...all.filter((r) => !pinned(r))]
+  const rank = (r: { slug: string; patient_name: string }) =>
+    PINNED.findIndex((p) => `${r.slug} ${r.patient_name}`.toLowerCase().includes(p))
+  const requests = [...all.filter(pinned).sort((a, b) => rank(a) - rank(b)), ...all.filter((r) => !pinned(r))]
 
   return (
     <>

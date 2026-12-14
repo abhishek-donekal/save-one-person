@@ -12,8 +12,13 @@ export function focusFor(url: string | null | undefined, fallback = 'center top'
 // The old WordPress site (saveoneperson.org/wp-content/...) no longer serves images, so
 // photos still pointing there show up broken. Treat them as "no photo" until they are
 // re-uploaded in the admin (the card then uses its no-photo layout instead of a broken image).
-export function liveImage(url: string | null | undefined): string | null {
-  if (!url) return null
+// Photos patients emailed us, used when their database entry has no photo yet.
+const SLUG_PHOTOS: Record<string, string> = {
+  'zhong-lin-lu-n43371': '/images/urgent/zhong-lin-lu.jpg',
+}
+
+export function liveImage(url: string | null | undefined, slug?: string): string | null {
+  if (!url) return (slug && SLUG_PHOTOS[slug]) || null
   if (/^https?:\/\/(www\.)?saveoneperson\.org\/wp-content\//i.test(url)) return null
   return url
 }

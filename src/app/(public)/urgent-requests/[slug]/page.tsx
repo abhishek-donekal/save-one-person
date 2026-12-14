@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: data.title,
       description: `${data.patient_name} urgently needs a living donor. Please read and share — one share could reach the person who saves a life.`,
       url: `https://saveoneperson.org/urgent-requests/${slug}`,
-      images: liveImage(data.image_url) ? [{ url: liveImage(data.image_url) as string }] : ['/images/og-miracles.jpg'],
+      images: liveImage(data.image_url, slug) ? [{ url: liveImage(data.image_url, slug) as string }] : ['/images/og-miracles.jpg'],
     } : undefined,
   }
 }
@@ -56,7 +56,7 @@ export default async function UrgentRequestPage({ params }: Props) {
     .eq('slug', slug)
     .single()
   const found = dbReq ?? getFeaturedRequest(slug)
-  const req = found ? { ...found, image_url: liveImage(found.image_url) } : found
+  const req = found ? { ...found, image_url: liveImage(found.image_url, slug) } : found
 
   if (!req || !req.published || req.submission_status === 'pending') notFound()
 
