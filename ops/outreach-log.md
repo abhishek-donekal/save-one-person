@@ -538,6 +538,25 @@ Checked and excluded (do not research again): Sohn Conference Fdn (info@sohnconf
 Replies since last run: Kidney Kings (Sam Yates, Dec 10) asks Lauren to confirm today's 1:00 PM ET Zoom pre-interview -> suggested reply given to Lauren. Rotary magazine (Vera, Dec 10) forwarded our Dec 8 letter to the editor-in-chief. Auto-replies: THE CITY, KSDK, Penn Medicine, Santander, Travere. Bonfire closed its thread. Dec 10 unit drafts no longer in Drafts (sent by another run). Not outreach: Dec 7 email to daniel.falcone@djf-realestate.com failed (Lauren told).
 Conclusion again: billionaire foundations that take cold email are used up; asked Lauren (4th time) whether Fridays should switch to warm intros or big companies.
 
+## 2026-12-14 (Mon) — Share the Save One Alert (ask: share the weekly alert / William's living-donor story with their audience; ready-to-copy blurb + newsletter preview link; no money ask)
+9 Gmail drafts saved ~05:35 ET with inline logo (cid:att0) + "What X gains" + press footer; waiting for Lauren's OK (nothing sent). Every email seen on the org's own page (research helpers, WebFetch).
+| Date | Theme | Org | Contact | Email/form | Source URL | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-14 | Share Alert | ABC7 Chicago (WLS-TV) | Community Affairs | WLS-TV.CommunityServices@abc.com | https://abc7chicago.com/contact-abc7-chicago/37885 | draft r-7187220267575829622 |
+| 2026-12-14 | Share Alert | ABC7 Los Angeles (KABC-TV) | Public Affairs | publicaffairs@myabc7.com | https://abc7.com/contact-abc7-los-angeles/50737/ | draft r8829778120188602365 |
+| 2026-12-14 | Share Alert | Alaska's News Source (KTUU) | news story ideas | news@ktuu.com | https://www.alaskasnewssource.com/page/contact-us/ | draft r6121705998960783582 |
+| 2026-12-14 | Share Alert | Knights of Columbus (Columbia magazine) | News Bureau | communicationsdept@kofc.org | https://www.kofc.org/contact/ | draft r3302482981864164855 |
+| 2026-12-14 | Share Alert | VFW Magazine | magazine inbox | magazine@vfw.org | https://vfw.org/media-and-events/vfw-magazine/frequently-asked-questions | draft r-4974814895829185076 |
+| 2026-12-14 | Share Alert | Optimist International (The Optimist) | Editorial Office, attn Ronda Vaughn | magazine@optimist.org | https://optimist.org/member/documents3.cfm | draft r-1438541497741023703 |
+| 2026-12-14 | Share Alert | Living Lutheran (ELCA) | Editorial Offices | livinglutheran@elca.org | https://www.livinglutheran.org/about-living-lutheran/ | draft r-1397065873704175362 |
+| 2026-12-14 | Share Alert | WMCHealth (Westchester Medical Center) | Andy LaGuardia, Sr. Dir. Network Strategic Communications | Andrew.LaGuardia@WMCHealth.org | https://westchestermedicalcenter.org/press-contacts | draft r8955752342431452248 |
+| 2026-12-14 | Share Alert | Kiwanis International | PR | pr@kiwanis.org | https://www.kiwanis.org/wp-content/uploads/2023/11/pr-tips-tools1.pdf | draft r8574662798312339725 |
+Skipped, already in Gmail Sent: GBH News (wgbhnews@wgbh.org, Nov 8), Boston Globe (newstip@globe.com, Nov 8), KQED (assignmentdesk@kqed.org, Oct 26). Note: ABC corporate (Ambir Sniezko, abc.com) was pitched Oct 16 + Nov 12 with no reply; ABC7 Chicago/LA are the stations' own community inboxes (flagged to Lauren). WYPR already sent Nov 16.
+Ideas for later Mondays (seen on own pages, not contacted): ABC7 Chicago news desk wls.desk@abc.com; ABC7 LA pr@abc7.com, vistala@myabc7.com; VFW editor TDyhouse@vfw.org; GBH gbhnewsconnect@wgbh.org (GBH already pitched); Lee Health media@leehealth.org (only seen on a hosting copy, confirm first).
+Checked, no usable email: ABC7 NY (forms), Miami Herald (blocked), Miami Today (form), American Legion (form), BayCare (form), Moose International, AJLI, WFAA, WTOP.
+Older Share-the-Alert drafts (Dec 7, Nov 30, Nov 23) are no longer in Gmail Drafts. Old Dec 7 midnight station drafts for Mason/Dave (News 3 LV, KTNV, FOX5 Vegas, WGHP, WXII, NEPM, WBZ, WFTS, NewsChannel 5, KOMO) still sit in Drafts; stale (Mason was last week) and not re-offered.
+Replies since last run: Rotary magazine declined (Dec 11, already logged). press@bico.com BOUNCED Dec 14 (3D task). Zhong-Lin Lu (patient) replied Dec 13 with thanks + photo (not outreach). Auto-replies: Yankees Community Relations, Garden of Dreams. No other replies.
+
 ## Declined (add to list above)
 - 2026-12-08 Cedars-Sinai Newsroom (Jillian Scholten): "No thanks." DECLINED.
 - 2026-12-08 Inspire Hope podcast (Samuel Bernard): passes on interview. DECLINED.
