@@ -14,3 +14,10 @@ All under Substack login save1person@aol.com. Byline/profile: "Florida Weekly Fi
 
 ## Promotion plan (Lauren: "can you do all that without me"; no Instagram)
 1. Google search-friendly titles. 2. Facebook groups via a newsletter Facebook page under her login (not her name), a few groups/day, follow group rules. 3. Email acting schools/talent agents/film programs (FIU, UM, Full Sail, Valencia) offering it free to students. 4. Substack Notes + recommendation swaps. 5. Free "How to Get Booked as an Extra in Florida" guide for new subscribers. Optional later: ~$5/day Facebook ads (needs her OK).
+
+## Dec 14 progress (afternoon)
+- Copyright/footer fixed: "© 2026 SoFlo Foreclosure Report" -> "Florida Film & TV Jobs".
+- Published free guide: https://floridafilmtvjobs.substack.com/p/how-to-get-booked-as-an-extra-in ; added to the free-subscriber welcome email as a "free gift".
+- Facebook PAGE created under Lauren's FB login: "Florida Film & TV Jobs" (profile.php?id=61597577191129), category News & media website, website = substack URL, Meta marketing emails off, no friend invites. First page post published promoting Issue #1.
+- Groups: requested to participate in CASTING CALLS FLORIDA (20K) as the page (admin review). "Filming in Florida" (73K) asks anti-bot quiz questions (capital of Florida etc.) — Claude does not answer bot checks; Lauren would need to. Other candidates: Florida's Entertainment Paid Work Only (47K), FLORIDA CASTING (22K), South Florida Casting Calls (5.1K), Central Florida Film Network (15K).
+- Not started: emails to acting schools/film programs (needs a newsletter email address — don't send from save1person1@gmail.com, that's Save One Person's).
