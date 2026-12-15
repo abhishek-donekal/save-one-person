@@ -256,3 +256,24 @@ Backups for later: Bronx Times (tips@bxtimes.com; Schneps), Hitex (call 1566 NW 
 Video placements this run: Bronx Times "Around Town" (email above, blurb included) and The Village Sun news tips (email above). Still waiting from Dec 8 (submit only after Lauren's OK; we never create accounts/passwords): Community Newspapers press-release form, QNS story-idea form, Patch Queens Bulletin Board (Lauren posts herself).
 Checked and skipped: Good Good Good (already in outreach-log), LiveOnNY (grant letter Dec 2), Riverside Church + Jackson Health Foundation (outreach-log), Telemundo/Univision (outreach/sponsor logs), Sacred Heart gift store (Tampa, out of area), NYP/NYC H+H gift shops (phone only), Tranqui Prints (no public email), Caroo (no give-back program), Kidney Association of South Florida (no email), Miami New Times contact page (would not load), ABC7 LI community journalist (Long Island only).
 Backups for later: The Story Exchange gift guide (Candice Helfand-Rogers; no email found), Miami Kids Magazine (no email found), Coney Island Hospital Auxiliary (phone 718-616-3161), PIX11 "New York Living" (no public email).
+
+## 2026-12-15 (Tue) — Tee Promoter
+- Gmail check: all 7 Dec 10 tee drafts were SENT Dec 11 (~11:17 AM ET). No replies, bounces or "no thanks" from them yet. Bonfire (other task) closed its thread after Lauren declined Dec 9.
+- New video: public/social/tee-videos/2026-12-15.mp4 (see Videos table; commit b627752, Vercel success).
+- The holiday push ends Dec 20, so Thu Dec 17 is the last regular run. Group-order emails now say "in the new year" (no delivery promises).
+
+### Outreach drafts, awaiting Lauren's OK (Gmail drafts; inline logo at top + "Why it fits"/"What X gains"; signature.html footer)
+| Org | Email | Type | Hook | Source | Gmail draft | Status |
+|---|---|---|---|---|---|---|
+| The Rockaway Times | Mail@rockawaytimes.com | press NYC | Apr 2026 story on John Zdyrko's liver transplant | https://www.rockawaytimes.com/?p=34042 | r7418613112162191817 | draft |
+| The Broadsheet (Lower Manhattan; Matthew Fenton) | editor@ebroadsheet.com | press NYC / community notes | Dec 2024 story on 15 Broad St holiday gift drive | https://directory-ccm.journalism.cuny.edu/outlet/?id=359 | r-8949348641580395305 | draft |
+| Our Time Press (Brooklyn) | dbgmedia@ourtimepress.com | press NYC | kidney disease in Black families; living donation story | https://directory-ccm.journalism.cuny.edu/outlet/?id=141 | r-29952459212048414 | draft |
+| B'nai Jeshurun Bikkur Holim (Linda Lager, Les Nelson) | info@bj.org | group order (synagogue) | hospital/home visits, healing list | https://bj.org/?p=5597 | r8629072793112009935 | draft |
+| Christ Church NYC, United Methodist (Rev. Dr. Denise Smartt Sears) | denise@christchurchnyc.org | group order (church) | outreach minister; Sharing Table | https://christchurchnyc.squarespace.com/staff | r-2067103589422301956 | draft |
+| Community Church of New York, Unitarian (Dr. Janice Marie Johnson) | jmjohnson@ccny.org | group order (church) | Community Care Team | https://www.ccny.org/people | r3529678078471986981 | draft |
+| Lifestyles Giftware (Boca Raton) | info@lifestylesgiftware.com | partner (gift shop) | women-run, ~25 yrs; ask = carry mugs/totes in 2027 | https://lifestylesgiftware.com/ | r-6245223166311742603 | draft |
+
+Video placements (no new no-login form found this run; text prepared below; submit only after Lauren's OK; we never create accounts/passwords): Community Newspapers press-release form and QNS story-idea form (both still waiting from Dec 8), Patch Queens Bulletin Board (Lauren posts herself).
+Placement text: "Holiday gift idea that helps save lives: In New York City, people say 'go [bleep] yourself.' Save One Person says GO BLESS YOURSELF. The nonprofit, started in New York by Lauren Finkelstein (now based in Miami), uses TV, radio and social media to help people who need a living organ donor or a medical miracle. Its Go Bless Yourself tees, hoodies, hats, mugs and totes support that work. Watch the 22-second video: https://www.saveonepersonnow.org/social/tee-videos/2026-12-15.mp4 Shop: https://www.saveonepersonnow.org/shop"
+Checked and skipped: Canarsie Courier (Submit Stories page is subscribers only), Untapped New York (form only, no email), The Pour Over (guide is sponsors only), Downtown Alliance guide (Lower Manhattan shops only), All Souls NYC and Central Synagogue (emails hidden), Temple Beth Am Miami (no email), Giften Market (no email), Boca Raton Tribune (pages would not load), Lifestyle Media Group FL (emails hidden), Caribbean Life (Schneps, no email).
+Backups for later: Canarsie Courier (canarsiec@aol.com), Queens Jewish Link (queensjewishlink@gmail.com), 5 Towns Jewish Times (editor@5tjt.com, decoded), Aventura Turnberry Jewish Center (info@atjc.org).
