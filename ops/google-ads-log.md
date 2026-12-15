@@ -280,3 +280,9 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail (last 2 days): nothing new from Google Ads / Ad Grants support. Last items are still our Dec 11 9:46 AM ET replies on cases 4-0316000041441 and 0-5793000041769. No Google answer yet.
 - Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 14-Dec 13: 0 clicks, 0 impr, $0. Still treated as deactivated.
 - No changes made. CHIEF_OF_STAFF.md status not changed.
+
+## 2026-12-15 daily check (scheduled run, ~10:20 AM ET)
+- Gmail: nothing new from Google Ads / Ad Grants support. Last items are our own follow-ups sent Dec 14 ~1:45 PM ET (by another session) on cases 0-5793000041769 (Surya) and 4-0316000041441 (Rajani), asking for reactivation. No Google answer since Dec 11.
+- Ads UI (684-224-8625): no deactivation banner (only generic "Improve account security" prompt, not acted on). Nov 15-Dec 14: 0 clicks, 0 impr, $0. Bell still shows the undated "Your account is unsuspended" item (already seen Dec 12). Overview shows "SOP Grant - Living Kidney Donors" as Eligible (Misconfigured): "Your website is missing a Google tag"; "Help William" Eligible. Still treated as deactivated (Google's last word, Dec 11).
+- To check once reactivated: the missing Google tag notice (may relate to the Dec 11 switch to saveoneperson.org; not confirmed).
+- No changes made. CHIEF_OF_STAFF.md status not changed.
