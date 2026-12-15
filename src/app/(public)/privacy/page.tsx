@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description: 'How Save One Person collects, uses, and protects your personal information.',
+  alternates: { canonical: '/privacy' },
 }
 
 const SECTIONS: { h: string; body: string[] }[] = [

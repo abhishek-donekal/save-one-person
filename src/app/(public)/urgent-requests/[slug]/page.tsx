@@ -7,6 +7,7 @@ import { createClient } from '@/lib/supabase/server'
 import { getFeaturedRequest } from '@/lib/featuredRequests'
 import SharePanel from '@/components/ui/SharePanel'
 import SaveOneAlertSignup from '@/components/ui/SaveOneAlertSignup'
+import { cleanRow } from '@/lib/cleanText'
 import { liveImage } from '@/lib/imageFocus'
 
 interface Props {
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: seoTitle(patientTitle(data?.title, data?.patient_name), 'Urgent Request'),
-    description: data ? `${data.patient_name} needs help: ${data.medical_condition}. Read their story, see if you could be a living donor, and share it. One share could reach the person who saves a life.` : undefined,
+    description: data ? `${data.patient_name} needs help: ${shortCondition(data.medical_condition)}. Read their story, see if you could be a living donor, and share it. One share could reach the person who saves a life.` : undefined,
     alternates: { canonical: `https://saveoneperson.org/urgent-requests/${slug}` },
     openGraph: data ? {
       title: data.title,
@@ -42,9 +43,17 @@ const DONATE_URL = '/donate'
 // "<Patient name> Needs a Living Kidney Donor" built from the headline itself.
 function patientTitle(title?: string | null, name?: string | null) {
   if (!title || title.length <= 55 || !name) return title
+  if (name.length > 30) return title
+  const find = title.match(/\bFind an? Living (Kidney |Liver )?Donor\b/i)
+  if (find) return `Help ${name} ${find[0]}`
   const m = title.match(/\bNeeds?\b.*$/i)
-  if (!m || name.length > 30) return title
+  if (!m) return title
   return `${name} ${m[0].replace(/^need\b/i, 'Needs')}`
+}
+
+// A few conditions are written as several sentences. Google only needs the first one.
+function shortCondition(condition?: string | null) {
+  return (condition || 'Needs a living donor').split(/\.\s/)[0].replace(/\.+$/, '')
 }
 
 export default async function UrgentRequestPage({ params }: Props) {
@@ -56,7 +65,7 @@ export default async function UrgentRequestPage({ params }: Props) {
     .eq('slug', slug)
     .single()
   const found = dbReq ?? getFeaturedRequest(slug)
-  const req = found ? { ...found, image_url: liveImage(found.image_url, slug) } : found
+  const req = found ? { ...cleanRow(found), image_url: liveImage(found.image_url, slug) } : found
 
   if (!req || !req.published || req.submission_status === 'pending') notFound()
 

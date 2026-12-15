@@ -3,10 +3,11 @@ import Link from 'next/link'
 import SharePanel from '@/components/ui/SharePanel'
 
 const TITLE = 'Be the Miracle — Save One Person'
+const SEO_TITLE = 'Watch: How One Shared Story Finds a Living Kidney Donor'
 const DESC = 'One story shared. One living donor found. One life saved. Watch how Save One Person turns media into miracles — and share it.'
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: SEO_TITLE,
   description: DESC,
   alternates: { canonical: '/video' },
   openGraph: {

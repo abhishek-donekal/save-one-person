@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { cleanText } from '@/lib/cleanText'
 import { focusFor } from '@/lib/imageFocus'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -65,11 +66,11 @@ export default async function SuccessStoriesPage() {
                     )}
                     {!/^unnamed/i.test(story.patient_name || '') && <h3>{story.patient_name}</h3>}
                     <p>
-                      {story.story_text.slice(0, 140).trim()}…
+                      {cleanText(story.story_text).slice(0, 140).trim()}…
                     </p>
                     {story.outcome && (
                       <p style={{ fontSize: 13, color: 'var(--emerald)', fontWeight: 600, marginBottom: 16 }}>
-                        {story.outcome.slice(0, 100)}
+                        {cleanText(story.outcome).slice(0, 100)}
                       </p>
                     )}
                     <Link href={`/success-stories/${story.slug}`} className="btn btn-navy" style={{ padding: '10px 20px', fontSize: 13 }}>

@@ -29,6 +29,91 @@ export interface StaticBlogPost {
 
 export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
   {
+    id: 'static-2026-12-15-lauren-media-journey',
+    slug: 'lauren-finkelstein-tv-producer-who-uses-the-news-to-find-living-kidney-donors',
+    title: 'Five Minutes of Airtime Can Save a Life: How a TV Producer Turned the News Into a Lifeline',
+    seo_title: 'How Lauren Finkelstein Uses the News to Find Kidney Donors',
+    seo_description:
+      'Lauren Finkelstein was a TV producer who asked a simple question: what if the news helped save one person? How Save One Person went from an idea to PIX11, FOX 5 and 1010 WINS.',
+    excerpt:
+      'Lauren Finkelstein spent years making TV promos. Then she asked what would happen if a station used that same airtime to save one person. Here is how the idea grew, and what it has done.',
+    featured_image_url:
+      'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/wp/2025/04/laurenoyw-633x342.jpg',
+    image_alt: 'Lauren Finkelstein, founder of Save One Person, smiling',
+    author: 'Save One Person',
+    category: 'Our Story',
+    published_at: '2026-12-15T12:00:00-05:00',
+    tags: ['Lauren Finkelstein', 'Save One Alert', 'PIX11', 'FOX 5', '1010 WINS', 'Living kidney donor'],
+    share_text: 'A TV producer asked: what if the news helped save one person? Read how Lauren Finkelstein turned airtime into living kidney donors:',
+    show_donate: true,
+    related: [
+      { href: '/media', label: 'Watch and listen: Save One Person in the media' },
+      { href: '/media-alerts', label: 'Work in news, radio or podcasts? Get our media alerts' },
+      { href: '/about', label: 'Meet Lauren and the Save One Person team' },
+      { href: '/blog/strangers-who-said-yes-living-kidney-donors-found-through-the-media', label: 'Strangers who said yes: real living donor stories' },
+      { href: '/how-to-share-a-story', label: 'How to share someone’s story (ready-to-copy posts)' },
+    ],
+    content: `Every TV station has promos: those short, catchy spots that tell you what to watch next. **Lauren Finkelstein** used to make them for a living. She knew how to make people stop, look up and pay attention in just a few seconds.
+
+Then she started to wonder. What if a station used a few of those seconds to help save one person's life?
+
+That question became Save One Person.
+
+## The day everything changed
+
+In August 2001, Lauren was near a suicide bombing in Jerusalem. She was a short distance away, and she walked away from it. She has said the experience shook her to her core and left her wanting to do something meaningful with her life.
+
+She went to her mentor, [Rabbi Simon Jacobson](/about), and asked him what that should be. His answer was practical: use the skills you already have to make the world better.
+
+Lauren's skill was television. So she decided to use it to tell the stories of people who needed a living organ donor, a bone marrow match or another medical miracle. She founded Save One Person in 2002.
+
+## What is a Save One Alert?
+
+The idea is simple. A **Save One Alert** is a short story about one real person who needs help: who they are, what they need, and how to reach out. Lauren sends it to TV and radio stations, newspapers, podcasts and websites, and asks them to share it.
+
+Not everyone believed in it. Lauren has talked about a former boss who asked her who would ever listen. She kept going anyway. Her advice for anything that looks impossible is not to stare up at the whole mountain. Just take the next step, and then the one after that.
+
+## When the news picked up the phone
+
+Stations did listen, and so did the people at home.
+
+- **FOX 5** in New York told the story of [Elaine DeLeon](/media/fox-covers-save-one-alert-for-mommy-in-search-of-kidney-elaine-deleon), a mother of three who needed a living kidney donor. Hundreds of people responded, so many that the hospital had to turn callers away. Elaine eventually found her match.
+- **1010 WINS** put [Stuart Zimmer's story](/success-stories/1010-wins-radio-picks-up-save-one-alert-and-stuart-gets-a-kidney) on the radio. A stranger from the Bronx heard it and gave him her kidney.
+- **PIX11** told viewers about [Torrey Greene](/media/pix11-saves-a-life-with-save-one-person-florida-teacher-finds-nj-kidne), a middle school art teacher in Boca Raton, Florida, who had been on dialysis for almost seven years. Three possible donors had already backed out.
+
+## Sara was watching at home in New Jersey
+
+Torrey's story shows why Lauren believes in this so strongly.
+
+**Sara Toffoli** had been thinking about donating a kidney for a while. She was watching PIX11 at home while her husband dozed on the couch. Torrey came on the screen, and something clicked. She wrote to the station.
+
+Sara became Torrey's living kidney donor. She lived in New Jersey and he lived in Florida. Without that broadcast, they might never have heard each other's names. You can [hear Sara talk about it in her own words](/success-stories/sara-toffoli-gave-kidney-to-torrey-greene).
+
+## From local news to national podcasts
+
+Over the years, NY1 News, WWOR Radio, eHealth Radio, the National Enquirer and the Tony Robbins Podcast have featured Save One Person too. PIX11 named Lauren an [Unsung Hero](/media/pix-11-unsung-hero-lauren-finkelstein), and 1010 WINS included her among [NYC's Top 50 Heroes](/media/nycs-top-50-heroes-1010-wins-features-lauren-finkelstein).
+
+Lauren now lives in Miami, and the work goes on from there. In an interview with the New York newspaper *Our Town*, she called it ["a labor of love."](/media/saving-lives-from-the-upper-east-side)
+
+## The dream: five minutes a day
+
+Lauren isn't asking for round-the-clock coverage. Her dream is five minutes a day, on every media outlet in the world, to help save one life.
+
+Think about what that could mean. Many people who might be willing to donate a kidney have simply never heard about someone who needs one. A story gives them a face, a name and a first step to take. After that, a transplant center does the testing and makes every medical decision, and a possible donor can change their mind at any point.
+
+If you work in TV, radio, print or podcasting, you can help make that dream real. [Sign up for our media alerts](/media-alerts) and we'll send you stories of real people who need a living donor now.
+
+## You have an audience too
+
+You don't need a TV station to do what Lauren does. You have family, friends, coworkers, a group chat, maybe a congregation or a team.
+
+Today, three-year-old [William Fritts](/help-william) needs a living kidney donor. So does [Jeffrey Sorrell](/urgent-requests/jeffrey-sorrell), who works in a research lab in Boston and goes to dialysis before sunrise three days a week. Pick one story and send it to three people. Our [ready-to-copy posts](/how-to-share-a-story) make it easy.
+
+You never know who is sitting at home, half watching, waiting for something to click.
+
+This article is for general information and is not medical advice. To learn whether you could be a living donor, talk with a transplant center.`,
+  },
+  {
     id: 'static-2026-12-08-strangers-who-said-yes',
     slug: 'strangers-who-said-yes-living-kidney-donors-found-through-the-media',
     title: 'Strangers Who Said Yes: 6 Real Stories of Living Donors Found Through TV, Radio and the News',
@@ -47,6 +132,7 @@ export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
     share_text: 'Strangers who saw one story on TV or the radio and became living kidney donors. Read their stories:',
     show_donate: true,
     related: [
+      { href: '/blog/lauren-finkelstein-tv-producer-who-uses-the-news-to-find-living-kidney-donors', label: 'How a TV producer turned the news into a lifeline' },
       { href: '/success-stories', label: 'All success stories' },
       { href: '/become-a-donor', label: 'Join our living kidney donor list' },
       { href: '/blog/how-living-kidney-donation-works', label: 'How living kidney donation works, step by step' },

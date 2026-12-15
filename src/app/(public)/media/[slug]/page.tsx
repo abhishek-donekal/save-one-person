@@ -1,4 +1,5 @@
 import { seoTitle } from '@/lib/seoTitle'
+import { cleanText } from '@/lib/cleanText'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -28,13 +29,26 @@ function youtubeId(url: string | null): string | null {
   return m ? m[1] : null
 }
 
+// Google description: the start of the article when we have one, otherwise a plain sentence.
+function mediaDescription(m: { title: string; outlet_name: string | null; media_type: string; body: string | null }) {
+  const body = cleanText(m.body || '')
+    .replace(/^This is an archived article.*$/m, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+  if (body.length >= 110) return body.length > 155 ? body.slice(0, body.lastIndexOf(' ', 152)) + '…' : body
+  const outlet = /^(save one person|various)$/i.test(m.outlet_name || '') ? '' : ` on ${m.outlet_name}`
+  const verb = m.media_type === 'article' ? 'Read' : m.media_type === 'tv' || m.media_type === 'video' ? 'Watch' : 'Listen to'
+  return `${verb} “${m.title}”${outlet}. See how Save One Person uses the media to help people find living kidney donors and medical miracles.`
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const supabase = await createClient()
-  const { data } = await supabase.from('media_entries').select('title, outlet_name').eq('slug', slug).single()
+  const { data } = await supabase.from('media_entries').select('title, outlet_name, media_type, body').eq('slug', slug).single()
   return {
     title: seoTitle(data?.title, 'Media Coverage'),
-    description: data ? `${data.outlet_name} features Save One Person: ${data.title}` : undefined,
+    description: data ? mediaDescription(data) : undefined,
+    alternates: { canonical: `/media/${slug}` },
   }
 }
 

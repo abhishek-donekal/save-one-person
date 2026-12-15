@@ -1,5 +1,6 @@
 import { seoTitle } from '@/lib/seoTitle'
 import type { Metadata } from 'next'
+import { cleanRow } from '@/lib/cleanText'
 import { focusFor } from '@/lib/imageFocus'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -14,15 +15,17 @@ interface Props {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const supabase = await createClient()
-  const { data } = await supabase
+  const { data: raw } = await supabase
     .from('success_stories')
     .select('seo_title, seo_description, patient_name, title, story_text')
     .eq('slug', slug)
     .eq('published', true)
     .single()
+  const data = raw && cleanRow(raw)
 
   return {
-    title: seoTitle(data?.seo_title || (/^unnamed/i.test(data?.patient_name || '') ? (data?.title || 'Success Story') : `${data?.patient_name}'s Story`)),
+    title: seoTitle(data?.seo_title || data?.title, 'Success Story'),
+    alternates: { canonical: `/success-stories/${slug}` },
     description:
       data?.seo_description ||
       (data?.story_text
@@ -37,14 +40,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function SuccessStoryPage({ params }: Props) {
   const { slug } = await params
   const supabase = await createClient()
-  const { data: story } = await supabase
+  const { data: rawStory } = await supabase
     .from('success_stories')
     .select('*')
     .eq('slug', slug)
     .eq('published', true)
     .single()
 
-  if (!story) notFound()
+  if (!rawStory) notFound()
+  const story = cleanRow(rawStory)
 
   const paragraphs = story.story_text.split('\n\n').filter(Boolean)
 

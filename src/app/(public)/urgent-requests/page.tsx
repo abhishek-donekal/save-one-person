@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { cleanText } from '@/lib/cleanText'
 import Image from 'next/image'
 import Link from 'next/link'
 import { createClient } from '@/lib/supabase/server'
@@ -99,7 +100,7 @@ export default async function UrgentRequestsPage() {
                         <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: 28, color: 'var(--navy)', marginBottom: 12 }}>{req.patient_name}</h2>
                         <h3 style={{ fontSize: 18, color: 'var(--muted)', fontWeight: 400, marginBottom: 20 }}>{req.title}</h3>
                         <p style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.75, marginBottom: 24 }}>
-                          {req.story_text.slice(0, 240)}…
+                          {cleanText(req.story_text).slice(0, 240)}…
                         </p>
                         {req.donation_goal && (
                           <div style={{ marginBottom: 24 }}>
