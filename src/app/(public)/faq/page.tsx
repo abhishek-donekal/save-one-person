@@ -57,7 +57,7 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
     q: 'Who pays for a living donor’s medical costs?',
     a: (
       <>
-        In most cases, the recipient’s health insurance pays for the donor’s evaluation, surgery and hospital stay. The federal <a href="https://livingdonorassistance.org/How-to-Apply/How-NLDAC-Helps" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--emerald)', fontWeight: 600 }}>National Living Donor Assistance Center</a> can help eligible donors with travel, lost wages and dependent care. The transplant center’s financial coordinator can tell you exactly what applies. Buying or selling organs is illegal: living donation is always a gift.
+        In most cases, the recipient’s health insurance pays for the donor’s evaluation, surgery and hospital stay. The federal <a href="https://livingdonorassistance.org/How-to-Apply/How-NLDAC-Helps" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--emerald)', fontWeight: 600 }}>National Living Donor Assistance Center</a> can help eligible donors with travel, lost wages and dependent care. Since September 30, 2026, it looks only at the donor’s household income, not the recipient’s, so more donors may qualify (<a href="https://livingdonorassistance.org/How-to-Apply/Eligibility-Guidelines" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--emerald)', fontWeight: 600 }}>check the income chart</a>). Apply before you spend anything, because it can only cover costs after your application is approved. The transplant center’s financial coordinator can tell you exactly what applies. Buying or selling organs is illegal: living donation is always a gift.
       </>
     ),
   },
