@@ -29,10 +29,18 @@ function youtubeId(url: string | null): string | null {
   return m ? m[1] : null
 }
 
+// Article text, without footer lines that were copied over from the old website.
+function articleParagraphs(body: string | null): string[] {
+  return cleanText(body || '')
+    .split('\n\n')
+    .filter((p) => p.trim() && !/^\s*(Donations Educations Foods|Copyright \d{4} SaveOnePerson)/i.test(p))
+}
+
 // Google description: the start of the article when we have one, otherwise a plain sentence.
 function mediaDescription(m: { title: string; outlet_name: string | null; media_type: string; body: string | null }) {
-  const body = cleanText(m.body || '')
-    .replace(/^This is an archived article.*$/m, '')
+  const body = articleParagraphs(m.body)
+    .filter((p) => !/^This is an archived article/.test(p))
+    .join(' ')
     .replace(/\s+/g, ' ')
     .trim()
   if (body.length >= 110) return body.length > 155 ? body.slice(0, body.lastIndexOf(' ', 152)) + '…' : body
@@ -59,7 +67,7 @@ export default async function MediaDetailPage({ params }: Props) {
   if (!item) notFound()
 
   const ytId = youtubeId(item.video_url)
-  const paragraphs: string[] = item.body ? item.body.split('\n\n').filter(Boolean) : []
+  const paragraphs = articleParagraphs(item.body)
   const dateStr = item.published_date
     ? new Date(item.published_date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
     : null

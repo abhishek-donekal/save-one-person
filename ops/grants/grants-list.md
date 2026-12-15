@@ -119,6 +119,12 @@ Other leads (not grants): **South Florida Donor Network** (new Miami organ procu
 | Warren Alpert Foundation (checked 2026-12-08) | https://www.warrenalpertfoundation.org/home/how-to-apply/ | $25K+ general grants (LOI ~Jan 10, 2027), but New Jersey nonprofits only. |
 | Gilead US Corporate Giving (checked 2026-12-08) | https://www.gilead.com/purpose/giving/what-we-fund | Liver area is hepatitis B/C/D and PBC only; no transplant/living donor area. |
 | Boehringer Ingelheim Cares Foundation (re-checked 2026-12-08) | https://www.boehringer-ingelheim.com/us/about-us/sustainable-development/bi-cares-financial-contributions-program-strengthening-communities | Only communities around BI US sites (not NYC/Miami); due Apr 1 yearly via its portal. Not a fit. |
+| GoodRx Helps Community Catalyst (checked 2026-12-15) | https://www.instrumentl.com/browse-grants/health-and-wellness-grants-for-nonprofits | Up to $250K, due Feb 20, 2027 per third-party listing, but needs a $250K+ annual budget. |
+| American Heart Association Social Impact Fund (checked 2026-12-15) | https://heart.org/en/aha-ventures/social-impact-funds/funding-opportunities | Social determinants of health (food, housing, access to care) in under-resourced areas; page suggests investments, not grants. |
+| Motorola Solutions Foundation (checked 2026-12-15, third-party listing) | https://www.instrumentl.com/browse-grants/florida/health-and-wellness-grants-for-nonprofits | Up to $50K, but safety / STEM / first responders only. |
+| IMPACT the Palm Beaches and Impact100 groups in FL (checked 2026-12-15, third-party listing) | same listing | $100K, but only nonprofits in their own counties (none cover Miami-Dade). |
+| J.W. Couch Foundation: Storytelling (checked 2026-12-15, third-party listing) | https://www.instrumentl.com/browse-grants/health-and-wellness-grants-for-nonprofits | $50K+, but wildlife, animal welfare and early childhood only. |
+| HRSA Division of Transplantation (re-checked 2026-12-15) | https://www.organdonor.gov/professionals/grants-research | Still no open funding notice. |
 | Florida Blue Foundation (re-checked 2026-12-08) | https://www.floridablue.com/foundation/community-investments | Still listed as #17: only "Healthy Communities" open (rolling, smartsimple portal = new account). Maternal health 2027 closed. |
 
 ## Added 2026-12-08 (big grants only, per Lauren's Dec 3 rule)
@@ -127,6 +133,14 @@ Other leads (not grants): **South Florida Donor Network** (new Miami organ procu
 | 29 | **Elevate Prize** (Elevate Prize Foundation) | https://elevateprize.org/nominate/ | **$300,000** unrestricted ($250K to the org + $50K to the leader) plus 2-year support | Nominations open about **April–May 2027**; invited applications Jul–Aug; winners Nov–Jan | Good story fit (founder-led, media-for-good, proven success stories). Long shot: they prefer orgs with $2M–$10M budgets, "other sizes may be considered". | Founder/ED of a 501(c)(3) in good standing | Anyone can nominate a leader in the open window; nominees are invited to apply | **Watch.** Calendar for April 2027. A nomination by a supporter (not Lauren) would be strongest. |
 
 Result this week: no new $25K+ funder that fits AND is open now without a new account. Best ready item stays **BMS** (opens Jan 4, 2027; draft `bms-us-corporate-giving.md`, waiting-list figure now filled in).
+
+## Added 2026-12-15 (big grants only)
+| # | Funder | Link | Amount | Deadline | Fit | Eligibility | How to apply | Status |
+|---|---|---|---|---|---|---|---|---|
+| 30 | **United Therapeutics: Corporate Funding (Donation)** | https://unither.com/about-us/corporate-giving | Not published. Suggested ask: $50,000 [Lauren to confirm] | **Rolling.** Submit 60+ days before the program starts | Medium-good. Donations support "patient education, disease awareness, and public health campaigns". Transplant is not named as a giving area | Independent tax-exempt charity | Portal UTCRequests.com (probably a new login); questions CorporateFunding@unither.com | **Draft ready:** ops/grants/united-therapeutics.md |
+
+BMS re-checked 2026-12-15 on its own page: portal reopens **Jan 4, 2027, 8 AM ET**; window closes **Mar 1** (dates may change). Draft still ready.
+Mother Cabrini re-checked: no 2027 dates posted yet (2026 LOI was Mar 30 to Apr 23).
 
 ## Big-funder search, Dec 3 afternoon (Lauren: big grants only, no new accounts)
 Result: no $25K+ foundation found that fits Save One Person AND accepts a letter by email without an account. Checked: Health Foundation of South Florida (portal; inquiry sent via contact form), Batchelor Foundation (closed to new grantees since Nov 2023), Dunspaugh-Dalton (invitation, median $10K), NY Health Foundation (portal; excludes awareness campaigns), Doris Duke (online form, rarely funds unsolicited), Karpus (portal; focus mismatch), Donor Alliance (CO/WY only, ≤$15K), Donate Life Wisconsin (WI only), HRSA living-donation education (closed; single large grantee), CHCF/Ahmanson (California only), MacKenzie Scott/Yield Giving ($1M+ budgets only), Astellas (invitation RFP), CareDx grants (research only).

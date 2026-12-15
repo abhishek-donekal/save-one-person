@@ -44,8 +44,8 @@ const DONATE_URL = '/donate'
 function patientTitle(title?: string | null, name?: string | null) {
   if (!title || title.length <= 55 || !name) return title
   if (name.length > 30) return title
-  const find = title.match(/\bFind an? Living (Kidney |Liver )?Donor\b/i)
-  if (find) return `Help ${name} ${find[0]}`
+  const find = title.match(/\bFind an? (?:Living )?(Kidney|Liver)\b/i)
+  if (find) return `Help ${name} Find a Living ${/liver/i.test(find[1]) ? 'Liver' : 'Kidney'} Donor`
   const m = title.match(/\bNeeds?\b.*$/i)
   if (!m) return title
   return `${name} ${m[0].replace(/^need\b/i, 'Needs')}`
