@@ -17,3 +17,12 @@ Source: Supabase project kglvtgohmfulykkspfmj, table urgent_requests, filter sub
 | Sep 27, 2026 | Heather Holland | Kidney, liver, bone marrow | ? | HeatherEHolland73@gmail.com | — |
 Sent list (Hannah, Raylin, Heather) to Chaya at kidneymitzvah@aol.com Dec 13 (Lauren's request). Rent/debt requesters (Alba Salazar, Kamilla, "nowruz") got a kind "that's not what we do" reply Dec 13. Mariame photo re-requested Dec 13.
 - Dec 13 12:35 AM: emailed Hannah Klenck, Raylin Reyes, Heather Holland (Lauren's OK) a thank-you + screening links for William Fritts (/help-william), Jeffrey Sorrell (nkr.org/WAF939), Zhong-Lin Lu (nkr.org/EFB886). Chaya not cc'd (Lauren: not needed).
+- Dec 14 3:06 PM: EA (evatari@protonmail.com) sent the thank-you + patient links email.
+
+## Other people who wrote in (not form sign-ups)
+| Date | Who | What | Status |
+|---|---|---|---|
+| Dec 14, 2026 10:25 AM | Yankees Community Relations (community@yankees.com) | Reply to Dec 11 pitch: thanks, will reach out if an opportunity arises | Told Lauren Dec 14; no reply sent |
+| Dec 13, 2026 4:00 AM | Zhong-Lin Lu (zhonglin@nyu.edu) | Sent his photo (IMG_4154_Original.jpeg); asks for social/media sharing | Told Lauren Dec 14; no reply sent yet |
+
+Daily check Dec 14 7:50 PM: no new donor sign-ups, contact messages or urgent-request drafts; admin@ mailbox only auto-replies/bounces.
