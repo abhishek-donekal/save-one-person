@@ -557,6 +557,25 @@ Checked, no usable email: ABC7 NY (forms), Miami Herald (blocked), Miami Today (
 Older Share-the-Alert drafts (Dec 7, Nov 30, Nov 23) are no longer in Gmail Drafts. Old Dec 7 midnight station drafts for Mason/Dave (News 3 LV, KTNV, FOX5 Vegas, WGHP, WXII, NEPM, WBZ, WFTS, NewsChannel 5, KOMO) still sit in Drafts; stale (Mason was last week) and not re-offered.
 Replies since last run: Rotary magazine declined (Dec 11, already logged). press@bico.com BOUNCED Dec 14 (3D task). Zhong-Lin Lu (patient) replied Dec 13 with thanks + photo (not outreach). Auto-replies: Yankees Community Relations, Garden of Dreams. No other replies.
 
+## 2026-12-15 (Tue) — 3D printing / regenerative partners (3D Innovation Partner $5,000/3 mo; Ottobock also offered $25K Presenting)
+10 Gmail drafts saved ~05:25 ET with inline logo (cid:att0) + "What X gains" + press footer; no patient link (money ask). Waiting for Lauren's OK (nothing sent). Each email seen printed on the source page; Gmail + logs checked, none contacted before.
+| Date | Theme | Org | Contact | Email/form | Source URL | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-15 | 3D | US Kidney Research Corp (waterless dialysis / implantable artificial kidney) | Roland Ludlow, CEO (release contact) | contact@uskidneyresearchcorp.com | https://www.uskidneyresearchcorp.com/ | draft r-2013051428323218793 |
+| 2026-12-15 | 3D | LyGenesis (liver regeneration; not 3D, offered as "Innovation Partner") | Jacqueline Jeha (media contact, Mar 2025 release) | media@lygenesis.com | https://www.biospace.com/press-releases/data-and-safety-monitoring-board-approves-lygenesiss-phase-2a-clinical-trial-to-continue-and-dose-escalate-in-novel-trial-of-organ-regeneration | draft r2441894949902450271 |
+| 2026-12-15 | 3D | Curiteva (3D-printed PEEK spine implants) | Kristen Kyzer, Dir. Business Development (release contact) | kkyzer@curiteva.com | https://www.biospace.com/press-releases/curitevar-secures-fda-510k-clearance-for-inspirer-trabecular-peek-standalone-alif-system | draft r6813367503815705220 |
+| 2026-12-15 | 3D | SINTX Technologies (3D-printed silicon nitride implants) | Lisa Marie Del Re, Chief Commercial Officer (Mar 2026 release contact) | LisaMarie@sintx.com | https://sintx.gcs-web.com/news-releases/news-release-details/sintx-technologies-provides-corporate-business-update | draft r-7739480482550182839 |
+| 2026-12-15 | 3D | Ottobock (iconiq 3D-printed liner; also $25K) | Nadine Winter, PR Manager | Nadine.Winter@ottobock.de | https://corporate.ottobock.com/en/media/newsroom/ottobock-at-otworld-2026 | draft r3541444652009718996 |
+| 2026-12-15 | 3D | PROTEOR (PROTEOR Print 3D-printed sockets) | Eric Ferris, VP Global Marketing (release contact) | eric.ferris@proteor.com | https://us.proteor.com/?p=27715 | draft r7510451909436910512 |
+| 2026-12-15 | 3D | PolarityBio (SkinTE regenerative skin; not 3D, "Innovation Partner") | company contact | connect@polaritybio.com | https://natlawreview.com/press-releases/polaritybio-share-regenerative-wound-healing-expertise-sawc-fall-2025 | draft r8503698932267867542 |
+| 2026-12-15 | 3D | Croom Medical (3D-printed orthopaedic implants, Ireland) | general enquiries | enquiries@croommedical.com | https://bonezonepub.com/wp-content/uploads/2025/05/croom-medical-051925.pdf | draft r-4009660570911044706 |
+| 2026-12-15 | 3D | Nanoscribe (Quantum X bio bioprinter, Germany) | Johannes Lang, Head of Marketing & Comms | media@nanoscribe.com | https://www.nanoscribe.com/en/news-insights/media-relations/ | draft r-2295289835402707495 |
+| 2026-12-15 | 3D | Conexeu Sciences (3D-bioprinted breast matrix, preclinical) | Gateway Group (PR agency, media contact) | CNXU@Gateway-grp.com | https://ir.conexeu.com/news-events/press-releases/detail/94/conexeu-sciences-advances-3d-biofabricated-matrix-to-move-breast-reconstruction-beyond-implants | draft r-2295725576670910201 |
+Re-offered: the 9 Dec 14 Share-the-Alert drafts are still in Drafts, unsent. Their text says "This week's Person of the Week is William Fritts" but the week of Dec 14 is Jeffrey Sorrell; flagged to Lauren. Four Dec 14 sponsor drafts (Cook Medical, CDPHP, Dade County FCU, Aurinia) belong to the sponsor task.
+Already sent by another run, not logged here before (do not re-pitch): LulzBot press@lulzbot.com (Dec 9), BioLamina communications@biolamina.com and Bioprosthetics info@bioprostheticscorp.com (Dec 14).
+Checked, no usable public email (ideas for later): CustoMED (Number 10 Strategies PR, email hidden; FDA clearance Dec 9 2026), Open Bionics, PSYONIC, Triastek, UltiMaker, Spinal Elements, Surestep/Hanger SMO3D, Icarus Medical, Evonik. Skipped: IVIVA Medical info@ivivamedical.com (subsidiary of United Therapeutics, already emailed 3 times), Cellbricks (already contacted).
+Replies since last run: Yankees Community Relations (Dec 14): polite "will reach out if an opportunity arises", no reply needed. BOUNCED: submissions@medicaldaily.com (Dec 14, other task).
+
 ## Declined (add to list above)
 - 2026-12-08 Cedars-Sinai Newsroom (Jillian Scholten): "No thanks." DECLINED.
 - 2026-12-08 Inspire Hope podcast (Samuel Bernard): passes on interview. DECLINED.
