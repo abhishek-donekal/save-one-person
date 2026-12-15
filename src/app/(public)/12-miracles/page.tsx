@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ORG_EIN } from '@/lib/org'
+import { stripeDonateUrl } from '@/lib/donate'
 
 export const metadata: Metadata = {
   title: '12 Days of Miracles: Dec 20 to 31',
@@ -41,7 +42,7 @@ export default function TwelveMiraclesPage() {
             Twelve true stories of strangers who became living kidney donors and saved a life. One miracle a day, by email and on YouTube, Instagram, TikTok and Facebook.
           </p>
           <div className="shop-hero-actions">
-            <Link href="/donate?amount=47" className="btn btn-emerald">Help us tell the next story</Link>
+            <a href={stripeDonateUrl(47)} className="btn btn-emerald">Help us tell the next story</a>
           </div>
         </div>
       </div>
@@ -62,11 +63,11 @@ export default function TwelveMiraclesPage() {
           <p style={{ color: 'var(--muted)', marginBottom: 20 }}>Every gift helps us tell the story of someone who still needs a living kidney donor. Gifts are tax-deductible for 2026 when given by December 31.</p>
           <section style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 16, marginBottom: 48 }}>
             {GIFTS.map((g) => (
-              <Link key={g.amount} href={`/donate?amount=${g.amount}`} style={{ display: 'block', background: 'var(--white)', border: '2px solid var(--border)', borderRadius: 20, padding: 22, textDecoration: 'none' }}>
+              <a key={g.amount} href={stripeDonateUrl(g.amount)} style={{ display: 'block', background: 'var(--white)', border: '2px solid var(--border)', borderRadius: 20, padding: 22, textDecoration: 'none' }}>
                 <div style={{ fontFamily: "'Fraunces', serif", fontSize: 34, fontWeight: 600, color: 'var(--emerald)' }}>${g.amount}</div>
                 <p style={{ fontSize: 15, fontWeight: 700, color: 'var(--navy)', margin: '6px 0 12px' }}>{g.name}</p>
                 <span style={{ fontWeight: 700, color: 'var(--emerald)' }}>Give ${g.amount} →</span>
-              </Link>
+              </a>
             ))}
           </section>
 

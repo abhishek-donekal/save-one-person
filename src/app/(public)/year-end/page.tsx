@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ORG_EIN } from '@/lib/org'
+import { stripeDonateUrl } from '@/lib/donate'
 
 export const metadata: Metadata = {
   title: 'Be the Miracle Before December 31: Year-End Giving',
@@ -53,7 +54,7 @@ export default function YearEndPage() {
             Every living kidney donor we’ve helped find started with one story, told to the right person. Your year-end gift helps us tell the next one.
           </p>
           <div className="shop-hero-actions">
-            <Link href="/donate?amount=100" className="btn btn-emerald">Give before December 31</Link>
+            <a href={stripeDonateUrl(100)} className="btn btn-emerald">Give before December 31</a>
           </div>
         </div>
       </div>
@@ -85,11 +86,11 @@ export default function YearEndPage() {
           <p style={{ color: 'var(--muted)', marginBottom: 20 }}>Tap an amount to give. You can also choose any amount on the next page.</p>
           <section style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 16, marginBottom: 56 }}>
             {TIERS.map((t) => (
-              <Link key={t.amount} href={`/donate?amount=${t.amount}`} style={{ display: 'block', background: 'var(--white)', border: '2px solid var(--border)', borderRadius: 20, padding: 22, textDecoration: 'none' }}>
+              <a key={t.amount} href={stripeDonateUrl(t.amount)} style={{ display: 'block', background: 'var(--white)', border: '2px solid var(--border)', borderRadius: 20, padding: 22, textDecoration: 'none' }}>
                 <div style={{ fontFamily: "'Fraunces', serif", fontSize: 34, fontWeight: 600, color: 'var(--emerald)' }}>${t.amount}</div>
                 <p style={{ fontSize: 15, lineHeight: 1.6, color: 'var(--navy)', margin: '6px 0 12px' }}>{t.impact}</p>
                 <span style={{ fontWeight: 700, color: 'var(--emerald)' }}>Give ${t.amount} →</span>
-              </Link>
+              </a>
             ))}
           </section>
 
@@ -114,7 +115,7 @@ export default function YearEndPage() {
           </section>
 
           <div style={{ textAlign: 'center', marginBottom: 32 }}>
-            <Link href="/donate?amount=100" className="btn btn-emerald">Be the Miracle: give today</Link>
+            <a href={stripeDonateUrl(100)} className="btn btn-emerald">Be the Miracle: give today</a>
             <p style={{ marginTop: 12, fontSize: 14, color: 'var(--muted)' }}>
               Creating miracles through the media, one story at a time.
             </p>
