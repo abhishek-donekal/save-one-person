@@ -5,6 +5,14 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { getFeaturedRequest } from '@/lib/featuredRequests'
+
+/** Top "be their donor" box for requests stored in the database without a screening link. */
+const DONOR_BOX_OVERRIDES: Record<string, { donor_form_url: string; donor_form_label: string }> = {
+  'help-william-find-a-living-kidney-donor': {
+    donor_form_url: 'mailto:kidneylivingdonor@kumc.edu?subject=Living%20kidney%20donor%20for%20William%20Fritts',
+    donor_form_label: "Be William's Living Kidney Donor (email his transplant team) →",
+  },
+}
 import SharePanel from '@/components/ui/SharePanel'
 import SaveOneAlertSignup from '@/components/ui/SaveOneAlertSignup'
 import { cleanRow } from '@/lib/cleanText'
@@ -65,7 +73,7 @@ export default async function UrgentRequestPage({ params }: Props) {
     .eq('slug', slug)
     .single()
   const found = dbReq ?? getFeaturedRequest(slug)
-  const req = found ? { ...cleanRow(found), image_url: liveImage(found.image_url, slug) } : found
+  const req = found ? { ...cleanRow(found), ...(found.donor_form_url ? {} : DONOR_BOX_OVERRIDES[slug]), image_url: liveImage(found.image_url, slug) } : found
 
   if (!req || !req.published || req.submission_status === 'pending') notFound()
 
@@ -105,7 +113,7 @@ export default async function UrgentRequestPage({ params }: Props) {
           {req.donor_form_url && (
             <div style={{ background: '#fff7d6', border: '2px solid #f5c542', borderRadius: 'var(--r-2xl)', padding: 28, marginBottom: 48, textAlign: 'center' }}>
               <div className="section-label" style={{ marginBottom: 8 }}>Could you be {req.patient_name}&apos;s donor?</div>
-              <p style={{ fontSize: 17, color: 'var(--navy)', marginBottom: 18 }}>Fill out the free, confidential living-donor screening form to see if you might qualify.</p>
+              <p style={{ fontSize: 17, color: 'var(--navy)', marginBottom: 18 }}>{req.donor_form_url.startsWith('mailto:') ? 'Contact the transplant team. Asking about free, confidential testing never commits you.' : 'Fill out the free, confidential living-donor screening form to see if you might qualify.'}</p>
               <a href={req.donor_form_url} target="_blank" rel="noopener noreferrer" className="btn btn-emerald" style={{ padding: '16px 30px', fontSize: 16 }}>
                 {req.donor_form_label || 'Get Screened to Be a Donor →'}
               </a>
