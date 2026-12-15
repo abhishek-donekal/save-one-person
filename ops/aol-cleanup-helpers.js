@@ -84,3 +84,13 @@ window.fastScan=async(qs,t,tag,min)=>{KDONE=0;for(const q of qs){nav('/f/search?
 // Queue worker: BQ.push('a.com','b.com');worker();  (add a domain to SPOOF first to delete everything from it, otherwise order/account words are kept)
 window.BQ=[];window.W=0;window.worker=async()=>{if(W)return;W=1;while(!STOP){if(!QDONE||!BQ.length){await sleep(1000);continue}const d=BQ.shift();await runQ([d],'b');}W=0};
 window.st=()=>[W,BQ.length,QI,ERRS,Object.values(COUNTS).reduce((a,b)=>a+b,0),Object.entries(COUNTS).filter(e=>e[1]).slice(-14).map(e=>e.join(' ')).join(', ')].join(' ; ');
+// ===== Dec 15 01:13 run additions (paste last) =====
+// Wider keep filter: travel + freelancer-account mail was wrongly swept (Spirit, Hotels.com, JetBlue, Fiverr - all restored; never domain-delete those).
+window.KB2=/boarding|upcoming (flight|stay|trip)|your (flight|stay|ride)|flight \d+|travel tips|take-?off|new messages? from|your brief|appointment|reminder: your|policy|bill\b|due\b/i;
+window.KB={test:((a,b)=>t=>a.test(t)||b.test(t))(window.KB,window.KB2)};
+window.REALDOM={test:((a,b)=>d=>a.test(d)||b.test(d))(window.REALDOM,/(^|\.)(themoms|spiritgrow|mgproperties|nonprofitmegaphone|secureserver|spirit-airlines|spirit|jetblue|hotels|fiverr|gmail|yahoo|aol|hotmail|outlook|icloud|me|msn|comcast|verizon|att|bellsouth)\.|\.edu$/)};
+// ~20% faster sweep: delete 95 at a time
+window.sweep=new Function('return '+sweep.toString().replace('pend.length>=60','pend.length>=95').replace('sleep(450)','sleep(320)'))();
+// Chain a scan after the delete queue: BQ.push(...);worker();kAfter(['tips after:2021/01/01'],9,'AOLZ',4); Keep browser_batch under ~95 s of waits (longer ones lose the connection).
+window.kAfter=(qs,t,tag,min)=>{(async()=>{while(BQ.length||!QDONE)await sleep(500);await sleep(500);ALL={};await fastScan(qs,t,tag,min)})()};
+// Restore a sender: /f/search?keyword=from%3A<domain>&folders=4 -> tick the select-all box -> "Select all N" -> Move -> New mail.
