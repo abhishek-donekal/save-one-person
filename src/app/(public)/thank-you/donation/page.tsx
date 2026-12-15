@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
+import TrackGift from './TrackGift'
 
 export const metadata: Metadata = {
   title: 'Thank You for Your Gift',
@@ -11,6 +12,7 @@ export default function DonationThanks() {
   return (
     <div className="page-content">
       <div className="container" style={{ maxWidth: 680, textAlign: 'center', padding: '56px 16px' }}>
+        <TrackGift />
         <Image src="/images/save-one-person-heart-logo.png" alt="Save One Person" width={140} height={140} style={{ margin: '0 auto 20px', height: 'auto' }} />
         <div className="section-label section-label-soft">Thank you</div>
         <h1 className="display-lg" style={{ margin: '10px 0 16px' }}>Thank you for <em>your gift</em></h1>

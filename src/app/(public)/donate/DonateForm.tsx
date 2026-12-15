@@ -1,8 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { donationCheckoutUrl, DONATION_STEP } from '@/lib/shop/checkout'
-import { ANY_AMOUNT_DONATION_URL } from '@/lib/shop/kitProducts'
+import { stripeDonateUrl, MIN_DONATION } from '@/lib/donate'
 
 const PRESET_AMOUNTS = [25, 50, 100, 250, 500, 1000] as const
 
@@ -30,12 +29,10 @@ export default function DonateForm({ ein }: { pgfUrl?: string; ein?: string }) {
   }, [])
 
   const rawAmount = customAmount ? Number(customAmount.replace(/[^0-9.]/g, '')) : selectedAmount
-  const isValidAmount = rawAmount >= 1 && rawAmount < 1_000_000
-  // Multiples of $25 go through the Shopify donation checkout (keeps the honor note);
-  // any other amount goes to a pay-what-you-want checkout where the donor enters it.
-  const anyAmount = isValidAmount && (rawAmount < DONATION_STEP || rawAmount % DONATION_STEP !== 0)
+  const isValidAmount = rawAmount >= MIN_DONATION && rawAmount < 1_000_000
   const chargedAmount = isValidAmount ? rawAmount : 0
-  const href = !isValidAmount ? null : anyAmount ? ANY_AMOUNT_DONATION_URL : donationCheckoutUrl(rawAmount, honoree.trim() ? `In honor of ${honoree.trim()}` : undefined)
+  // One step: Stripe checkout (Apple Pay, Google Pay, Link, card), amount prefilled.
+  const href = isValidAmount ? stripeDonateUrl(rawAmount) : null
 
   const impact = customAmount
     ? (isValidAmount ? 'Every dollar directly funds media outreach that helps patients find donors.' : 'Enter any amount.')
@@ -89,9 +86,9 @@ export default function DonateForm({ ein }: { pgfUrl?: string; ein?: string }) {
             style={{ width: '100%', padding: '14px 16px 14px 32px', border: '1.5px solid var(--border)', borderRadius: 12, fontSize: 16, fontFamily: 'inherit', background: 'var(--white)', color: 'var(--navy)' }}
           />
         </div>
-        {customAmount && anyAmount && (
+        {customAmount && !isValidAmount && (
           <span style={{ display: 'block', fontSize: 12, color: 'var(--muted)', marginTop: 6 }}>
-            Any amount is welcome. On the secure checkout page, enter ${chargedAmount.toLocaleString()}.
+            The smallest gift we can accept online is ${MIN_DONATION}.
           </span>
         )}
       </label>
@@ -109,7 +106,7 @@ export default function DonateForm({ ein }: { pgfUrl?: string; ein?: string }) {
           style={{ width: '100%', padding: '14px 16px', border: '1.5px solid var(--border)', borderRadius: 12, fontSize: 16, fontFamily: 'inherit', background: 'var(--white)', color: 'var(--navy)' }}
         />
         <span style={{ display: 'block', fontSize: 12, color: 'var(--muted)', marginTop: 6 }}>
-          A meaningful Thanksgiving or holiday gift: we&apos;ll note it on your donation.
+          A meaningful holiday gift.
           {' '}<a href="/honor-card" style={{ color: 'var(--emerald)', fontWeight: 700 }}>Make a free card to send them</a>.
         </span>
       </label>
@@ -119,14 +116,14 @@ export default function DonateForm({ ein }: { pgfUrl?: string; ein?: string }) {
         <strong style={{ color: 'var(--navy)' }}>Your impact:</strong> {impact}
       </div>
 
-      {/* Primary CTA — working secure checkout (PayPal + cards) */}
+      {/* Primary CTA: one-step Stripe checkout */}
       {href ? (
         <a
           href={href}
           className="btn btn-emerald"
           style={{ width: '100%', display: 'flex', justifyContent: 'center', padding: '18px 24px', fontSize: 15, fontWeight: 700, letterSpacing: '0.08em' }}
         >
-          Donate ${chargedAmount.toLocaleString()}: Secure Checkout →
+          Donate ${chargedAmount.toLocaleString()} →
         </a>
       ) : (
         <button type="button" disabled className="btn btn-emerald" style={{ width: '100%', display: 'flex', justifyContent: 'center', padding: '18px 24px', fontSize: 15, fontWeight: 700, opacity: 0.5, cursor: 'not-allowed' }}>
@@ -136,7 +133,7 @@ export default function DonateForm({ ein }: { pgfUrl?: string; ein?: string }) {
 
       {/* Payment methods */}
       <p style={{ marginTop: 12, fontSize: 12, color: 'var(--muted)', textAlign: 'center', lineHeight: 1.6 }}>
-        🔒 Pay with <strong style={{ color: 'var(--navy)' }}>PayPal</strong>, credit/debit card, Apple Pay, or Google Pay.
+        🔒 One step: Apple Pay, Google Pay or card. Secure checkout by Stripe.
       </p>
 
       {/* Trust markers */}

@@ -96,7 +96,7 @@ document.addEventListener('click', function (e) {
     if (!a) return;
     var h = a.href || '';
     var ids = ${JSON.stringify(DONATION_VARIANTS.map((v) => String(v.shopifyId)))};
-    var isDonation = h.indexOf('kit.com/products/donate-any-amount') !== -1 ||
+    var isDonation = h.indexOf('donate.stripe.com/') !== -1 || h.indexOf('kit.com/products/donate-any-amount') !== -1 ||
       (h.indexOf('save-one-person.myshopify.com/cart/') !== -1 && ids.some(function (id) { return h.indexOf(id + ':') !== -1; }));
     if (isDonation) gtag('event', 'donate_click', { link_url: h, transport_type: 'beacon' });
   } catch (err) {}

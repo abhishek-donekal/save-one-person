@@ -1,7 +1,7 @@
 'use client'
 import { useState, type CSSProperties } from 'react'
 import Image from 'next/image'
-import { donationCheckoutUrl } from '@/lib/shop/checkout'
+import { stripeDonateUrl } from '@/lib/donate'
 
 const AMOUNTS = [25, 50, 100, 250]
 
@@ -46,7 +46,7 @@ export default function HonorCard() {
         </label>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 8, marginBottom: 28 }}>
           {AMOUNTS.map((a) => (
-            <a key={a} href={donationCheckoutUrl(a, note) ?? '/donate'} target="_blank" rel="noopener noreferrer" className="btn btn-emerald" style={{ padding: '12px 0', justifyContent: 'center' }}>
+            <a key={a} href={stripeDonateUrl(a)} target="_blank" rel="noopener noreferrer" className="btn btn-emerald" style={{ padding: '12px 0', justifyContent: 'center' }}>
               ${a}
             </a>
           ))}
