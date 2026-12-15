@@ -45,3 +45,34 @@ window.REALDOM=/(^|\.)(libertymutual|geico|progressive|statefarm|allstate|health
 window.delMatch=new Function('return '+delMatch.toString().replace('s<25;','s<8;').replace('await sleep(5000)','await sleep(3500)'))();
 // Dec 13 01:13 run: also guard these real senders: mygreencondo helpareporter dealerserviceplans savingsonquotes nc1polanse easyinnkeeping (Ann Wigmore retreat bookings). Deep-scan trick: repeatedly set scroller().scrollTop=scrollHeight (1.5s apart, ~260x = back to summer 2026) then scan - old Inbox mail is full of spoof domains.
 // Dec 13 03:13 run: fastest way to reach old mail = Inbox-scoped date search /f/search?keyword=before%3A2025%2F06%2F01&folders=1 (~200 rows each; step the date back). Deep-jump got too slow (~5 s/load).
+// ===== Dec 14-15 23:13 run: FASTEST METHOD SO FAR (~4,800 in 45 min). Paste this block alone into a fresh AOL tab (self-contained). =====
+// Finding old bulk senders: keyword search OLDEST FIRST reaches 2010-2024 mail ("before:" searches return nothing before late 2024):
+//   scanKW(['free shipping|dateAsc','webinar|dateAsc','deals|dateAsc']) then put(); read with read_console_messages pattern AOLSCAN.
+//   Folder sorts also work: /f/folders/1?order=dateAsc or ?order=senderAsc. javascript_tool output is cut at ~1,000 chars and blocked if it contains "=" or links,
+//   so list senders/subjects only; change the AOLSCAN tag each time (console "clear" does not clear old lines).
+// Keep each browser_batch under ~120 s of waits. Closing the group's first tab can drop the whole tab group - close tabs only at the end.
+window.sleep=ms=>new Promise(r=>setTimeout(r,ms));
+window.rowsInfo=()=>[...document.querySelectorAll('main [role=row]')].map(r=>{const t=[...r.querySelectorAll('[title*="@"]')].map(e=>e.getAttribute('title'));const em=(t[0]||'').toLowerCase();return {r,dom:em.split('@').pop().replace(/[>\s].*$/,''),from:em,txt:r.innerText.replace(/[\p{Cf}\p{Cn}\p{Co}]/gu,'').replace(/\s+/g,' ').trim(),cb:r.querySelector('input[type=checkbox]')}}).filter(x=>x.from);
+window.scroller=()=>{let sc=document.querySelector('main [role=grid]');while(sc&&sc.scrollHeight<=sc.clientHeight+5)sc=sc.parentElement;return sc;};
+window.KB=/\bRe:|\bFwd?:|receipt|invoice|order|payment|refund|security code|passcode|password|statement|save one person|donat|finkelstein|booking|itinerar|reservation|confirm|check.?in|shipped|delivered|delivery (update|today)|tracking|ticket|renew|charge|cancel|your trip|account|verif/i;
+window.REALDOM=/(^|\.)(libertymutual|geico|progressive|statefarm|allstate|aarp|uhc|humana|aetna|cigna|bcbs|floridablue|travelers|nationwide|usaa|farmers|chubb|metlife|prudential|globelife|mutualofomaha|lemonade|selectquote|fidelitylife|alltrustfl|inmomentfeedback|ahs|oknotify2|talklinecommunications|mygreencondo|helpareporter|dealerserviceplans|savingsonquotes|nc1polanse|easyinnkeeping)\.|\.gov$/;
+window.ME=x=>x.from.includes('save1person@aol.com')||/^me\b/i.test(x.txt)||REALDOM.test(x.dom);
+window.nav=u=>{history.pushState({},'',u);dispatchEvent(new PopStateEvent('popstate',{state:{}}));};
+window.SPOOF=new Set();window.BRAND=new Set();window.DEL={};window.COUNTS={};window.ERRS=0;window.QDONE=1;window.STOP=0;
+window.hit=(S,d)=>{if(S.has(d))return 1;const p=d.split('.');for(let i=1;i<p.length-1;i++)if(S.has(p.slice(i).join('.')))return 1;return 0;};
+// spoof domains: delete all; real brands: delete unless KB (order/receipt/account words)
+window.judge=x=>ME(x)?0:hit(SPOOF,x.dom)?(/save one person/i.test(x.txt)?0:1):hit(BRAND,x.dom)?(KB.test(x.txt)?0:1):0;
+window.delBtn=()=>[...document.querySelectorAll('header button')].find(b=>b.getAttribute('aria-label')=='Delete');
+window.noMatch=()=>/No matching messages/.test(document.querySelector('main')?.innerText.slice(0,400)||'');
+// sweep the current list: tick judged rows while scrolling, delete every 60
+window.sweep=async(tmax=300)=>{const t0=Date.now();let total=0;let sc=scroller();if(sc)sc.scrollTop=0;await sleep(300);let pend=[],stall=0,last='';
+ const flush=async()=>{if(!pend.length)return;for(const x of rowsInfo())if(x.cb&&x.cb.checked&&!judge(x))x.cb.click();await sleep(150);const b=delBtn();if(!b||b.disabled){ERRS++;pend=[];return;}b.click();for(const d of pend)DEL[d]=(DEL[d]||0)+1;total+=pend.length;pend=[];await sleep(2300);};
+ while(stall<3&&Date.now()-t0<tmax*1000){const rs=rowsInfo();for(const x of rs)if(judge(x)&&x.cb&&!x.cb.checked){x.cb.click();pend.push(x.dom);await sleep(20);}
+  if(pend.length>=60){await flush();stall=0;last='';continue;}sc=scroller();if(!sc)break;const sig=rs.map(x=>x.txt.slice(0,30)).join();stall=sig==last?stall+1:0;last=sig;sc.scrollTop+=sc.clientHeight*0.85;await sleep(450);}
+ await flush();return total;};
+window.sweepD=async d=>{nav('/f/search?keyword='+encodeURIComponent('from:'+d)+'&folders=1');await sleep(900);let ok=0;for(let i=0;i<24;i++){await sleep(300);if(rowsInfo().some(x=>x.dom.endsWith(d))){ok=1;break;}if(i>3&&noMatch())break;}if(!ok)return 0;await sleep(500);return sweep();};
+// runQ(list,'b') brands / runQ(list,'s') spoofs; repeats each domain until empty; poll QDONE / COUNTS; STOP=1 to stop
+window.runQ=async(list,kind)=>{if(!QDONE)return 'busy';QDONE=0;for(const d of list)(kind=='b'?BRAND:SPOOF).add(d);for(const d of list){if(STOP)break;window.QI=d;let tot=0;for(let k=0;k<15&&!STOP;k++){let n=0;try{n=await sweepD(d);}catch(e){ERRS++;}tot+=n;if(n<15)break;}COUNTS[d]=tot;}QDONE=1;};
+window.ALL={};window.SHOWN=new Set();
+window.scanKW=async(list,cap=500,tmax=25)=>{window.KDONE=0;for(const q of list){const [kw,ord]=q.split('|');nav('/f/search?keyword='+encodeURIComponent(kw)+'&folders=1'+(ord?'&order='+ord:''));await sleep(1500);for(let i=0;i<14&&!rowsInfo().length;i++)await sleep(400);await sleep(700);const seen=new Set();let stall=0;const t0=Date.now();while(stall<12&&seen.size<cap&&Date.now()-t0<tmax*1000&&!STOP){const b=seen.size;for(const x of rowsInfo()){const k=x.from+'|'+x.txt.slice(0,90);if(seen.has(k))continue;seen.add(k);const a=ALL[x.dom]||(ALL[x.dom]={n:0,s:[]});a.n++;if(a.s.length<2&&!/=|http/.test(x.txt.slice(0,62)))a.s.push(x.txt.slice(0,62));}const sc=scroller();if(!sc)break;stall=seen.size==b?stall+1:0;sc.scrollTop+=sc.clientHeight*0.9;await sleep(400);}}KDONE=1;};
+window.put=(tag='AOLSCAN',min=2)=>{const L=Object.entries(ALL).filter(([d,a])=>a.n>=min&&!SHOWN.has(d)).sort((a,b)=>b[1].n-a[1].n).map(([d,a])=>{SHOWN.add(d);return a.n+' '+d+' | '+(a.s[0]||'').slice(0,40)});for(let i=0;i<L.length;i+=14)console.log(tag+' '+L.slice(i,i+14).join(' ## '));return L.length};
