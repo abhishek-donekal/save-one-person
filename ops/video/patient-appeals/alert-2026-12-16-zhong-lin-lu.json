@@ -1,0 +1,22 @@
+{
+ "photo": "/home/claude/save-one-person/public/images/urgent/zhong-lin-lu.jpg",
+ "crop": [250, 0, 664, 896],
+ "valign": 0.0,
+ "name": "Zhong-Lin Lu",
+ "side": "left",
+ "band1": "HELP ZHONG-LIN LU FIND A",
+ "band2": "LIVING KIDNEY DONOR",
+ "caps": [
+  ["MEET PROFESSOR ZHONG-LIN\u00a0LU", "A NEUROSCIENTIST AT NEW\u00a0YORK\u00a0UNIVERSITY"],
+  ["HE CAME FROM CHINA IN 1989", "AS A YOUNG PHYSICS STUDENT"],
+  ["STAGE 5 KIDNEY DISEASE", "HE IS PREPARING TO BEGIN DIALYSIS SOON"],
+  ["HE IS STILL TEACHING", "STILL DOING RESEARCH AND MENTORING STUDENTS"],
+  ["HE NEEDS A LIVING DONOR", "HIS BLOOD TYPE IS A\u00a0POSITIVE"],
+  ["NOT A MATCH?", "YOU CAN STILL HELP THROUGH PAIRED KIDNEY DONATION"],
+  ["COULD YOU BE HIS DONOR?", "VISIT NKR.ORG/EFB886 AND PLEASE SHARE HIS STORY"]
+ ],
+ "seg": 4.6,
+ "music": "/tmp/pa/music.wav",
+ "out": "/tmp/pa/alert-zhong-lin-lu.mp4",
+ "out_wide": "/tmp/pa/alert-zhong-lin-lu-wide.mp4"
+}
