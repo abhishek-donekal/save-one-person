@@ -294,3 +294,15 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
   - RSA 1 headlines: One News Story Found a Donor | She Saw Him on the News | TV Stories That Save Lives | Meet Lauren Finkelstein | Could You Be a Living Donor? | As Seen on PIX11 and FOX 5 | Share a Story, Save a Life | Nonprofit Save One Person | Five Minutes Can Save a Life | Read How It Started. Descriptions: "A TV producer asked: what if the news helped save one person? Read what happened next." / "Real people saw one story on TV or radio and became living donors. See how you can help."
   - RSA 2 headlines: How Strangers Become Donors | A TV Producer's Life Mission | Help Someone Find a Donor | Real Living Donor Stories | Media That Saves Lives | Get Our Media Alerts | Heard on 1010 WINS | Join the Save One Alert | A Nonprofit Using the News | Share One Story Today. Descriptions: "Save One Person shares the stories of people who need a living donor. Read, share or join." / "Work in TV, radio or podcasts? Get stories of real people who need a living donor now."
 - No budget, billing, terms or settings touched.
+
+## 2026-12-16 daily check (scheduled run, ~10:20 AM ET): REACTIVATED
+- Gmail: Rajani, Dec 15 12:13 PM ET, case 4-0316000041441: account 684-224-8625 "now fully compliant", deactivation lifted, limit back to $10,000/month. No request from Google.
+- Ads UI (read-only, built-in browser; Chrome extension not connected): Policy page says no account issues. Only banner is the generic "Improve account security" prompt (not acted on).
+- The 4 campaigns from the Dec 15 rebuild (see outreach-log.md) are now ENABLED and "Eligible (Learning)": Become a Living Kidney Donor $120, Children Need a Living Kidney Donor $100, Year-End Giving $80, Save One Person Brand $29 = $329/day. Change history shows at least three switched on Dec 15, 3:42-3:46 PM account time (Mountain), by save1person1@gmail.com. Enabling was not logged; Lauren's OK for that step was not found in ops/. Old campaigns "SOP Grant" and "Help William" are paused.
+- Bidding is Maximize conversions on all 4. Dec 1-16: 1 impression, 0 clicks, 0 conversions, $0.
+- Sitelinks (account level, 4): 3 Eligible (Success Stories, Give a Year-End Gift, Become a Living Donor), 1 DISAPPROVED: "Children Need Donors" / "Meet kids who need a living kidney" / "donor. See how to get tested." (Inappropriate content; Google email Dec 15 7:21 PM ET). Three working sitelinks still meet the 2-sitelink minimum.
+- Suggested fix, needs Lauren's YES: "Meet the Children" / "Read their stories." / "See how you can help." -> https://www.saveoneperson.org/urgent-requests
+- Policy page also lists 10 ad issues; the 5 visible ones are all old ads in "Save One Person- Blog (Target CPA)". The rest were not opened.
+- Not checked: keyword-level status (22 keywords held by the organ policy on Dec 15), Quality Scores.
+- NOTE: the "morning and night checkup" task prompt still says ads must never use saveoneperson.org. That is out of date; the approved domain is saveoneperson.org. Do not "fix" the ads back.
+- No changes made in Google Ads. CHIEF_OF_STAFF.md status updated.
