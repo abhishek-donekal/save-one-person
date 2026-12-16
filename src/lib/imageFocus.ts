@@ -1,5 +1,6 @@
 // Where to center a cropped photo when the important part (a face) isn't at the top.
 const FOCUS: Record<string, string> = {
+  'james-ellsworth.jpg': 'center 70%', // James and his daughters are in the lower part
   'images_girl.jpg': 'center 38%', // Hodaya: her face is near the bottom of the photo
 }
 
