@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { NMDP_URL, GIFT_URL } from '@/lib/org'
 import { emailLauren } from '@/lib/notify'
 import { trackFormConversion } from '@/lib/adsConversion'
+import YouTubeSubscribe from '@/components/ui/YouTubeSubscribe'
 
 const WAYS = ['Kidney', 'Liver', 'Bone marrow', 'Not sure yet'] as const
 const WAY_LABELS: Record<string, string> = { Kidney: 'A kidney', Liver: 'Part of my liver', 'Bone marrow': 'Bone marrow', 'Not sure yet': 'Not sure yet' }
@@ -85,6 +86,7 @@ export default function DonorSignupForm({ source = 'become-a-donor', lang = 'en'
         <p style={{ color: '#166534', fontSize: 16, lineHeight: 1.7 }}>
           {es ? ES.thanksBody : 'You’re on our list of people willing to help. When someone needs a donor who may be a match for you, we’ll reach out. Signing up never commits you to donate.'}
         </p>
+        {!es && <YouTubeSubscribe compact />}
       </div>
     )
   }

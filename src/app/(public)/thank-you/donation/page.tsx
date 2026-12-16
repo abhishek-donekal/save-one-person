@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import TrackGift from './TrackGift'
+import YouTubeSubscribe from '@/components/ui/YouTubeSubscribe'
 
 export const metadata: Metadata = {
   title: 'Thank You for Your Gift',
@@ -28,6 +29,7 @@ export default function DonationThanks() {
           <Link href="/urgent-requests" className="btn btn-emerald">Meet the people we&rsquo;re helping</Link>
           <Link href="/honor-card" className="btn btn-outline">Make an honor card</Link>
         </div>
+        <YouTubeSubscribe compact />
       </div>
     </div>
   )

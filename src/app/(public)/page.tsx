@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import YouTubeSubscribe from '@/components/ui/YouTubeSubscribe'
 import Image from 'next/image'
 import Link from 'next/link'
 import RevealOnScroll from '@/components/ui/RevealOnScroll'
@@ -179,6 +180,12 @@ export default async function HomePage() {
           <div style={{ marginTop: 32 }}>
             <SharePanel path="/video" text="Watch and share — one story can save a life. Be the miracle. 💛" label="Share this video" />
           </div>
+        </div>
+      </section>
+
+      <section style={{ paddingTop: 0, paddingBottom: 72 }}>
+        <div className="container">
+          <YouTubeSubscribe />
         </div>
       </section>
 
