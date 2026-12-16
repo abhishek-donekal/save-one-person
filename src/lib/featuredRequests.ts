@@ -3,6 +3,43 @@
 // unless a database row with the same slug exists, which takes precedence.
 export const FEATURED_REQUESTS = [
   {
+    id: 'featured-james-ellsworth',
+    slug: 'james-ellsworth',
+    patient_name: 'James Ellsworth',
+    title: 'River Guide James Ellsworth, 58, Needs a Living Kidney Donor',
+    medical_condition: 'Polycystic Kidney Disease (Stage 4 Chronic Kidney Disease)',
+    story_text: `💛 SAVE ONE PERSON ALERT: James Ellsworth, 58, needs a living kidney donor.
+
+James has spent almost 40 years guiding people down wild rivers, exploring remote wilderness and sharing the beauty of this planet. He is a father, a son, a brother and a fiancé, and he still has so much love to give: being there for his daughters, meeting his future grandchildren, and many more years of kindness and connection.
+
+Three years ago James learned he has a genetic condition called polycystic kidney disease (PKD). It has gradually damaged his kidneys, and he is now living with stage 4 chronic kidney disease. He is facing dialysis and needs a kidney transplant within the next 1 to 2 years. Because of genetic and other health issues in his family, the people closest to him can't donate. He is on the waiting list for a deceased-donor kidney, but that can take up to 10 years.
+
+In his words: "I've spent much of my life learning how to navigate wild rivers. Now I'm learning to navigate something entirely different: uncertainty, vulnerability, and the willingness to open my heart and ask for help."
+
+🩺 HOW YOU CAN HELP JAMES
+
+1. Get screened with the National Kidney Registry at nkr.org/XCV289. Starting the screening does not commit you to donating.
+
+2. You don't have to be his match. Through the National Kidney Registry, you can donate on James's behalf and he receives a compatible kidney through a paired exchange or the Voucher Program.
+
+3. The cost of donor testing and surgery is covered, and the NKR's Donor Shield program may help with travel and lost wages.
+
+4. Can't donate? Please share James's story. Just by sharing it, you could put it in front of the person who can save his life.
+
+Source: James's National Kidney Registry page, nkr.org/XCV289.
+
+No one should die because their story wasn't told.`,
+    image_url: '/images/urgent/james-ellsworth.jpg' as string | null,
+    donor_form_url: 'https://nkr.org/XCV289',
+    donor_form_label: "Be James's Living Kidney Donor (NKR screening) →",
+    social_other: 'https://nkr.org/XCV289',
+    donation_goal: null,
+    donation_raised: 0,
+    urgent: true,
+    published: true,
+    status: 'open',
+  },
+  {
     id: 'featured-mason-burke',
     slug: 'mason-burke',
     patient_name: 'Mason Burke',

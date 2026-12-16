@@ -56,7 +56,7 @@ export default async function HomePage() {
   const requestCount = openRequests.length
   // Patients pinned to the front of the homepage section, in this order.
   // Matched against the slug or name so it works for admin-dashboard entries too.
-  const PINNED = ['zhong-lin-lu', 'william']
+  const PINNED = ['james-ellsworth', 'zhong-lin-lu', 'william']
   const pinRank = (r: { slug: string; patient_name: string }) => {
     const key = `${r.slug} ${r.patient_name}`.toLowerCase()
     const i = PINNED.findIndex((p) => key.includes(p))
