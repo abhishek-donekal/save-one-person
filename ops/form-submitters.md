@@ -7,6 +7,7 @@ Source: Supabase project kglvtgohmfulykkspfmj, table urgent_requests, filter sub
 |---|---|---|---|---|---|
 | Nov 29, 2026 10:42 PM | Mariame Guilavogui (college student, wants to be a physician assistant) | Living kidney donor, O+; on dialysis 3x/week; family not a match | f.diallo68@icloud.com, 610-507-0904; donor screening penntransplant.donorscreen.org / Penn Medicine 215-662-6200 | Self | Page live Dec 2 (/urgent-requests/mariame-guilavogui, generic graphic). Emailed Dec 2 1:37 PM asking for a photo (Lauren OK). |
 | (public submission, Dec 2026) | Zhong-Lin Lu (NYU neuroscience professor) | Living kidney donor, A+, stage 5 CKD (IgA nephropathy), NYU Langone; open to paired | zhonglin@nyu.edu; NKR nkr.org/EFB886 | Self | PUBLISHED Dec 13 12:35 AM (/urgent-requests/zhong-lin-lu-n43371). Photo requested Dec 13. |
+| Dec 15, 2026 7:04 PM | R.D. (a minor; full name and details NOT written here because this repo is public: see website admin > Urgent Requests and Gmail "New request for help", Dec 15) | Living kidney donor | In website admin / Gmail | Parent | DRAFT on site. Told Lauren Dec 15; waiting for her OK to publish. No reply sent. |
 
 ## Living donor sign-ups (website admin Messages)
 | Date | Name | Organs | Blood | Contact | Location |
@@ -26,3 +27,5 @@ Sent list (Hannah, Raylin, Heather) to Chaya at kidneymitzvah@aol.com Dec 13 (La
 | Dec 13, 2026 4:00 AM | Zhong-Lin Lu (zhonglin@nyu.edu) | Sent his photo (IMG_4154_Original.jpeg); asks for social/media sharing | Told Lauren Dec 14; no reply sent yet |
 
 Daily check Dec 14 7:50 PM: no new donor sign-ups, contact messages or urgent-request drafts; admin@ mailbox only auto-replies/bounces.
+
+Daily check Dec 15 7:50 PM: 1 new urgent-request draft (R.D., above); no new donor sign-ups or contact messages; admin@ mailbox only auto-replies/bounces.
