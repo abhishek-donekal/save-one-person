@@ -323,3 +323,4 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Live: /health/how-to-reduce-stress, /health/heart-healthy-foods, /health/how-much-water-should-i-drink-a-day (saveoneperson.org). Each has Lauren's Health Hack videos, tips, Save One Person Alert (Person of the Week), Save One Alert signup, org donate. Lauren approved.
 - New campaign "Health Tips - Save One Person": $100/day, Maximize conversions, Google search, en, United States. Ad groups: Reduce Stress, Heart Healthy Foods, Daily Water. Phrase + exact keywords, 1 RSA each. Upload: 53 rows, no errors.
 - Watch CTR morning/night; pause keywords under 4%. Never use "[name] kidney donor" keywords.
+- Dec 17, 12:37 PM: added ad group "Peptides" to Health Tips campaign -> /health/are-peptides-safe (Peptide Buzzkill video). 7 phrase + 7 exact keywords and 1 RSA went in; 1 keyword (both match types) rejected for policy.
