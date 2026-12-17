@@ -23,3 +23,7 @@ All under Substack login save1person@aol.com. Byline/profile: "Florida Weekly Fi
 - Not started: emails to acting schools/film programs (needs a newsletter email address — don't send from save1person1@gmail.com, that's Save One Person's).
 - Dec 14, 2:59 PM: Mom & Pop Shops for Sale issue #1 PUBLISHED free to everyone: "10 South Florida Mom & Pop Shops for Sale: A 35-Year Bagel Shop, a Kosher Café & More" (source: shops-1.html in wk/substack). Subscribe buttons added; Substack Note posted. Next issue Thu Dec 17: service businesses (laundromats, cleaning, salons).
 - Website sign-up check Dec 14: nothing new since Raylin Reyes (Dec 7). EA (evatari@protonmail.com, Dec 6, Europe) not thanked yet — auto-send blocked; asked Lauren to OK.
+
+## Dec 17 (3:00 PM)
+- Mom & Pop Shops issue #2 PUBLISHED free to everyone: "10 South Florida Service Businesses for Sale: Dry Cleaners, a Pool Route & Pet Groomers" (source wk/substack/shops-2.html). Substack Note posted.
+- Subscriber check: Florida Film & TV Jobs = 0 subscribers; Mom & Pop Shops = 0 subscribers (issue #1: 1 view). Promotion is the gap, not content.
