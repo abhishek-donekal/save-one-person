@@ -65,7 +65,7 @@ export default function SubmitForm() {
         <div style={{ fontSize: 40, marginBottom: 12 }}>🙏</div>
         <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: 26, color: 'var(--navy)', marginBottom: 12 }}>Thank you — submission received.</h2>
         <p style={{ color: 'var(--muted)', maxWidth: 480, margin: '0 auto', lineHeight: 1.6 }}>
-          Lauren and the team will review your submission and reach out within 1–2 business days. If urgent, please also call <a href="tel:9175726385" style={{ color: 'var(--emerald)', fontWeight: 600 }}>917-572-6385</a>.
+          Lauren and the team will review your submission and reach out within 1–2 business days. If it&apos;s urgent, email <a href="mailto:save1person1@gmail.com?subject=URGENT" style={{ color: 'var(--emerald)', fontWeight: 600 }}>save1person1@gmail.com</a> with URGENT in the subject line.
         </p>
       </div>
     )

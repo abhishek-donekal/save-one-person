@@ -31,7 +31,7 @@ export default function ContactForm() {
       setStatus('sent'); trackFormConversion('contact')
     } catch {
       setStatus('error')
-      setErrMsg('Network error. Please email us directly at Save1Person@aol.com.')
+      setErrMsg('Network error. Please email us directly at save1person1@gmail.com.')
     }
   }
 
@@ -115,7 +115,7 @@ export default function ContactForm() {
         {status === 'sending' ? 'Sending…' : 'Send Message'}
       </button>
       <p style={{ marginTop: 12, fontSize: 12, color: 'var(--muted)', textAlign: 'center' }}>
-        Or email directly: <a href="mailto:Save1Person@aol.com" style={{ color: 'var(--emerald)' }}>Save1Person@aol.com</a> · Call <a href="tel:9175726385" style={{ color: 'var(--emerald)' }}>917-572-6385</a>
+        Or email directly: <a href="mailto:save1person1@gmail.com" style={{ color: 'var(--emerald)' }}>save1person1@gmail.com</a>
       </p>
     </form>
   )

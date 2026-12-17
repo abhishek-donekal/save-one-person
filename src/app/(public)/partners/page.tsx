@@ -83,7 +83,7 @@ export default async function PartnersPage() {
             <p style={{ fontSize: 17, color: 'rgba(255,255,255,0.75)', maxWidth: 560, margin: '0 auto 32px' }}>
               Organizations and companies can help amplify life-saving messages and expand our impact. Contact Lauren to explore how we can work together.
             </p>
-            <a href="mailto:Save1Person@aol.com?subject=Partnership%20Inquiry" className="btn btn-emerald" style={{ padding: '14px 32px' }}>
+            <a href="mailto:save1person1@gmail.com?subject=Partnership%20Inquiry" className="btn btn-emerald" style={{ padding: '14px 32px' }}>
               Partner With Us
             </a>
           </div>

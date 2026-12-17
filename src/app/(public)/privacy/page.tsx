@@ -41,7 +41,7 @@ const SECTIONS: { h: string; body: string[] }[] = [
   {
     h: 'Email and Newsletter',
     body: [
-      'If you subscribe to our newsletter or Save One Alerts, we will send you updates about patients in need and our work. Every email includes an unsubscribe link, and you can opt out at any time by contacting us at Save1Person@aol.com.',
+      'If you subscribe to our newsletter or Save One Alerts, we will send you updates about patients in need and our work. Every email includes an unsubscribe link, and you can opt out at any time by contacting us at save1person1@gmail.com.',
     ],
   },
   {
@@ -59,13 +59,13 @@ const SECTIONS: { h: string; body: string[] }[] = [
   {
     h: 'Your Rights',
     body: [
-      'You may request access to, correction of, or deletion of your personal information, and you may withdraw a story you submitted. To exercise any of these rights, email us at Save1Person@aol.com or call 917-572-6385.',
+      'You may request access to, correction of, or deletion of your personal information, and you may withdraw a story you submitted. To exercise any of these rights, email us at save1person1@gmail.com.',
     ],
   },
   {
     h: 'Contact Us',
     body: [
-      'If you have questions about this Privacy Policy or how your information is handled, contact Lauren Finkelstein at Save1Person@aol.com or 917-572-6385.',
+      'If you have questions about this Privacy Policy or how your information is handled, contact Lauren Finkelstein at save1person1@gmail.com.',
     ],
   },
 ]

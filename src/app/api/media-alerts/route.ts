@@ -37,7 +37,7 @@ export async function POST(request: Request) {
     message: ['MEDIA SAVE ONE ALERT SIGN-UP', `Outlet: ${outlet}`, `Role: ${role || '—'}`, `Phone: ${phone || '—'}`].join('\n'),
     submitted_by_public: true,
   })
-  if (error) return NextResponse.json({ error: 'Something went wrong. Please try again or email Save1Person@aol.com.' }, { status: 500 })
+  if (error) return NextResponse.json({ error: 'Something went wrong. Please try again or email save1person1@gmail.com.' }, { status: 500 })
 
   // Also add to the alerts email list (ignore if already there).
   await supabase.from('newsletter_subscribers').upsert({ email, source: 'media' }, { onConflict: 'email', ignoreDuplicates: true })

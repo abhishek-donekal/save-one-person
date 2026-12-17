@@ -56,7 +56,7 @@ Rebuild of the Save One Person nonprofit website from a static single-page clone
 - [x] Media (grouped by type)
 - [x] Blog (list + `[slug]` detail)
 - [x] Partners
-- [x] Contact (form → Save1Person@aol.com)
+- [x] Contact (form → save1person1@gmail.com)
 - [x] Donate (Shopify link)
 
 ### Admin CMS (`/admin/*`)

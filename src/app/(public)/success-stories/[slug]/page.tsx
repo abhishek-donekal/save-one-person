@@ -119,7 +119,7 @@ export default async function SuccessStoryPage({ params }: Props) {
               ← All Stories
             </Link>
             <div style={{ display: 'flex', gap: 8 }}>
-              <a href="mailto:Save1Person@aol.com" className="btn btn-emerald" style={{ padding: '10px 20px', fontSize: 13 }}>Share Your Story</a>
+              <a href="mailto:save1person1@gmail.com" className="btn btn-emerald" style={{ padding: '10px 20px', fontSize: 13 }}>Share Your Story</a>
               <Link
                 href="/donate"
                 className="btn btn-navy"

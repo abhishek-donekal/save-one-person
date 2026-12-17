@@ -68,9 +68,7 @@ export default function DonatePage() {
                 <p style={{ fontSize: 15, color: 'var(--muted)', marginBottom: 16 }}>
                   Contact Lauren directly to discuss major gifts, stock donations, or other ways to contribute.
                 </p>
-                <a href="mailto:Save1Person@aol.com" style={{ fontSize: 14, fontWeight: 600, color: 'var(--emerald)' }}>Save1Person@aol.com</a>
-                <span style={{ margin: '0 10px', color: 'var(--border)' }}>|</span>
-                <a href="tel:9175726385" style={{ fontSize: 14, fontWeight: 600, color: 'var(--emerald)' }}>917-572-6385</a>
+                <a href="mailto:save1person1@gmail.com" style={{ fontSize: 14, fontWeight: 600, color: 'var(--emerald)' }}>save1person1@gmail.com</a>
               </div>
             </div>
 

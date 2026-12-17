@@ -33,7 +33,7 @@ Founder & CEO **Lauren Finkelstein** started it to close a gap she saw firsthand
 
 - Read and share the patients in [Urgent Requests](https://www.saveonepersonnow.org/urgent-requests). Sharing a story is how a match gets found.
 - [Donate](https://www.saveonepersonnow.org/donate) to support the work.
-- Contact: [Save1Person@aol.com](mailto:Save1Person@aol.com) · 917-572-6385
+- Contact: [save1person1@gmail.com](mailto:save1person1@gmail.com)
 
 *No one should die because their story wasn't told.*
 

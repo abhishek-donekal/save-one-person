@@ -124,7 +124,7 @@ export default async function ProductPage({ params }: Props) {
                 </details>
                 <details style={detailStyle}>
                   <summary style={summaryStyle}>Returns</summary>
-                  <p style={detailBody}>Physical products may be returned within 30 days in original condition. Donations, digital downloads, and booked sessions are non-refundable. Questions? Email Save1Person@aol.com.</p>
+                  <p style={detailBody}>Physical products may be returned within 30 days in original condition. Donations, digital downloads, and booked sessions are non-refundable. Questions? Email save1person1@gmail.com.</p>
                 </details>
               </div>
             </div>

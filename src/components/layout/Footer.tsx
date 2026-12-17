@@ -77,10 +77,7 @@ export default function Footer() {
           <p className="footer-founder-role">Founder, Save One Person</p>
           <ul className="footer-contact-list">
             <li>
-              <a href="tel:9175726385">917-572-6385</a>
-            </li>
-            <li>
-              <a href="mailto:Save1Person@aol.com">Save1Person@aol.com</a>
+              <a href="mailto:save1person1@gmail.com">save1person1@gmail.com</a>
             </li>
             <li>
               <a href="https://saveoneperson.org" target="_blank" rel="noopener noreferrer">
@@ -97,7 +94,7 @@ export default function Footer() {
             <Link href={DONATE_URL} className="footer-btn-donate">
               Donate
             </Link>
-            <a href="mailto:Save1Person@aol.com?subject=Partnership%20Inquiry" className="footer-btn-outline">
+            <a href="mailto:save1person1@gmail.com?subject=Partnership%20Inquiry" className="footer-btn-outline">
               Partner
             </a>
             <Link href="/contact" className="footer-btn-outline">

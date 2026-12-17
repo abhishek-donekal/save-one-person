@@ -75,6 +75,6 @@ export async function POST(request: Request) {
     submitted_by_public: true,
   })
 
-  if (error) return NextResponse.json({ error: 'Something went wrong saving your sign-up. Please try again or email Save1Person@aol.com.' }, { status: 500 })
+  if (error) return NextResponse.json({ error: 'Something went wrong saving your sign-up. Please try again or email save1person1@gmail.com.' }, { status: 500 })
   return NextResponse.json({ ok: true }, { status: 201 })
 }

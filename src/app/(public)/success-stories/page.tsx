@@ -89,8 +89,7 @@ export default async function SuccessStoriesPage() {
               If you or someone you know needs a living kidney donor, liver donor, bone marrow match, or other life-saving miracle, contact Lauren Finkelstein to get started.
             </p>
             <div style={{ marginTop: 32, display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-              <a href="mailto:Save1Person@aol.com" className="btn btn-emerald" style={{ padding: '14px 28px' }}>Email Lauren</a>
-              <a href="tel:9175726385" className="btn btn-navy" style={{ padding: '14px 28px' }}>Call 917-572-6385</a>
+              <a href="mailto:save1person1@gmail.com" className="btn btn-emerald" style={{ padding: '14px 28px' }}>Email Lauren</a>
             </div>
           </div>
         </div>

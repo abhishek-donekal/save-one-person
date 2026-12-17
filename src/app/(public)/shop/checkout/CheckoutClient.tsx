@@ -117,7 +117,7 @@ export default function CheckoutClient() {
               {paypalConfigured ? (
                 <>Secure payment via <strong style={{ color: 'var(--navy)' }}>PayPal</strong>. You&apos;ll complete payment on the next step.</>
               ) : (
-                <>We&apos;ll email you a <strong style={{ color: 'var(--navy)' }}>secure PayPal invoice</strong> to complete your payment. Your order is reserved as soon as you place it. Questions? <a href="mailto:Save1Person@aol.com" style={{ color: 'var(--emerald)' }}>Save1Person@aol.com</a>.</>
+                <>We&apos;ll email you a <strong style={{ color: 'var(--navy)' }}>secure PayPal invoice</strong> to complete your payment. Your order is reserved as soon as you place it. Questions? <a href="mailto:save1person1@gmail.com" style={{ color: 'var(--emerald)' }}>save1person1@gmail.com</a>.</>
               )}
             </div>
           </section>

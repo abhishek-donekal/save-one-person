@@ -170,8 +170,7 @@ export default async function MediaPage() {
               Lauren Finkelstein is available for television, podcast, and media interviews. Contact us to discuss coverage.
             </p>
             <div style={{ marginTop: 32, display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-              <a href="mailto:Save1Person@aol.com?subject=Media%20Inquiry" className="btn btn-emerald" style={{ padding: '14px 28px' }}>Media Inquiry</a>
-              <a href="tel:9175726385" className="btn btn-navy" style={{ padding: '14px 28px' }}>Call 917-572-6385</a>
+              <a href="mailto:save1person1@gmail.com?subject=Media%20Inquiry" className="btn btn-emerald" style={{ padding: '14px 28px' }}>Media Inquiry</a>
             </div>
           </div>
         </div>

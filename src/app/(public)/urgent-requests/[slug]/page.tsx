@@ -223,7 +223,7 @@ export default async function UrgentRequestPage({ params }: Props) {
             <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link href="/become-a-donor" className="btn btn-emerald" style={{ padding: '14px 28px' }}>Become a Living Donor</Link>
               <Link href="/how-to-share-a-story" className="btn btn-ghost" style={{ padding: '14px 28px' }}>How to Share a Story</Link>
-              <a href="mailto:Save1Person@aol.com" className="btn btn-ghost" style={{ padding: '14px 28px' }}>Contact Lauren</a>
+              <a href="mailto:save1person1@gmail.com" className="btn btn-ghost" style={{ padding: '14px 28px' }}>Contact Lauren</a>
             </div>
           </div>
 
