@@ -17,6 +17,26 @@ export type HealthTopic = {
 
 export const HEALTH_TOPICS: HealthTopic[] = [
   {
+    slug: 'are-peptides-safe',
+    label: 'Peptides',
+    title: 'Are Peptides Safe? 3 Things to Be Aware Of',
+    seoTitle: 'Are Peptides Safe? 3 Things to Be Aware Of',
+    description:
+      'Peptide shots and pills are everywhere online. Before you try one, here are 3 things to be aware of: little human research, unknown side effects, and they are lab-made.',
+    intro:
+      'Peptide shots and pills are all over social media. Before you try one, Carolyn Marin, director of the Ann Wigmore Institute (annwigmore.org), shares three things to be aware of.',
+    videos: ['peptide-buzzkill'],
+    tips: [
+      { title: 'Little human research', text: 'For many popular peptides sold online, like BPC-157, most of the studies were done on animals, not people.' },
+      { title: 'Unknown side effects', text: 'Nobody knows the long-term risks yet. Injecting anything also carries a risk of reactions and infection.' },
+      { title: 'Not from Mother Earth', text: 'They are made in a lab. Many are sold online "for research use only," so you cannot be sure what is really in the vial.' },
+      { title: 'Most are not FDA-approved', text: 'A few peptide medicines, like insulin, are approved. Many of the trendy ones are not approved for people.' },
+      { title: 'Ask your doctor first', text: 'Before you take any peptide, talk with your doctor about the risks and what is right for you.' },
+      { title: 'Try food first', text: 'Real, living foods like sprouts, greens and fresh juices give your body what it needs, straight from nature.' },
+    ],
+    helpLine: 'Your body is a gift. So is a kidney. Someone is waiting for a living kidney donor right now. Read their story and share it. It takes one minute, and it could save a life.',
+  },
+  {
     slug: 'how-to-reduce-stress',
     label: 'Stress',
     title: 'How to Avoid Stress: 7 Simple Ways to Calm Down Today',
