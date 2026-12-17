@@ -23,9 +23,12 @@ Sent list (Hannah, Raylin, Heather) to Chaya at kidneymitzvah@aol.com Dec 13 (La
 ## Other people who wrote in (not form sign-ups)
 | Date | Who | What | Status |
 |---|---|---|---|
+| Dec 16, 2026 2:35 AM | AlveoliX (info@alveolix.com) | Reply to Dec 15 sponsorship letter: not interested | Told Lauren Dec 16; no reply sent. Do not contact again |
 | Dec 14, 2026 10:25 AM | Yankees Community Relations (community@yankees.com) | Reply to Dec 11 pitch: thanks, will reach out if an opportunity arises | Told Lauren Dec 14; no reply sent |
 | Dec 13, 2026 4:00 AM | Zhong-Lin Lu (zhonglin@nyu.edu) | Sent his photo (IMG_4154_Original.jpeg); asks for social/media sharing | Told Lauren Dec 14; no reply sent yet |
 
 Daily check Dec 14 7:50 PM: no new donor sign-ups, contact messages or urgent-request drafts; admin@ mailbox only auto-replies/bounces.
 
 Daily check Dec 15 7:50 PM: 1 new urgent-request draft (R.D., above); no new donor sign-ups or contact messages; admin@ mailbox only auto-replies/bounces.
+
+Daily check Dec 16 7:50 PM: no new donor sign-ups, contact messages or urgent-request drafts (R.D. still a draft, waiting for Lauren's OK); admin@ mailbox only auto-replies/bounces, nothing since Dec 14; Gmail: AlveoliX reply (above).
