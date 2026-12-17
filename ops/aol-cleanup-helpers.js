@@ -117,3 +117,12 @@ window.AUD=new Map();window.auditRD=async(tmax=600)=>{window.AD=0;nav('/f/folder
 window.mv=async()=>{[...document.querySelectorAll('header button')].find(b=>(b.getAttribute('aria-label')||b.innerText)=='Move').click();for(let i=0;i<10;i++){await sleep(250);const e=[...document.querySelectorAll('span')].filter(e=>/^New Mail$/i.test((e.innerText||'').trim())&&e.closest('[role=menu],[role=listbox],[role=dialog]'));if(e.length){(e[0].closest('button,[role=menuitem],[role=option],a,li')||e[0]).click();return 1}}return 0};
 // Never domain-delete these (rescued Dec 15). Promo addresses on them: use delAddr.
 window.REALDOM={test:((a,b)=>d=>a.test(d)||b.test(d))(window.REALDOM,/(^|\.)(axiom33|blogsvertise|fdske|wayfair|lulu|greyco|nooklyn|primetimeparenting|enterprisecarshare|le-vise|handy|momtrends|rcn|zipcar|ridewithvia|vrmailer3|123greetings|adoutreach|thecutekid|kravmagasolutions)\.com$|notifications\.whoop\.com$/)};
+// ===== Dec 16-17 23:13 run additions (paste LAST, right after the blocks above) =====
+// COURT GUARD - never tick a row naming these people or words (Lauren, Dec 15). ME() is used by judge(), so every sweep respects it.
+window.COURT=/l560eny|edelson|\blenn?y\b|leonard|westchesterlace|estelle|\bwarren\b|ilovewhales|alisa|\badler\b|merylrob|finkelstein|alpher|\bhoni\b|\bklein\b|ritger|mbrwill|\bestates?\b|\btrusts?\b|\bwills?\b|surrogate|\bcourts?\b|attorney|lawyer/i;
+window.MEc=window.ME;window.ME=x=>MEc(x)||COURT.test(x.txt+' '+x.from);
+window.then=async f=>{while(!QDONE||!KDONE)await sleep(300);await f()};
+// go(/real senders to leave/, [next names], 'TAG'): queue every domain in the last reviewed dry() list as spoof, then dry() the next names. ~5 s per domain, ~3 s per name.
+window.go=(re,names,tag)=>{const l=Object.keys(DRY).filter(d=>!re.test(d)&&!EX.test(d)&&!SPOOF.has(d));runQ(l,'s');then(()=>dry(names,tag));return l.length};
+// Call read_console_messages once BEFORE the first scan: console tracking only starts at its first call.
+// Check at the end: read /f/folders/4 and list rows that match COURT or whose domain is not in SPOOF/BRAND.
