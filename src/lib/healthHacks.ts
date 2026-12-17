@@ -3,6 +3,12 @@
 export const YOUTUBE_CHANNEL = 'https://www.youtube.com/@SavePerson1/shorts'
 
 export const HEALTH_HACKS: { id: string; title: string; src?: string; poster?: string }[] = [
+  { id: 'qNfAex-Iwus', title: 'The 90-Second Rule for Stress' },
+  { id: 'NCn-DD6Ui98', title: 'Stop Paying $5 for Sprouts: Grow Them at Home' },
+  { id: 'Y4F9fmR6sXk', title: 'People Fly In From All Over the World for This Soup' },
+  { id: 'lAz7Zu5xpuk', title: 'Bounce to Better Health: The Benefits of Rebounding' },
+  { id: 'tVcxVnwFh2M', title: 'Stop Buying Chips: Make Crunchy Healthy Snacks Instead' },
+  { id: 'mQ8sgIYbJuc', title: 'Create a Magic Moment: Lessons from Victoria Falls' },
   { id: 'taught-in-every-school', title: 'This Should Be Taught in Every School', src: '/videos/health-hacks/taught-in-every-school.mp4', poster: '/videos/health-hacks/taught-in-every-school.jpg' },
   { id: 'sbaDLlly7XA', title: '10 Principles' },
   { id: 'gXyz5skHopE', title: 'Getting Ready for Firewalk: Change Your State' },

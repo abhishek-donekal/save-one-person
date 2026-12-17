@@ -25,7 +25,7 @@ export const HEALTH_TOPICS: HealthTopic[] = [
       'Simple, free ways to avoid and reduce stress: slow breathing, time outside, sleep, less caffeine and alcohol, and helping someone else. Short videos from Lauren Finkelstein.',
     intro:
       'Stress is called the silent killer for a reason. It builds up quietly, in your body and your mind. The good news: some of the best ways to calm down are free, and you can start in the next five minutes.',
-    videos: ['lMC6gGsQUcY', '3vb-8rkRXzg', 'LJXPljvwZ2U'],
+    videos: ['qNfAex-Iwus', 'lAz7Zu5xpuk', 'mQ8sgIYbJuc'],
     tips: [
       { title: 'Breathe slowly', text: 'Breathe in through your nose for a count of four, then breathe out even slower. A few slow breaths tell your body it is safe.' },
       { title: 'Get outside', text: 'A short walk, your backyard, a sunrise. Time in nature is one of the quickest ways to quiet your mind.' },
@@ -46,7 +46,7 @@ export const HEALTH_TOPICS: HealthTopic[] = [
       'Easy heart healthy foods to add to your plate: greens, beans, berries, nuts and seeds, whole grains and olive oil. Short videos from Lauren Finkelstein.',
     intro:
       'What you eat every day can help protect your heart. You do not need a perfect diet. Start by adding more real, plant-rich foods to the plate you already eat.',
-    videos: ['VVXYFd3R3XE', 'ZFT-lZN6FE4', 'yXMI88Gj--8'],
+    videos: ['Y4F9fmR6sXk', 'NCn-DD6Ui98', 'tVcxVnwFh2M'],
     tips: [
       { title: 'Leafy greens', text: 'Spinach, kale and other greens are full of vitamins, minerals and fiber.' },
       { title: 'Beans and lentils', text: 'Filling, full of fiber and protein, and cheap.' },
@@ -67,7 +67,7 @@ export const HEALTH_TOPICS: HealthTopic[] = [
       'How much water do you need each day? A simple guide to daily water, signs you need more, and easy ways to drink more. Short video from Lauren Finkelstein.',
     intro:
       'Water helps every part of your body work, including your kidneys, which filter your blood every day. Here is a simple guide to how much you need.',
-    videos: ['0Ism8fM1kC0', 'yXMI88Gj--8'],
+    videos: ['0Ism8fM1kC0', 'Y4F9fmR6sXk', 'lAz7Zu5xpuk'],
     tips: [
       { title: 'A simple daily guide', text: 'U.S. health experts say adult women need about 11.5 cups (2.7 liters) of fluid a day and men about 15.5 cups (3.7 liters), from all drinks and foods together.' },
       { title: 'Check your color', text: 'Pale yellow urine usually means you are drinking enough. Dark yellow means drink more.' },
