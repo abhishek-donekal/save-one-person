@@ -136,3 +136,9 @@ window.kscan=async(qs,t,tag,min)=>{KDONE=0;ALL={};for(const q of qs){const [kw,o
 // Checked on 151 deleted rows with those words: all promos. Use for store/brand promo addresses only (NOT airlines, hotels, banks, ticket sellers).
 window.KBs=/\bRe:|\bFwd?:|receipt|invoice|order ?_?(#|no\b|num|conf|has|is\b|was|ship|status|update|summary|detail|receiv|placed|history|pick)|(your|recent|my|this) (recent |last |new )?(orders?|reservations?|booking|tickets?|account|trip|flight|stay|ride|rental|purchase|subscription|membership|appointment|delivery|package|payment|visit)|payment|refund|security code|passcode|password|statement|save one person|donat|itinerar|confirm|check.?in\b|shipped|delivered|out for|tracking|renew|cancel|verif|boarding|appointment|reminder: your|policy|\bbill\b|\bdue\b|welcome|thank you|thanks for|customer service|return label/i;
 // To use: window.KB=KBs; then runQ([...],'b'). COUNTS can overcount when AOL shows "Unable to delete N messages" (ce.homeadvisor.com said 526, real 114) - trust the unread count / Recently Deleted read.
+// ===== Dec 17 02:13 run additions =====
+// Search results show a SHORTER preview than the folder list, so COURT can miss words there. Always re-check Recently Deleted in the folder view (/f/folders/4) before emptying.
+// rewardcamp.com (PHM Life store credit) and allyjewel.com (a person) were restored: never delete.
+window.KEEP17=/(^|\.)(rewardcamp|allyjewel)\.com$/;window.ME17=window.ME;window.ME=x=>ME17(x)||KEEP17.test(x.dom);
+// Best vein tonight: date-jump phrase scans of 2017-2019, e.g. kscan(['savings after:2017/09/01|dateAsc','mortgage after:2017/09/01|dateAsc','"your amazon order"|dateAsc'],9,'K2',1), then runQ the spoof domains (~5 s each, ~2-3 rows).
+// Bare after:DATE scans give mostly real mail (~450 rows in 13 s) - low yield.
