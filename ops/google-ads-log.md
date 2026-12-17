@@ -306,3 +306,15 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Not checked: keyword-level status (22 keywords held by the organ policy on Dec 15), Quality Scores.
 - NOTE: the "morning and night checkup" task prompt still says ads must never use saveoneperson.org. That is out of date; the approved domain is saveoneperson.org. Do not "fix" the ads back.
 - No changes made in Google Ads. CHIEF_OF_STAFF.md status updated.
+
+## 2026-12-17 daily check (scheduled run, ~10:30 AM ET, look only)
+- Gmail (last 4 days): no new message from Google Ads / Ad Grants support since Dec 15 (reactivation, plus the 1 disapproved sitelink email). No request from Google.
+- Ads UI (684-224-8625, Chrome): still ACTIVE, no deactivation banner (only the generic "Improve account security" prompt, not acted on).
+- Ads are showing: Nov 17-Dec 16 = 6 impressions (5 of them Dec 16), 1 click, CTR 16.67%, 0 conversions, $6.80. By campaign: Brand 2 impr / 1 click; Become a Living Kidney Donor 4 / 0; others 0.
+- **NEW, not found logged in ops/: a 5th live campaign, "Urgent Requests - Patients", $100/day**, bulk uploaded today ~6:36-6:38 AM account time (8:36-8:38 AM ET) by save1person1@gmail.com. Account budget total is now **$429/day**, above the $329/day limit in the task rules. No record of Lauren's OK found in ops/. Suggested fix, needs Lauren's YES: Children Need a Living Kidney Donor $100 -> $50 and Urgent Requests - Patients $100 -> $50 and Become a Living Kidney Donor stays $120, Year-End $80, Brand $29 = $329/day.
+- Also not logged here: Dec 16 bulk uploads of 31 phrase keywords (9:59 AM account time) and the "James Ellsworth" ad group in Become a Living Kidney Donor (11:36 AM account time).
+- Change history shows one ad created for James Ellsworth, Cleto Rodriguez and DJ Pavasaris (list only partly read); to check: 2 ads per ad group.
+- "Save One Person Brand" shows Eligible (Misconfigured): "Your website is missing a Google tag". The Google tag script does load on www.saveoneperson.org (checked in Chrome today), so this may be Google not having detected it yet. Not confirmed; recheck.
+- Still open from Dec 16: disapproved "Children Need Donors" sitelink, fix needs Lauren's YES. Not checked: keyword status, Quality Scores, ad-level disapprovals.
+- "Holiday Gifts That Give Back" is Paused.
+- No changes made in Google Ads (only the morning/night checkup task edits, after Lauren's YES).
