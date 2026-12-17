@@ -318,3 +318,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Still open from Dec 16: disapproved "Children Need Donors" sitelink, fix needs Lauren's YES. Not checked: keyword status, Quality Scores, ad-level disapprovals.
 - "Holiday Gifts That Give Back" is Paused.
 - No changes made in Google Ads (only the morning/night checkup task edits, after Lauren's YES).
+
+## Dec 17, 2026 (12:15 PM ET): health pages + new campaign
+- Live: /health/how-to-reduce-stress, /health/heart-healthy-foods, /health/how-much-water-should-i-drink-a-day (saveoneperson.org). Each has Lauren's Health Hack videos, tips, Save One Person Alert (Person of the Week), Save One Alert signup, org donate. Lauren approved.
+- New campaign "Health Tips - Save One Person": $100/day, Maximize conversions, Google search, en, United States. Ad groups: Reduce Stress, Heart Healthy Foods, Daily Water. Phrase + exact keywords, 1 RSA each. Upload: 53 rows, no errors.
+- Watch CTR morning/night; pause keywords under 4%. Never use "[name] kidney donor" keywords.
