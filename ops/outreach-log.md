@@ -632,3 +632,23 @@ Replies since last run: AlveoliX (info@alveolix.com, Dec 16) "Not interested sor
 
 ## Declined (add to list above)
 - 2026-12-16 AlveoliX (info@alveolix.com): declined sponsorship. DECLINED.
+
+## 2026-12-17 (Thu) — Save One Person units, MEDIA STATIONS ONLY (invite to start a recurring "Save One Person unit" segment; no fees; 15-min call; inline logo + "What X gains" + press footer; William link as donor example)
+10 Gmail drafts saved ~05:30 ET; waiting for Lauren's OK (nothing sent). Every email read on the outlet's own page; Gmail Sent + logs checked, none contacted before.
+| Date | Theme | Org | Contact | Email/form | Source URL | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-17 | Unit | WCAX Channel 3 (Burlington VT, Gray) | news team | news@wcax.com | https://www.wcax.com/about-us/contact-us | draft r4750410613104198602 |
+| 2026-12-17 | Unit | FOX10 News WALA (Mobile AL, Gray) | press releases/story ideas | news@fox10tv.com | https://www.fox10tv.com/about-us/contact-us | draft r3145431823791192618 |
+| 2026-12-17 | Unit | 12 On Your Side WWBT (Richmond VA, Gray) | assignment editor | newsroom@12onyourside.com | https://www.12onyourside.com/page/contact-us | draft r7196712254161281012 |
+| 2026-12-17 | Unit | WBRZ News 2 (Baton Rouge LA) | news tips/story ideas | news@wbrz.com | https://wbrz.com/got-a-news-tip- | draft r-3221568779091179167 |
+| 2026-12-17 | Unit | Iowa Public Radio | press releases/story ideas | news@iowapublicradio.org | https://iowapublicradio.org/contact | draft r8476321852708106804 |
+| 2026-12-17 | Unit | WTMJ Radio (Milwaukee, Good Karma) | newsroom (address is in the page's email link, hidden in the visible text) | wtmj-news-all@wtmj.com | https://wtmj.com/contact-us/ | draft r418271459426861658 |
+| 2026-12-17 | Unit | FOX 11 News WLUK (Green Bay WI, Sinclair) | news desk/press releases | fox11news@wluk.com | https://fox11online.com/on-fox-11/contact | draft r-3687149771931686294 |
+| 2026-12-17 | Unit | Honolulu Civil Beat (nonprofit news site) | editors | news@civilbeat.org | https://www.civilbeat.org/?p=1021376 | draft r-3695999570449104553 |
+| 2026-12-17 | Unit | Hawaii News Now (Honolulu, Gray) | Matt Piacente, News Director | Matt.Piacente@HawaiiNewsNow.com | https://www.hawaiinewsnow.com/hnn-news-department/ | draft r841129242085453718 |
+| 2026-12-17 | Unit | Spokane Public Radio (KPBX) | news department | news@kpbx.org | https://www.spokanepublicradio.org/contact-us | draft r-3229503484722377143 |
+Note: WAFB (same city as WBRZ) got a unit invite Dec 10; no reply so far. All 10 Dec 10 unit drafts were SENT (Gmail Sent, Dec 10 3:14 PM ET; only THE CITY auto-replied).
+Skipped, already in Gmail Sent: WHRO (Dec 8), WFAE (Oct 26), WBTV (Nov 8), WUWM (Nov 8), WLOX (Dec 7), Univision DC (Dec 7, REJECTED by their server). Also sent Dec 7-9 by another run as "Start a Save One Person Alert at ..." and not all logged here: WXYZ, CBS News Texas, KSAT 12, KARE 11, MPR News, KCRG, WDBJ7, First Alert 4, KKTV 11, WVLT, KWTX, FOX 12, Cleveland 19 (do not re-pitch).
+Ideas for later Thursdays (email read on own page, not contacted): WRKF Baton Rouge news@wrkf.org (https://www.wrkf.org/contact; third Baton Rouge outlet, so held). No usable email: WTOC Savannah, VPM Richmond (hidden).
+Re-offered: 6 Dec 16 podcast drafts + 10 Dec 15 3D drafts (still in Drafts, unsent). STILL HELD for Mon Dec 21: 9 Dec 14 Share-the-Alert drafts (Person of the Week wording must be fixed first).
+Replies since last run: Gates Foundation auto-reply (inbox not used for this; they ask for the Contact Us form); Sherwood Foundation auto-reply (office closed Dec 18 to Jan 4). BLOCKED: info@tepperfoundation.org (Dec 16). The Dec 15 patient request still has no reply in Gmail Sent; Lauren reminded.
