@@ -43,6 +43,7 @@ export default function Footer() {
           <div style={{ marginTop: 24, display: 'flex', flexDirection: 'column', gap: 4 }}>
             {[
               { href: '/urgent-requests', label: 'Urgent Requests' },
+              { href: '/save-one-alerts', label: 'Save One Alerts (Breaking News)' },
               { href: '/urgent-requests/submit', label: 'Share Your Story' },
               { href: '/success-stories', label: 'Success Stories' },
               { href: '/media', label: 'In The Media' },

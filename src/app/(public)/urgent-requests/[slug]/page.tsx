@@ -1,6 +1,8 @@
 import { seoTitle } from '@/lib/seoTitle'
 import type { Metadata } from 'next'
 import Image from 'next/image'
+import { alertFor } from '@/lib/saveOneAlerts'
+import SaveOneAlertVideo from '@/components/ui/SaveOneAlertVideo'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
@@ -97,6 +99,15 @@ export default async function UrgentRequestPage({ params }: Props) {
 
       <div className="page-content">
         <div className="container-md">
+          {alertFor(slug) && (
+            <div style={{ maxWidth: 380, margin: '0 auto 48px' }}>
+              <SaveOneAlertVideo a={alertFor(slug)!} showStoryLink={false} />
+              <p style={{ textAlign: 'center', marginTop: 12, fontSize: 14 }}>
+                <Link href="/save-one-alerts" style={{ fontWeight: 600 }}>Watch all Save One Alerts →</Link>
+              </p>
+            </div>
+          )}
+
           {req.image_url && (
             <div style={{ borderRadius: 'var(--r-3xl)', overflow: 'hidden', marginBottom: 48, boxShadow: 'var(--shadow-soft)' }}>
               <Image

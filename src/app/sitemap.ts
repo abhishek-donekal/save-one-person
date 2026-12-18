@@ -16,6 +16,7 @@ const STATIC_ROUTES: { path: string; changeFrequency: MetadataRoute.Sitemap[numb
   { path: '/health-hacks', changeFrequency: 'weekly', priority: 0.6 },
   { path: '/success-stories', changeFrequency: 'weekly', priority: 0.8 },
   { path: '/media', changeFrequency: 'weekly', priority: 0.6 },
+  { path: '/save-one-alerts', changeFrequency: 'weekly', priority: 0.8 },
   { path: '/video', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/future', changeFrequency: 'monthly', priority: 0.5 },
   { path: '/blog', changeFrequency: 'weekly', priority: 0.6 },

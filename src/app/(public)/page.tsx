@@ -9,6 +9,8 @@ import { createClient } from '@/lib/supabase/server'
 import { FEATURED_REQUESTS } from '@/lib/featuredRequests'
 import { ORG_EIN } from '@/lib/org'
 import { liveImage } from '@/lib/imageFocus'
+import { SAVE_ONE_ALERTS } from '@/lib/saveOneAlerts'
+import SaveOneAlertVideo from '@/components/ui/SaveOneAlertVideo'
 
 export const metadata: Metadata = {
   title: { absolute: 'Save One Person — Help Someone Find a Living Kidney Donor' },
@@ -182,6 +184,25 @@ export default async function HomePage() {
           <YouTubeSubscribe />
         </div>
       </section>
+
+      {/* ── LATEST SAVE ONE ALERT ── */}
+      {SAVE_ONE_ALERTS[0] && (
+        <section style={{ paddingTop: 0, paddingBottom: 72 }}>
+          <div className="container" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 32, alignItems: 'center' }}>
+            <div style={{ maxWidth: 340, width: '100%', justifySelf: 'center' }}>
+              <SaveOneAlertVideo a={SAVE_ONE_ALERTS[0]} />
+            </div>
+            <div>
+              <div className="section-label" style={{ color: '#b91c1c' }}>🚨 Latest Save One Alert</div>
+              <h2 className="display" style={{ marginTop: 8 }}>{SAVE_ONE_ALERTS[0].headline}</h2>
+              <p style={{ marginTop: 14, fontSize: 17, color: 'var(--muted)', lineHeight: 1.7 }}>
+                Every week we put one person who needs a living donor in the news. Watch, then share it with three people.
+              </p>
+              <Link href="/save-one-alerts" className="btn btn-emerald" style={{ marginTop: 20 }}>Watch All Save One Alerts</Link>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ── HELP THEM NOW ── */}
       {spotlight.length > 0 && (
