@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { createClient } from '@/lib/supabase/server'
 import { MediaCardView, type MediaCard } from './MediaCards'
+import YouTubeFacade from '@/components/ui/YouTubeFacade'
 import { PRESS_CLIPS, CLIP_FOR_MEDIA_SLUG } from '@/lib/pressClips'
 
 function youtubeThumb(url: string | null): string | null {
@@ -118,13 +119,7 @@ export default async function MediaPage() {
             </div>
           </div>
           <div className="media-hero-video">
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/aVic2Qqg5QY?rel=0"
-              title="PIX11 Unsung Hero: Lauren Finkelstein"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-              loading="lazy"
-            />
+            <YouTubeFacade id="aVic2Qqg5QY" poster="https://i.ytimg.com/vi/aVic2Qqg5QY/hq1.jpg" title="PIX11 Unsung Hero: Lauren Finkelstein" />
             <div className="media-hero-caption">PIX11 names Lauren Finkelstein an Unsung Hero</div>
           </div>
         </div>
