@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { createClient } from '@/lib/supabase/server'
 import { MediaCardView, type MediaCard } from './MediaCards'
+import { PRESS_CLIPS, CLIP_FOR_MEDIA_SLUG } from '@/lib/pressClips'
 
 function youtubeThumb(url: string | null): string | null {
   if (!url) return null
@@ -52,6 +53,11 @@ export default async function MediaPage() {
     'andy-garcia-saves-lives-with-us': 'https://img.youtube.com/vi/R_jTjcJyo4Y/hq1.jpg',
     'michael-rapaport-endorses-saving-lives-through-the-media': 'https://img.youtube.com/vi/o_IuYMbjO2c/hq2.jpg',
   }
+  // Lauren (Dec 18): real press clippings from her press file replace stock photos.
+  for (const [mslug, cslug] of Object.entries(CLIP_FOR_MEDIA_SLUG)) {
+    const c = PRESS_CLIPS.find((x) => x.slug === cslug)
+    if (c) THUMB_OVERRIDES[mslug] = c.image
+  }
   const items = (media || []) as MediaItem[]
   const cards: MediaCard[] = items.map((m) => ({
     id: m.id,
@@ -71,6 +77,11 @@ export default async function MediaPage() {
     { id: 'yt-EBBlcr1IhrY', title: 'Help Me Howard: Alex Dwek Shares His Daughter\u2019s Story', outlet: 'PIX11', type: 'tv', href: yt('EBBlcr1IhrY'), thumb: 'https://img.youtube.com/vi/EBBlcr1IhrY/hqdefault.jpg', featured: false },
     { id: 'yt-Vte9KuQuMXs', title: 'Saving Lives on Oprah', outlet: 'Oprah', type: 'tv', href: yt('Vte9KuQuMXs'), thumb: 'https://img.youtube.com/vi/Vte9KuQuMXs/hqdefault.jpg', featured: false },
   ]
+  const mapped = new Set(Object.values(CLIP_FOR_MEDIA_SLUG))
+  for (const c of PRESS_CLIPS) {
+    if (mapped.has(c.slug)) continue
+    cards.push({ id: `press-${c.slug}`, title: c.title, outlet: c.outlet, type: 'article', href: `/media/press/${c.slug}`, thumb: c.image, featured: false })
+  }
   const seen = new Set(cards.map((c) => c.thumb || ''))
   for (const e of EXTRA_TV) if (!seen.has(e.thumb || '')) cards.push(e)
   // Lauren (Nov 23): use real frames from the broadcasts instead of the cartoon title cards.
@@ -89,7 +100,7 @@ export default async function MediaPage() {
     { id: 'radio', label: 'Radio & Podcasts', title: 'On the radio and in podcasts.', items: cards.filter((c) => c.type === 'interview' || c.type === 'podcast').sort(byFeatured) },
     { id: 'articles', label: 'Articles', title: 'In newspapers and magazines.', items: cards.filter((c) => c.type === 'article').sort(byFeatured) },
   ].filter((sec) => sec.items.length > 0)
-  const OUTLETS = ['PIX11', 'NY1 News', 'FOX 5', '1010 WINS', 'WWOR Radio', 'eHealth Radio', 'Tony Robbins Podcast', 'National Enquirer', 'Our Town', 'ShoutoutMiami', 'NYC Mayor\u2019s Office']
+  const OUTLETS = ['PIX11', 'NY1 News', 'FOX 5', '1010 WINS', 'WWOR Radio', 'eHealth Radio', 'Tony Robbins Podcast', 'National Enquirer', 'Star Magazine', 'Cosmopolitan', 'Our Town', 'ShoutoutMiami', 'NYC Mayor\u2019s Office']
 
   return (
     <>

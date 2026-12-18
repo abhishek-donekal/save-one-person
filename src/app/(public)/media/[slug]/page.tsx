@@ -6,6 +6,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import SharePanel from '@/components/ui/SharePanel'
+import { PRESS_CLIPS, CLIP_FOR_MEDIA_SLUG } from '@/lib/pressClips'
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -67,6 +68,7 @@ export default async function MediaDetailPage({ params }: Props) {
   if (!item) notFound()
 
   const ytId = youtubeId(item.video_url)
+  const clip = PRESS_CLIPS.find((c) => c.slug === CLIP_FOR_MEDIA_SLUG[slug])
   const paragraphs = articleParagraphs(item.body)
   const dateStr = item.published_date
     ? new Date(item.published_date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
@@ -99,6 +101,10 @@ export default async function MediaDetailPage({ params }: Props) {
                 style={{ width: '100%', height: '100%', border: 0 }}
               />
             </div>
+          ) : clip ? (
+            <a href={clip.image} target="_blank" rel="noopener noreferrer" style={{ display: 'block', borderRadius: 'var(--r-3xl)', overflow: 'hidden', marginBottom: 40, boxShadow: 'var(--shadow-soft)', background: '#fff' }}>
+              <Image src={clip.image} alt={`${clip.outlet}: ${clip.title}`} width={clip.w} height={clip.h} sizes="(max-width: 896px) 100vw, 896px" style={{ width: '100%', height: 'auto' }} />
+            </a>
           ) : item.thumbnail_url ? (
             <div style={{ borderRadius: 'var(--r-3xl)', overflow: 'hidden', marginBottom: 40, boxShadow: 'var(--shadow-soft)' }}>
               <Image
