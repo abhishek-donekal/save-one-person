@@ -17,7 +17,7 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
     q: 'How do I submit my story or a loved one’s story?',
     a: (
       <>
-        Visit our <Link href="/urgent-requests/submit" style={{ color: 'var(--emerald)', fontWeight: 600 }}>Post an Urgent Need</Link> page and fill out the form with a photo, the patient’s story, and contact information. You can also email us directly at <a href="mailto:save1person1@gmail.com" style={{ color: 'var(--emerald)', fontWeight: 600 }}>save1person1@gmail.com</a>. Approved stories are published on our site and shared with our media partners.
+        Visit our <Link href="/urgent-requests/submit" style={{ color: 'var(--emerald)', fontWeight: 600 }}>Post an Urgent Need</Link> page and fill out the form with a photo, the patient’s story, and contact information. You can also email us directly at <a href="/contact" style={{ color: 'var(--emerald)', fontWeight: 600 }}>save1person1@gmail.com</a>. Approved stories are published on our site and shared with our media partners.
       </>
     ),
   },
@@ -37,7 +37,7 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
     q: 'How do I become a living donor?',
     a: (
       <>
-        Thank you for considering this life-saving gift. The easiest first step is to join our <Link href="/become-a-donor" style={{ color: 'var(--emerald)', fontWeight: 600 }}>living kidney donor list</Link> (signing up never commits you). You can also reach out through our <Link href="/contact" style={{ color: 'var(--emerald)', fontWeight: 600 }}>Contact</Link> page or email <a href="mailto:save1person1@gmail.com" style={{ color: 'var(--emerald)', fontWeight: 600 }}>save1person1@gmail.com</a> and we will help connect you with the patient’s transplant team or the appropriate donor registry. Living donation and bone marrow registration are always coordinated through licensed medical professionals.
+        Thank you for considering this life-saving gift. The easiest first step is to join our <Link href="/become-a-donor" style={{ color: 'var(--emerald)', fontWeight: 600 }}>living kidney donor list</Link> (signing up never commits you). You can also reach out through our <Link href="/contact" style={{ color: 'var(--emerald)', fontWeight: 600 }}>Contact</Link> page or email <a href="/contact" style={{ color: 'var(--emerald)', fontWeight: 600 }}>save1person1@gmail.com</a> and we will help connect you with the patient’s transplant team or the appropriate donor registry. Living donation and bone marrow registration are always coordinated through licensed medical professionals.
       </>
     ),
   },
@@ -109,7 +109,7 @@ const FAQS: { q: string; a: React.ReactNode }[] = [
     q: 'Can my organization or media outlet partner with Save One Person?',
     a: (
       <>
-        Absolutely. We are always looking for media partners and sponsors to help amplify life-saving stories. Email <a href="mailto:save1person1@gmail.com?subject=Partnership%20Inquiry" style={{ color: 'var(--emerald)', fontWeight: 600 }}>save1person1@gmail.com</a> or see our <Link href="/partners" style={{ color: 'var(--emerald)', fontWeight: 600 }}>Partners</Link> page.
+        Absolutely. We are always looking for media partners and sponsors to help amplify life-saving stories. Email <a href="/contact?subject=Partnership%20Inquiry" style={{ color: 'var(--emerald)', fontWeight: 600 }}>save1person1@gmail.com</a> or see our <Link href="/partners" style={{ color: 'var(--emerald)', fontWeight: 600 }}>Partners</Link> page.
       </>
     ),
   },

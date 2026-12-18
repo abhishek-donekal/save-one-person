@@ -113,7 +113,7 @@ export default async function HomePage() {
                 </svg>
               </a>
               <a href="https://save-one-person-inc.kit.com/5c129162dc" target="_blank" rel="noopener noreferrer" className="btn btn-ghost">Free Living Kidney Donor Guide</a>
-              <a href="mailto:save1person1@gmail.com?subject=Partnership%20Inquiry" className="btn btn-ghost">Partner With Us</a>
+              <a href="/contact?subject=Partnership%20Inquiry" className="btn btn-ghost">Partner With Us</a>
             </div>
           </RevealOnScroll>
 
@@ -124,7 +124,7 @@ export default async function HomePage() {
                 <div className="value font-display">Lauren Finkelstein</div>
                 <div className="sub">Save One Person</div>
               </div>
-              <a href="mailto:save1person1@gmail.com" className="hero-card glass">
+              <a href="/contact" className="hero-card glass">
                 <div className="label">Email</div>
                 <div className="value font-display" style={{ fontSize: 15 }}>save1person1@gmail.com</div>
                 <div className="sub">Reach out anytime</div>
@@ -389,8 +389,8 @@ export default async function HomePage() {
             {[
               { tag: 'Save a Life', title: 'Be A Living Donor', body: 'Give a kidney, part of your liver or bone marrow. Join our donor list and we\u2019ll reach out when someone needs you. Signing up never commits you.', cta: 'Sign Up to Be a Donor →', href: '/become-a-donor', external: false },
               { tag: 'Give', title: 'Donate', body: 'Your tax-deductible contribution helps expand our reach and tell more life-saving stories.', cta: 'Donate Now →', href: DONATE_URL, external: false },
-              { tag: 'Connect', title: 'Make An Introduction', body: 'Know someone in media, healthcare, philanthropy, technology, entertainment, or business? Introductions help save lives.', cta: 'Email Lauren →', href: 'mailto:save1person1@gmail.com', external: false },
-              { tag: 'Amplify', title: 'Become A Partner', body: 'Organizations and companies can help amplify life-saving messages and expand our impact.', cta: 'Partner With Us →', href: 'mailto:save1person1@gmail.com?subject=Partnership%20Inquiry', external: false },
+              { tag: 'Connect', title: 'Make An Introduction', body: 'Know someone in media, healthcare, philanthropy, technology, entertainment, or business? Introductions help save lives.', cta: 'Email Lauren →', href: '/contact', external: false },
+              { tag: 'Amplify', title: 'Become A Partner', body: 'Organizations and companies can help amplify life-saving messages and expand our impact.', cta: 'Partner With Us →', href: '/contact?subject=Partnership%20Inquiry', external: false },
               { tag: 'Involve', title: 'Volunteer', body: 'Give your time and talent. Join the mission and help us reach more people who are waiting for a match.', cta: 'Get Involved →', href: '/contact', external: false },
             ].map((card, i) => (
               <RevealOnScroll key={card.tag} delay={(i + 1) * 80}>
@@ -486,7 +486,7 @@ export default async function HomePage() {
               </RevealOnScroll>
               <RevealOnScroll delay={200}>
                 <div className="founder-btns">
-                  <a href="mailto:save1person1@gmail.com" className="btn btn-ghost" style={{ borderColor: 'var(--border)', color: 'var(--navy)' }}>Email Lauren</a>
+                  <a href="/contact" className="btn btn-ghost" style={{ borderColor: 'var(--border)', color: 'var(--navy)' }}>Email Lauren</a>
                 </div>
               </RevealOnScroll>
             </div>
@@ -549,7 +549,7 @@ export default async function HomePage() {
               <Link href="/urgent-requests/submit" className="btn btn-emerald" style={{ padding: '16px 32px', fontSize: 14, letterSpacing: '0.1em' }}>
                 Share Your Story →
               </Link>
-              <a href="mailto:save1person1@gmail.com?subject=My%20Story" className="btn btn-ghost" style={{ padding: '16px 32px', fontSize: 14, letterSpacing: '0.1em', borderColor: 'rgba(255,255,255,0.4)', color: 'white' }}>
+              <a href="/contact?subject=My%20Story" className="btn btn-ghost" style={{ padding: '16px 32px', fontSize: 14, letterSpacing: '0.1em', borderColor: 'rgba(255,255,255,0.4)', color: 'white' }}>
                 Email Us Directly
               </a>
               <a href="https://save-one-person-inc.kit.com/5c129162dc" target="_blank" rel="noopener noreferrer" className="btn btn-ghost" style={{ padding: '16px 32px', fontSize: 14, letterSpacing: '0.1em', borderColor: 'rgba(255,255,255,0.4)', color: 'white' }}>
@@ -695,7 +695,7 @@ export default async function HomePage() {
           <RevealOnScroll delay={200}>
             <div className="cta-btns">
               <a href={DONATE_URL} className="btn btn-emerald" style={{ padding: '16px 32px', fontSize: 14, letterSpacing: '0.18em' }}>Donate Now</a>
-              <a href="mailto:save1person1@gmail.com?subject=Partnership%20Inquiry" className="btn btn-ghost" style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.25)', padding: '16px 32px', fontSize: 14, letterSpacing: '0.18em' }}>Partner With Us</a>
+              <a href="/contact?subject=Partnership%20Inquiry" className="btn btn-ghost" style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.25)', padding: '16px 32px', fontSize: 14, letterSpacing: '0.18em' }}>Partner With Us</a>
             </div>
           </RevealOnScroll>
         </div>

@@ -39,7 +39,7 @@ const WAYS = [
     label: 'Conecta',
     title: 'Haz una presentación',
     text: '¿Conoces a alguien en los medios, la salud, la filantropía, la tecnología o los negocios? Una presentación puede salvar vidas.',
-    href: 'mailto:save1person1@gmail.com',
+    href: '/contact',
     cta: 'Escríbele a Lauren →',
   },
   {
@@ -145,7 +145,7 @@ export default function SpanishHomePage() {
               todas las pruebas y decisiones médicas.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, marginTop: 20 }}>
-              <a className="btn btn-emerald" href="mailto:save1person1@gmail.com">save1person1@gmail.com</a>
+              <a className="btn btn-emerald" href="/contact">save1person1@gmail.com</a>
             </div>
             <p style={{ marginTop: 16, fontSize: 13, color: 'var(--muted)' }}>
               Save One Person comparte historias y hace presentaciones. No damos consejos médicos: para preguntas médicas,

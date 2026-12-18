@@ -20,7 +20,7 @@ export default function MiracleMakerThanks() {
         </p>
         <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--muted)', marginTop: 12 }}>
           Save One Person is a 501(c)(3) nonprofit. To change or cancel your monthly gift at any time, just reply to your receipt email or write to{' '}
-          <a href="mailto:save1person1@gmail.com" style={{ color: 'var(--emerald)', fontWeight: 700 }}>save1person1@gmail.com</a>.
+          <a href="/contact" style={{ color: 'var(--emerald)', fontWeight: 700 }}>save1person1@gmail.com</a>.
         </p>
         <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginTop: 28 }}>
           <Link href="/urgent-requests" className="btn btn-emerald">Meet the people we&rsquo;re helping</Link>

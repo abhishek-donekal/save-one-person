@@ -23,7 +23,7 @@ export default function DonationThanks() {
         </p>
         <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--muted)', marginTop: 12 }}>
           Save One Person is a 501(c)(3) nonprofit. Questions? Write to{' '}
-          <a href="mailto:save1person1@gmail.com" style={{ color: 'var(--emerald)', fontWeight: 700 }}>save1person1@gmail.com</a>.
+          <a href="/contact" style={{ color: 'var(--emerald)', fontWeight: 700 }}>save1person1@gmail.com</a>.
         </p>
         <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginTop: 28 }}>
           <Link href="/urgent-requests" className="btn btn-emerald">Meet the people we&rsquo;re helping</Link>

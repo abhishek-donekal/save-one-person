@@ -53,7 +53,7 @@ export default function DonateYourBirthday() {
             <h2 style={{ fontSize: 22, fontWeight: 800, color: 'var(--navy)', margin: '0 0 8px' }}>Where the money goes</h2>
             <p style={{ margin: 0, fontSize: 16, lineHeight: 1.7, color: 'var(--muted)' }}>
               Save One Person is a 501(c)(3) nonprofit (EIN {ORG_EIN}). We use TV, radio and social media to share the stories of people who need a living kidney donor, so the right person sees them. Gifts are tax-deductible. Questions? Email{' '}
-              <a href="mailto:save1person1@gmail.com" style={{ color: 'var(--emerald)', fontWeight: 700 }}>save1person1@gmail.com</a>.
+              <a href="/contact" style={{ color: 'var(--emerald)', fontWeight: 700 }}>save1person1@gmail.com</a>.
             </p>
           </section>
 

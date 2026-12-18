@@ -29,7 +29,7 @@ export default function ContactPage() {
               <h2 className="display" style={{ marginTop: 16, marginBottom: 32 }}>Lauren Finkelstein</h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
                 {[
-                  { icon: '✉️', label: 'Email', value: 'save1person1@gmail.com', href: 'mailto:save1person1@gmail.com', external: false },
+                  { icon: '✉️', label: 'Email', value: 'save1person1@gmail.com', href: '#contact-form', external: false },
                   { icon: '🌐', label: 'Website', value: 'saveonepersonnow.org', href: 'https://saveoneperson.org', external: true },
                 ].map((item) => (
                   <a key={item.label} href={item.href} target={item.external ? '_blank' : undefined} rel={item.external ? 'noopener noreferrer' : undefined} className="hover-border-emerald" style={{ display: 'flex', gap: 16, alignItems: 'flex-start', padding: 20, border: '1.5px solid var(--border)', borderRadius: 'var(--r-2xl)', background: 'var(--white)', textDecoration: 'none' }}>
@@ -65,7 +65,7 @@ export default function ContactPage() {
             <div>
               <div className="section-label">Send a Message</div>
               <h2 className="display" style={{ marginTop: 16, marginBottom: 32 }}>Get In Touch</h2>
-              <ContactForm />
+              <div id="contact-form" style={{ scrollMarginTop: 100 }}><ContactForm /></div>
             </div>
           </div>
         </div>

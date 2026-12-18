@@ -77,7 +77,7 @@ export default function TwelveMiraclesPage() {
             <p style={{ margin: '0 0 12px', fontSize: 16, lineHeight: 1.7, color: 'var(--muted)' }}>
               Your business name and logo go on that day’s video, email and posts: “Today’s miracle is brought to you by [your business].” Days are first come, first served.
             </p>
-            <a href="mailto:save1person1@gmail.com?subject=Sponsor%20a%20day%20of%2012%20Days%20of%20Miracles" className="btn btn-emerald">Hold a day for my business</a>
+            <a href="/contact?subject=Sponsor%20a%20day%20of%2012%20Days%20of%20Miracles" className="btn btn-emerald">Hold a day for my business</a>
           </section>
 
           <section style={{ padding: 28, borderRadius: 20, background: '#eef7f3', border: '1.5px solid #cfe7dc', marginBottom: 48 }}>

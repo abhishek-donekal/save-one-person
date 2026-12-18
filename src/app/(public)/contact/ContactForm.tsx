@@ -1,13 +1,21 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { emailLauren } from '@/lib/notify'
 import { trackFormConversion } from '@/lib/adsConversion'
+
+const SUBJECTS = ['I Need Help Finding a Donor', 'Partnership Inquiry', 'Media / Press Inquiry', 'Donation Question', 'Volunteer', 'Other']
 
 export default function ContactForm() {
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '', website: '' })
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle')
   const [errMsg, setErrMsg] = useState('')
+
+  // Buttons around the site link here as /contact?subject=...; prefill it.
+  useEffect(() => {
+    const s = new URLSearchParams(window.location.search).get('subject')
+    if (s) setForm((f) => ({ ...f, subject: f.subject || s.slice(0, 200) }))
+  }, [])
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -88,6 +96,7 @@ export default function ContactForm() {
           <option>Donation Question</option>
           <option>Volunteer</option>
           <option>Other</option>
+          {form.subject && !SUBJECTS.includes(form.subject) && <option>{form.subject}</option>}
         </select>
       </div>
       <div className="form-field">
@@ -115,7 +124,7 @@ export default function ContactForm() {
         {status === 'sending' ? 'Sending…' : 'Send Message'}
       </button>
       <p style={{ marginTop: 12, fontSize: 12, color: 'var(--muted)', textAlign: 'center' }}>
-        Or email directly: <a href="mailto:save1person1@gmail.com" style={{ color: 'var(--emerald)' }}>save1person1@gmail.com</a>
+        Every message goes straight to Lauren&apos;s inbox. You can also write to <span style={{ color: 'var(--emerald)', userSelect: 'all' }}>save1person1@gmail.com</span>
       </p>
     </form>
   )

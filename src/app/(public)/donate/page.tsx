@@ -68,7 +68,7 @@ export default function DonatePage() {
                 <p style={{ fontSize: 15, color: 'var(--muted)', marginBottom: 16 }}>
                   Contact Lauren directly to discuss major gifts, stock donations, or other ways to contribute.
                 </p>
-                <a href="mailto:save1person1@gmail.com" style={{ fontSize: 14, fontWeight: 600, color: 'var(--emerald)' }}>save1person1@gmail.com</a>
+                <a href="/contact" style={{ fontSize: 14, fontWeight: 600, color: 'var(--emerald)' }}>save1person1@gmail.com</a>
               </div>
             </div>
 
@@ -95,7 +95,7 @@ export default function DonatePage() {
                 <h3 style={{ fontSize: 18, fontWeight: 800, color: 'var(--navy)', margin: '0 0 8px' }}>Gifts of stock</h3>
                 <p style={{ fontSize: 14, lineHeight: 1.7, color: 'var(--muted)', margin: 0 }}>
                   Giving appreciated stock can be a tax-smart way to give. Email{' '}
-                  <a href="mailto:save1person1@gmail.com?subject=Stock%20gift%20to%20Save%20One%20Person" style={{ color: 'var(--emerald)', fontWeight: 700 }}>save1person1@gmail.com</a>{' '}
+                  <a href="/contact?subject=Stock%20gift%20to%20Save%20One%20Person" style={{ color: 'var(--emerald)', fontWeight: 700 }}>save1person1@gmail.com</a>{' '}
                   and we&rsquo;ll send transfer instructions. Please check with your tax advisor about your situation.
                 </p>
               </div>
