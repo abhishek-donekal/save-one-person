@@ -31,7 +31,7 @@ const FOUNDER: Person = {
     'Lauren Finkelstein founded Save One Person to bridge a gap she saw firsthand: there are people who would step forward to save a life if they only knew someone needed them. Through television, radio, podcasts, social media, and digital channels, Save One Person broadcasts the stories of patients searching for living kidney donors, living liver donors, bone marrow matches, and other life-saving medical miracles.',
     'Her conviction is simple: media is the most powerful tool we have. One story can reach millions. One introduction can save a life.',
   ],
-  link: { label: 'Contact Lauren', href: 'mailto:save1person1@gmail.com' },
+  link: { label: 'Contact Lauren', href: '/contact' },
 }
 
 const MENTOR: Person = {

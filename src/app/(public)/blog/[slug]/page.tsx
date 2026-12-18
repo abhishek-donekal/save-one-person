@@ -148,7 +148,7 @@ export default async function BlogPostPage({ params }: Props) {
 
           <div style={{ marginTop: 48, paddingTop: 40, borderTop: '1px solid var(--border)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 16 }}>
             <Link href="/blog" style={{ fontSize: 14, fontWeight: 600, color: 'var(--muted)' }}>← All Posts</Link>
-            <a href="mailto:save1person1@gmail.com" className="btn btn-emerald" style={{ padding: '10px 20px', fontSize: 13 }}>Contact Lauren</a>
+            <a href="/contact" className="btn btn-emerald" style={{ padding: '10px 20px', fontSize: 13 }}>Contact Lauren</a>
           </div>
         </div>
       </div>

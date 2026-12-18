@@ -71,7 +71,7 @@ export default async function UrgentRequestsPage() {
                 Check back soon, or reach out to Lauren if you know someone who needs help.
               </p>
               <div style={{ marginTop: 32, display: 'flex', gap: 12, justifyContent: 'center' }}>
-                <a href="mailto:save1person1@gmail.com" className="btn btn-emerald" style={{ padding: '14px 28px' }}>Contact Lauren</a>
+                <a href="/contact" className="btn btn-emerald" style={{ padding: '14px 28px' }}>Contact Lauren</a>
               </div>
             </div>
           ) : (
@@ -120,7 +120,7 @@ export default async function UrgentRequestsPage() {
                           <Link href={`/urgent-requests/${req.slug}`} className="btn btn-emerald" style={{ padding: '12px 24px', fontSize: 13 }}>
                             Read Their Story
                           </Link>
-                          <a href="mailto:save1person1@gmail.com" className="btn btn-ghost" style={{ borderColor: 'var(--border)', color: 'var(--navy)', padding: '12px 24px', fontSize: 13 }}>
+                          <a href="/contact" className="btn btn-ghost" style={{ borderColor: 'var(--border)', color: 'var(--navy)', padding: '12px 24px', fontSize: 13 }}>
                             Help Now
                           </a>
                         </div>
