@@ -23,6 +23,7 @@ Sent list (Hannah, Raylin, Heather) to Chaya at kidneymitzvah@aol.com Dec 13 (La
 ## Other people who wrote in (not form sign-ups)
 | Date | Who | What | Status |
 |---|---|---|---|
+| Dec 17, 2026 11:43 AM | Blane Bachelor (address in the admin@ inbox) | Reply to the Dec 17 James Ellsworth Save One Alert: "Remove me from this list" | Told Lauren Dec 17; needs to be unsubscribed in Kit (waiting for her OK). No reply sent. Do not email again |
 | Dec 16, 2026 2:35 AM | AlveoliX (info@alveolix.com) | Reply to Dec 15 sponsorship letter: not interested | Told Lauren Dec 16; no reply sent. Do not contact again |
 | Dec 14, 2026 10:25 AM | Yankees Community Relations (community@yankees.com) | Reply to Dec 11 pitch: thanks, will reach out if an opportunity arises | Told Lauren Dec 14; no reply sent |
 | Dec 13, 2026 4:00 AM | Zhong-Lin Lu (zhonglin@nyu.edu) | Sent his photo (IMG_4154_Original.jpeg); asks for social/media sharing | Told Lauren Dec 14; no reply sent yet |
@@ -32,3 +33,5 @@ Daily check Dec 14 7:50 PM: no new donor sign-ups, contact messages or urgent-re
 Daily check Dec 15 7:50 PM: 1 new urgent-request draft (R.D., above); no new donor sign-ups or contact messages; admin@ mailbox only auto-replies/bounces.
 
 Daily check Dec 16 7:50 PM: no new donor sign-ups, contact messages or urgent-request drafts (R.D. still a draft, waiting for Lauren's OK); admin@ mailbox only auto-replies/bounces, nothing since Dec 14; Gmail: AlveoliX reply (above).
+
+Daily check Dec 17 7:50 PM: no new donor sign-ups, contact messages or urgent-request drafts. R.D. (Dec 15) still a draft with no reply sent, waiting for Lauren's OK. Mariame Guilavogui's page shows as DRAFT in the admin (it was live Dec 2); asked Lauren if that was on purpose. admin@ mailbox: 1 real person (Blane Bachelor, above), the rest auto-replies/bounces.
