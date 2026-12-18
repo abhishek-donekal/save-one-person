@@ -670,3 +670,19 @@ Replies: Yankees Community Relations (Dec 14): "will be sure to reach out if an 
 Conclusion (5th time): cold-email pool of major philanthropists is used up; asked Lauren whether Fridays should switch.
 - 2026-12-18 ~7:00 AM ET: Lauren OK'd "all the outreach emails". SENT 29, one at a time: 3 philanthropists (Dec 18), 10 units (Dec 17), 6 podcasts (Dec 16), 10 3D partners (Dec 15). Also SENT the thank-you reply to Yankees Community Relations. Not sent: 9 Dec 14 Share-the-Alert drafts (held, wording), sponsor/tee/other tasks' drafts (not part of this list).
 - 2026-12-18 ~7:00 AM ET: Lauren asked for the Dec 15 website request (Riyanshi Das, nkr.org/KKP525) to go on Urgent Requests, be Person of the Week for Dec 21 and lead Monday's newsletter (show her first). NOT BUILT YET: work was stopped by Lauren, waiting for her go-ahead and, if possible, the photo file. No reply sent to the mother yet. Leave the child's school name off everything.
+
+## 2026-12-18 (Fri, Lauren asked) — 3D organ-printing partners, "trusted source on our website" angle (3D Innovation Partner $5,000/3 mo)
+Gmail DRAFTS ~11:30 AM ET, white logo inline, "What X gains" + press footer, signed save1person1@gmail.com only. Not sent: waiting for Lauren's OK. Checked Gmail Sent + logs: none contacted before (eGenesis skipped: contacted 3x, media@ bounced).
+| Date | Theme | Org | Contact | Email | Source | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-18 | 3D | Matricelf (3D-printed spinal cord implants from patient's own cells, Israel) | general | info@matricelf.com | https://www.matricelf.com/ (Cloudflare-decoded) | draft r57945011342012555 |
+| 2026-12-18 | 3D | Ossiform (3D-printed living bone implants, Denmark) | general | info@ossiform.com | https://ossiform.com/ (Cloudflare-decoded) | draft r8839178055301982363 |
+| 2026-12-18 | 3D | Advanced Solutions Life Sciences (BioAssemblyBot) | James Hoying | jhoying@advancedsolutions.com | https://arpa-h.gov/explore-funding/programs/print/teaming | draft r4552383625474828670 |
+| 2026-12-18 | 3D | IVIVA Medical (bioartificial kidney, KidneyX winner) | Gavin Mathis (media contact, Prime Movers Lab) | gavin@primemoverslab.com | prnewswire KidneyX release (decoded) | draft r-1702439362998932935 |
+| 2026-12-18 | 3D | UPM Biomedicals (GrowInk bioinks, Finland) | UPM Media Relations | media@upm.com | https://www.upm.com/news-and-stories/releases/2021/03/upm-biomedicals-and-cellink-form-collaboration-for-groundbreaking-3d-bioprinting-developments/ | draft r7966930539159371188 |
+| 2026-12-18 | 3D | Auxilium Biotechnologies (fast 3D bioprinting) | Isac Lazarovits | Isac@auxiliumbio.com | ARPA-H PRINT teaming | draft r8280361799146162325 |
+| 2026-12-18 | 3D | Cytoink Solutions (bioprinted organ models) | Martin Tomov | martin@cytoink.com | ARPA-H PRINT teaming | draft r2035530175202048864 |
+| 2026-12-18 | 3D | 3D BioLabs (vascular scaffolds, liver device) | Tyler Lieberthal | tlieberthal@3dbiolabs.com | ARPA-H PRINT teaming | draft r8435795616727816098 |
+| 2026-12-18 | 3D | Vascugen (iPSC vascular stem cells) | David Mann | dmann@vascugen.com | ARPA-H PRINT teaming | draft r7212228064514453095 |
+| 2026-12-18 | 3D | Trailhead Biosystems (iPSC-derived cells) | Caroline Lawrence | clawrence@trailbio.com | ARPA-H PRINT teaming | draft r-596770212585234399 |
+More ARPA-H PRINT companies for later Tuesdays: AcroCyte, Triple Ring, Evia Bio, LighTopTech, 37degrees, Syntax Bio.
