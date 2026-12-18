@@ -3,6 +3,41 @@
 // unless a database row with the same slug exists, which takes precedence.
 export const FEATURED_REQUESTS = [
   {
+    id: 'featured-riyanshi-das',
+    slug: 'riyanshi-das',
+    patient_name: 'Riyanshi Das',
+    title: '12-Year-Old Riyanshi Das of Georgia Needs a Living Kidney Donor',
+    medical_condition: 'FSGS (Focal Segmental Glomerulosclerosis), Kidney Failure',
+    story_text: `💛 SAVE ONE PERSON ALERT: Riyanshi Das, 12, needs a living kidney donor.
+
+Riyanshi is a 7th grader at North Forsyth Middle School in Georgia. She loves to laugh and play with her friends, and making new friends is her favorite thing to do. She also loves reading books and crafting.
+
+Back in India, Riyanshi was diagnosed with nephrotic syndrome in 2022. Her kidney disease is caused by FSGS, a rare condition that leaves scar tissue in the kidneys. Since then her kidney function has gotten much worse, and now both of her kidneys are failing. She has been referred for a transplant evaluation.
+
+Her illness keeps her from doing the normal things other kids do. She can't eat the foods she loves, like pizza or burgers, and because her kidneys can't filter properly, she is having problems with her bones and her growth.
+
+In her own words: "I want to go back to my normal life where I can roam around with my friends, play tennis with them, play pickleball and all the other things I like to do."
+
+🩺 HOW YOU CAN HELP RIYANSHI
+
+1. Get screened with the National Kidney Registry at nkr.org/KKP525. Starting the screening does not commit you to donating.
+
+2. You don't have to be her match. Through the National Kidney Registry, you can donate on Riyanshi's behalf and she receives a compatible kidney through a paired exchange.
+
+3. Can't donate? Please share Riyanshi's story. Just by sharing it, you could put it in front of the person who can save her life.
+
+Source: Riyanshi's National Kidney Registry page, nkr.org/KKP525, shared with Save One Person by her mother.`,
+    image_url: '/images/urgent/riyanshi-das.jpg' as string | null,
+    donor_form_url: 'https://nkr.org/KKP525',
+    donor_form_label: "Be Riyanshi's Living Kidney Donor (NKR screening) →",
+    social_other: 'https://nkr.org/KKP525',
+    donation_goal: null,
+    donation_raised: 0,
+    urgent: true,
+    published: true,
+    status: 'open',
+  },
+  {
     id: 'featured-james-ellsworth',
     slug: 'james-ellsworth',
     patient_name: 'James Ellsworth',

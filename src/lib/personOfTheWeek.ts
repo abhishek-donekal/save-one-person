@@ -4,10 +4,10 @@
 // Set `enabled: false` to turn the pop-up off.
 export const PERSON_OF_THE_WEEK = {
   enabled: true,
-  weekOf: '2026-12-14',
-  name: 'Jeffrey Sorrell',
-  headline: 'Jeff Sorrell needs a living kidney donor.',
-  detail: 'Back on dialysis before sunrise, still going to work. Not his match? You can still donate on his behalf.',
-  slug: 'jeffrey-sorrell',
-  image: '/images/urgent/jeffrey.jpg',
+  weekOf: '2026-12-18',
+  name: 'Riyanshi Das',
+  headline: '12-year-old Riyanshi Das needs a living kidney donor.',
+  detail: 'Both of her kidneys are failing. Not her match? You can still donate on her behalf through the National Kidney Registry.',
+  slug: 'riyanshi-das',
+  image: '/images/urgent/riyanshi-das.jpg',
 }

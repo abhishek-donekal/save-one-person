@@ -28,6 +28,7 @@ export default async function UrgentRequestsPage() {
   // Newest people first. Database entries use the date they were posted; people
   // built into the site use the date they were added below. Add each new one here.
   const ADDED: Record<string, string> = {
+    'riyanshi-das': '2026-12-18T07:00:00',
     'james-ellsworth': '2026-12-16T18:00:00',
     'jeffrey-sorrell': '2026-12-07',
     'mason-burke': '2026-12-06',
