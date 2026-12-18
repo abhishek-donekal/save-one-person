@@ -39,3 +39,8 @@ window.AUD=new Map();window.auditRD=async(tmax=600)=>{window.AD=0;nav('/f/folder
 window.pick=re=>{const l=[...SHOWN].filter(d=>re.test(d)&&!SPOOF.has(d));l.forEach(d=>SPOOF.add(d));return l.length};
 window.sweepQ=async ws=>{QDONE=0;for(const w of ws){if(STOP)break;QI=w;nav('/f/search?keyword='+encodeURIComponent(w)+'&folders=1');await sleep(1200);for(let i=0;i<12&&!rowsInfo().length&&!noMatch();i++)await sleep(300);await sleep(300);let n=0;try{n=await sweep(40)}catch(e){ERRS++}COUNTS[w]=(COUNTS[w]||0)+n}QDONE=1};
 // Never queue a domain straight from a scan without checking for "your order ... is on its way" (buyercenter.help was a real order).
+
+// ===== Dec 18 02:13 run additions (paste last) =====
+// DELETE BY DISPLAY NAME (clickbait families that rotate domains), court/people guard still applies. Then: sweepQ(['from:"historical files"','reiief','ciub',...]).
+window.NM=/^\W*(Historical Files|Mind.?Bending Facts|1 Million Facts|Psycho[lI]ogy Diary|[Il]nspiring Wishes|Wild[lI]ife Wonders|USA Wanderers|Nutrition in USA|The American House|The Home Team|Retired in USA|Retiree Helper|RecipeHut|Go Viral Story|Animal Encyc[lI]opedia|Cute Animal P[lI]anet|Science in the World|[Il]RS Re[Il]ief|Account Services Dept|Thank.you\W+ ?Sams|American Hartford ?Gold|Nationa[Il]DebtRe[Il]ief)/i;
+window.judge0=judge;window.judge=x=>ME(x)?0:((NM.test(x.txt)||/you have won an? .{3,60}\d\d\/\d/i.test(x.txt))&&!/save one person/i.test(x.txt))?1:judge0(x);
