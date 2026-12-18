@@ -44,3 +44,9 @@ window.sweepQ=async ws=>{QDONE=0;for(const w of ws){if(STOP)break;QI=w;nav('/f/s
 // DELETE BY DISPLAY NAME (clickbait families that rotate domains), court/people guard still applies. Then: sweepQ(['from:"historical files"','reiief','ciub',...]).
 window.NM=/^\W*(Historical Files|Mind.?Bending Facts|1 Million Facts|Psycho[lI]ogy Diary|[Il]nspiring Wishes|Wild[lI]ife Wonders|USA Wanderers|Nutrition in USA|The American House|The Home Team|Retired in USA|Retiree Helper|RecipeHut|Go Viral Story|Animal Encyc[lI]opedia|Cute Animal P[lI]anet|Science in the World|[Il]RS Re[Il]ief|Account Services Dept|Thank.you\W+ ?Sams|American Hartford ?Gold|Nationa[Il]DebtRe[Il]ief)/i;
 window.judge0=judge;window.judge=x=>ME(x)?0:((NM.test(x.txt)||/you have won an? .{3,60}\d\d\/\d/i.test(x.txt))&&!/save one person/i.test(x.txt))?1:judge0(x);
+
+// ===== Dec 18 03:13 run additions (paste last) =====
+// More clickbait/spoof display names. Real equifax/transunion/experian domains are protected. Also add to KB: new login|terms|user agreement|privacy|trial|notice of
+// Read the console once, then RE-DEFINE put() or run console.log('x'): the first two scans printed nothing that could be read.
+window.NM2=/^\W*(Crafty Captain|interNewsGroup|Client Support Team|Cute Animal|USCCA|Lymph.{0,3}System|Equifax\W{0,2}(Update|Alert)|TransUnion\W{0,2}(Update|Alert)|Credit Bureau Report|C[lI]oud Backup|Backup (Reminder|Recovery))/i;
+window.judge1=judge;window.judge=x=>ME(x)?0:(NM2.test(x.txt)&&!/equifax|transunion|experian/i.test(x.dom)&&!/save one person/i.test(x.txt))?1:judge1(x);
