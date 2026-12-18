@@ -36,7 +36,7 @@ export default async function PressClipPage({ params }: Props) {
         <div className="page-hero-inner">
           <div className="section-label section-label-soft">📰 In Print</div>
           <h1 className="display-lg" style={{ fontSize: 'clamp(30px,5vw,56px)' }}>{c.title}</h1>
-          <p style={{ marginTop: 12, fontSize: 'clamp(18px,2.4vw,24px)', fontWeight: 600, color: 'rgba(255,255,255,0.85)' }}>{c.outlet}</p>
+          <p style={{ marginTop: 14, fontSize: 'clamp(22px,3.2vw,32px)', fontWeight: 800, color: '#FFD23F', letterSpacing: '.02em' }}>📰 From the {c.outlet}</p>
           {c.date && <p style={{ marginTop: 8, fontSize: 15, color: 'rgba(255,255,255,0.6)' }}>{c.date}</p>}
         </div>
       </div>

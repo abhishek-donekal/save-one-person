@@ -103,6 +103,7 @@ export default async function MediaDetailPage({ params }: Props) {
             </div>
           ) : clip ? (
             <a href={clip.image} target="_blank" rel="noopener noreferrer" style={{ display: 'block', borderRadius: 'var(--r-3xl)', overflow: 'hidden', marginBottom: 40, boxShadow: 'var(--shadow-soft)', background: '#fff' }}>
+              <p style={{ fontSize: 'clamp(20px,2.6vw,28px)', fontWeight: 800, color: 'var(--navy)', margin: 0, padding: '18px 22px 12px' }}>📰 From the {clip.outlet}</p>
               <Image src={clip.image} alt={`${clip.outlet}: ${clip.title}`} width={clip.w} height={clip.h} sizes="(max-width: 896px) 100vw, 896px" style={{ width: '100%', height: 'auto' }} />
             </a>
           ) : item.thumbnail_url ? (
