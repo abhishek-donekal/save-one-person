@@ -324,3 +324,5 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - New campaign "Health Tips - Save One Person": $100/day, Maximize conversions, Google search, en, United States. Ad groups: Reduce Stress, Heart Healthy Foods, Daily Water. Phrase + exact keywords, 1 RSA each. Upload: 53 rows, no errors.
 - Watch CTR morning/night; pause keywords under 4%. Never use "[name] kidney donor" keywords.
 - Dec 17, 12:37 PM: added ad group "Peptides" to Health Tips campaign -> /health/are-peptides-safe (Peptide Buzzkill video). 7 phrase + 7 exact keywords and 1 RSA went in; 1 keyword (both match types) rejected for policy.
+
+- 2026-12-17 7:30 PM ET: Peptides RSA disapproved (Unapproved substances; destination contained "BPC-157"). Removed the product name from /health/are-peptides-safe (commit 4a4f427), then appealed ("Made changes to comply"). Appeal accepted for review. Never name specific peptide/supplement products on Ad Grant landing pages.
