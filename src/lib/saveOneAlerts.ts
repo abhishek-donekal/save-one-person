@@ -34,7 +34,7 @@ export const SAVE_ONE_ALERTS: SaveOneAlert[] = [
     helpLabel: 'Get screened: nkr.org/XCV289',
   },
   {
-    slug: 'zhong-lin-lu',
+    slug: 'zhong-lin-lu-n43371',
     name: 'Professor Zhong-Lin Lu',
     headline: 'An NYU professor needs a living kidney donor',
     date: 'December 15, 2026',
@@ -74,13 +74,13 @@ export const SAVE_ONE_ALERTS: SaveOneAlert[] = [
     helpLabel: 'How to help Walker',
   },
   {
-    slug: 'william',
+    slug: 'help-william-find-a-living-kidney-donor',
     name: 'William Fritts',
     headline: 'William Fritts needs a living kidney donor',
     date: 'November 26, 2026',
     video: '/social/dramas/william-breaking-news.mp4',
     poster: '/images/alerts/william.jpg',
-    helpUrl: '/urgent-requests/william',
+    helpUrl: '/help-william',
     helpLabel: 'How to help William',
   },
 ]
