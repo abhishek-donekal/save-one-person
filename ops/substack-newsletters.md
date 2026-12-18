@@ -27,3 +27,6 @@ All under Substack login save1person@aol.com. Byline/profile: "Florida Weekly Fi
 ## Dec 17 (3:00 PM)
 - Mom & Pop Shops issue #2 PUBLISHED free to everyone: "10 South Florida Service Businesses for Sale: Dry Cleaners, a Pool Route & Pet Groomers" (source wk/substack/shops-2.html). Substack Note posted.
 - Subscriber check: Florida Film & TV Jobs = 0 subscribers; Mom & Pop Shops = 0 subscribers (issue #1: 1 view). Promotion is the gap, not content.
+
+## Dec 17 night
+- Florida Film & TV Jobs issue #2 SCHEDULED for Mon Dec 21, 7:13 AM ET (post 229828482): "Florida Casting Calls This Week: A $3,600 Miami Host Gig, Disney Auditions & Key West Models". Header graphic wk/substack/filmtv-2-header.jpg. First issue with a paywall: 4 free picks, then 16 more paid (audience setting "Paid subscribers only" + free preview to free subscribers). Listings from Backstage Florida pages (source wk/substack/filmtv-2.html).
