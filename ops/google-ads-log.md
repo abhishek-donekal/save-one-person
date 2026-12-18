@@ -326,3 +326,18 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Dec 17, 12:37 PM: added ad group "Peptides" to Health Tips campaign -> /health/are-peptides-safe (Peptide Buzzkill video). 7 phrase + 7 exact keywords and 1 RSA went in; 1 keyword (both match types) rejected for policy.
 
 - 2026-12-17 7:30 PM ET: Peptides RSA disapproved (Unapproved substances; destination contained "BPC-157"). Removed the product name from /health/are-peptides-safe (commit 4a4f427), then appealed ("Made changes to comply"). Appeal accepted for review. Never name specific peptide/supplement products on Ad Grant landing pages.
+
+## 2026-12-18 daily check (scheduled run, ~10:25 AM ET, look only)
+- Gmail (last 3 days): nothing new from Ad Grants support since the Dec 15 reactivation. One automatic email Dec 17 2:31 PM ET: Peptides ad disapproved (already fixed and appealed Dec 17).
+- Ads UI (684-224-8625, Chrome): still ACTIVE, no deactivation banner (only the generic "Improve account security" prompt, not acted on).
+- RESOLVED: Peptides ad now shows Eligible. The disapproved "Children Need Donors" sitelink is no longer in the list; the 3 remaining sitelinks are Eligible.
+- Dec 1-18: ~243 impressions, 8 clicks, **account CTR 3.43% (below the 5% rule)**, 0 conversions, $36.77 of grant credit. Nearly all from Health Tips: 235 impr / 7 clicks / 2.98% (Heart Healthy Foods 4.21%, Daily Water 2.14%, Reduce Stress and Peptides 0 impr). Only about a day of data.
+- Become a Living Kidney Donor 5 impr / 0 clicks; Brand 2 / 1; Children, Urgent Requests and Year-End 0 impr.
+- Daily Water keyword [how much water should you drink a day] is "Rarely shown (low Quality Score)", 17 impr / 0 clicks.
+- **Budgets now total $529/day** ($329 limit in the task rules; was $429 on Dec 17, Health Tips added $100). No OK for going above $329 found in ops/ (Lauren's approval is logged for the health pages).
+- Health Tips ad groups have 1 ad each (our rule: 2).
+- Brand campaign still "Misconfigured: Your website is missing a Google tag"; not rechecked on the site today.
+- Suggested, needs Lauren's YES: (1) pause Daily Water; (2) budgets: Become $70, Children $50, Urgent $50, Year-End $80, Brand $29, Health Tips $50 = $329/day.
+- Judgment call to watch: general health topics (water, heart foods, peptides) are further from the mission; Ad Grants wants mission-based ads and the account was deactivated for Website policy until Dec 15.
+- Not checked: numeric Quality Scores, every ad and keyword status.
+- No changes made in Google Ads (only the morning/night checkup task edits, after Lauren's YES).
