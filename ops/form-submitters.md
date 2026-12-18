@@ -35,3 +35,5 @@ Daily check Dec 15 7:50 PM: 1 new urgent-request draft (R.D., above); no new don
 Daily check Dec 16 7:50 PM: no new donor sign-ups, contact messages or urgent-request drafts (R.D. still a draft, waiting for Lauren's OK); admin@ mailbox only auto-replies/bounces, nothing since Dec 14; Gmail: AlveoliX reply (above).
 
 Daily check Dec 17 7:50 PM: no new donor sign-ups, contact messages or urgent-request drafts. R.D. (Dec 15) still a draft with no reply sent, waiting for Lauren's OK. Mariame Guilavogui's page shows as DRAFT in the admin (it was live Dec 2); asked Lauren if that was on purpose. admin@ mailbox: 1 real person (Blane Bachelor, above), the rest auto-replies/bounces.
+
+- Dec 18 10:30 AM: Lauren chose "check twice a day" (no outside email service): the approvals check-in now also checks admin messages/urgent requests and emails her (AOL + cc Gmail) about each new person. Blane Bachelor (blanebachelor@gmail.com) UNSUBSCRIBED in Kit (Lauren OK). Mariame Guilavogui's page PUBLISHED again (Lauren: "put it back up"). No new write-ins since Dec 7 (forms) / Dec 17 (admin@).
