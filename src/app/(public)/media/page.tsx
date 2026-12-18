@@ -53,6 +53,11 @@ export default async function MediaPage() {
   const THUMB_OVERRIDES: Record<string, string> = {
     'andy-garcia-saves-lives-with-us': 'https://img.youtube.com/vi/R_jTjcJyo4Y/hq1.jpg',
     'michael-rapaport-endorses-saving-lives-through-the-media': 'https://img.youtube.com/vi/o_IuYMbjO2c/hq2.jpg',
+    // Lauren (Dec 18): real video frames instead of logo/graphic thumbnails.
+    'fox-picks-up-save-one-alert': 'https://img.youtube.com/vi/zWyr-fi42MI/hq1.jpg',
+    'pix11-saves-a-life-with-save-one-person-florida-teacher-finds-nj-kidne': 'https://img.youtube.com/vi/cPDufd_cEhA/hq1.jpg',
+    'rebeccas-legacy-pix11-on-drivers-license-bone-marrow-kits': 'https://img.youtube.com/vi/ayufzKXUjAE/hq2.jpg',
+    'nycs-top-50-heroes-1010-wins-features-lauren-finkelstein': 'https://img.youtube.com/vi/sg74nXwzreE/hq1.jpg',
   }
   // Lauren (Dec 18): real press clippings from her press file replace stock photos.
   for (const [mslug, cslug] of Object.entries(CLIP_FOR_MEDIA_SLUG)) {
@@ -88,7 +93,7 @@ export default async function MediaPage() {
   // Lauren (Nov 23): use real frames from the broadcasts instead of the cartoon title cards.
   const FRAME: Record<string, string> = {
     cPDufd_cEhA: 'hq3', '7wpjH3n4WkM': 'hq1', aVic2Qqg5QY: 'hq1', aguW8OjSI7A: 'hq2',
-    gQxetEWJhJg: 'hq3', ayufzKXUjAE: 'hq3', EBBlcr1IhrY: 'hq3', Vte9KuQuMXs: 'hq2',
+    gQxetEWJhJg: 'hq3', ayufzKXUjAE: 'hq2', EBBlcr1IhrY: 'hq3', Vte9KuQuMXs: 'hq2',
   }
   for (const c of cards) {
     const m = c.thumb?.match(/img\.youtube\.com\/vi\/([A-Za-z0-9_-]{11})\/hqdefault\.jpg/)
