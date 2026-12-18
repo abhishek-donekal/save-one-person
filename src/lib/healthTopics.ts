@@ -27,7 +27,7 @@ export const HEALTH_TOPICS: HealthTopic[] = [
       'Peptide shots and pills are all over social media. Before you try one, Carolyn Marin, director of the Ann Wigmore Institute (annwigmore.org), shares three things to be aware of.',
     videos: ['peptide-buzzkill'],
     tips: [
-      { title: 'Little human research', text: 'For many popular peptides sold online, like BPC-157, most of the studies were done on animals, not people.' },
+      { title: 'Little human research', text: 'For many popular peptides sold online, most of the studies were done on animals, not people.' },
       { title: 'Unknown side effects', text: 'Nobody knows the long-term risks yet. Injecting anything also carries a risk of reactions and infection.' },
       { title: 'Not from Mother Earth', text: 'They are made in a lab. Many are sold online "for research use only," so you cannot be sure what is really in the vial.' },
       { title: 'Most are not FDA-approved', text: 'A few peptide medicines, like insulin, are approved. Many of the trendy ones are not approved for people.' },
