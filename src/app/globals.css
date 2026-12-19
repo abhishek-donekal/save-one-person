@@ -2131,3 +2131,4 @@ footer {
 /* Lauren (Dec 19): keep the publication name off faces on some clippings */
 .media-masthead.media-masthead-bl { top: auto; bottom: 12px; }
 .media-masthead.media-masthead-br { top: auto; left: auto; bottom: 12px; right: 12px; }
+.media-masthead.media-masthead-tr { left: auto; right: 12px; }
