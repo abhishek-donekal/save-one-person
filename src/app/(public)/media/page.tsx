@@ -57,6 +57,8 @@ export default async function MediaPage() {
     'fox-picks-up-save-one-alert': 'https://img.youtube.com/vi/zWyr-fi42MI/hq1.jpg',
     'pix11-saves-a-life-with-save-one-person-florida-teacher-finds-nj-kidne': '/images/media/torrey-greene.jpg', // Lauren (Dec 19): Torrey Greene himself, not the Rebecca video
     'rebeccas-legacy-pix11-on-drivers-license-bone-marrow-kits': 'https://img.youtube.com/vi/ayufzKXUjAE/hq2.jpg',
+    // Lauren (Dec 19): Our Town card had no picture; show Lauren herself.
+    'saving-lives-from-the-upper-east-side': 'https://img.youtube.com/vi/aVic2Qqg5QY/hq1.jpg',
     'nycs-top-50-heroes-1010-wins-features-lauren-finkelstein': 'https://img.youtube.com/vi/sg74nXwzreE/hq1.jpg',
   }
   // Lauren (Dec 18): real press clippings from her press file replace stock photos.
