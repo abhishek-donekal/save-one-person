@@ -69,8 +69,13 @@ export default async function MediaPage() {
   // Lauren (Dec 19): show Steven Scarduzio's full face on this card.
   for (const k of Object.keys(THUMB_OVERRIDES)) {
     if (/national-enquirer-readers-offer-to-donate-kidney/.test(THUMB_OVERRIDES[k])) THUMB_OVERRIDES[k] = '/images/media/ne-scarduzio-card.jpg'
+    // Lauren (Dec 19): full headline on Jewish Week; her full face on Cosmo and Hi.
+    if (/from-advertiser-to-lifesaver/.test(THUMB_OVERRIDES[k])) THUMB_OVERRIDES[k] = '/images/media/jewish-week-card.jpg'
+    if (/cosmopolitan-fun-fearless-female/.test(THUMB_OVERRIDES[k])) THUMB_OVERRIDES[k] = '/images/media/cosmo-card.jpg'
+    if (/hi-magazine-lauren-finkelstein/.test(THUMB_OVERRIDES[k])) THUMB_OVERRIDES[k] = '/images/media/hi-card.jpg'
   }
-  const items = (media || []) as MediaItem[]
+  // Lauren (Dec 19): drop the empty 'Magazine Articles on Save One Person' card.
+  const items = ((media || []) as MediaItem[]).filter((m) => !/^magazine articles on save one person$/i.test((m.title || '').trim()))
   const cards: MediaCard[] = items.map((m) => ({
     id: m.id,
     title: m.title,
