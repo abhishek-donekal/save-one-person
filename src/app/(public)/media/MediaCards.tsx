@@ -19,7 +19,7 @@ function Cover({ m, big }: { m: MediaCard; big?: boolean }) {
     return (
       <>
         <Image src={m.thumb} alt="" fill sizes={big ? '(max-width: 900px) 100vw, 760px' : '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 380px'} style={{ objectFit: 'cover', objectPosition: /(national-enquirer|\/images\/media\/)/.test(m.thumb) ? 'center top' : 'center 30%' }} />
-        {m.type === 'article' && m.outlet && !/^(various|save one person)$/i.test(m.outlet) && <span className={`media-masthead${/(cosmo-card|ne-scarduzio)/.test(m.thumb) ? ' media-masthead-br' : (/jewish-week-card/.test(m.thumb) || /mayor/i.test(m.outlet || '')) ? '' : ' media-masthead-bl'}`}>📰 {m.outlet}</span>}
+        {m.type === 'article' && m.outlet && !/^(various|save one person)$/i.test(m.outlet) && !/cosmo-card/.test(m.thumb || '') && <span className={`media-masthead${/(cosmo-card|ne-scarduzio)/.test(m.thumb) ? ' media-masthead-br' : (/jewish-week-card/.test(m.thumb) || /mayor/i.test(m.outlet || '')) ? '' : ' media-masthead-bl'}`}>📰 {m.outlet}</span>}
         {(m.type === 'tv' || m.type === 'video') && (
           <span className="media-play" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
