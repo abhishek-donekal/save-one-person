@@ -762,3 +762,6 @@ Rules: move only bulk marketing/clickbait to Recently Deleted (Trash). Never emp
   Scans DONE: from: experian, weekly, staff, crew, captain, popular, places, recipes, tricks, vacuum, stove, ink, toner, lawn, mattress, pillow, glasses, eye, small towns, amerisave, final expense, life alert, legal ad, quicken, loan depot; camp lejeune, mesothelioma, paraquat, hernia mesh. Yield is very low now.
   Night totals (Dec 17-18, 6 runs): ~2,805 junk cleared, 0 unsubscribed, ~85 put back, 0 erased forever.
   NEXT ERASE: only after Lauren says yes; re-check anything added since. Tab closed.
+
+- 2026-12-18 (NIGHT run 23:13-~23:46 ET, 1st run of the Dec 18-19 night): NOTHING DONE. Chrome on Lauren's computer was not connected (tried 4 times from 23:14 to ~23:46; it was also not connected at 7:50 PM). Cleared 0, unsubscribed 0, rescued 0, erased 0. Inbox not seen. Lauren not messaged (asleep).
+  NEXT (if Chrome is back): carry on from the "NEXT" and "Scans DONE" lists above. 4:13 run: if Chrome was off all night, tell Lauren in her one message to wake the computer and open Chrome. Spam and Recently Deleted are still full.
