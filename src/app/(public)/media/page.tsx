@@ -75,6 +75,8 @@ export default async function MediaPage() {
     if (/hi-magazine-lauren-finkelstein/.test(THUMB_OVERRIDES[k])) THUMB_OVERRIDES[k] = '/images/media/hi-card.jpg'
   }
   // Lauren (Dec 19): drop the empty 'Magazine Articles on Save One Person' card.
+  const SHOUTOUT_URL = 'https://shoutoutmiami.com/meet-lauren-finkelstein-founder-saveoneperson-org/'
+  const SHOUTOUT_IMG = 'https://cdn.shoutoutmiami.com/wp-content/uploads/2023/03/c-PersonalLaurenFinkelstein__lauren_1677639826960.jpg'
   const items = ((media || []) as MediaItem[]).filter((m) => !/^magazine articles on save one person$/i.test((m.title || '').trim()))
   const cards: MediaCard[] = items.map((m) => ({
     id: m.id,
@@ -82,8 +84,9 @@ export default async function MediaPage() {
     outlet: fixOutlet(m.outlet_name),
     // Lauren (Dec 19): ShoutoutMiami is a magazine article, not radio.
     type: fixOutlet(m.outlet_name) === 'ShoutoutMiami' ? 'article' : m.media_type,
-    href: m.slug ? `/media/${m.slug}` : (m.url || '/media'),
-    thumb: (m.slug && THUMB_OVERRIDES[m.slug]) || (isTinyLogo(m.thumbnail_url) ? null : m.thumbnail_url) || youtubeThumb(m.url),
+    // Lauren (Dec 19): the ShoutoutMiami card goes straight to her real interview (Mar 22, 2023), with her photo from it.
+    href: fixOutlet(m.outlet_name) === 'ShoutoutMiami' ? SHOUTOUT_URL : m.slug ? `/media/${m.slug}` : (m.url || '/media'),
+    thumb: fixOutlet(m.outlet_name) === 'ShoutoutMiami' ? SHOUTOUT_IMG : (m.slug && THUMB_OVERRIDES[m.slug]) || (isTinyLogo(m.thumbnail_url) ? null : m.thumbnail_url) || youtubeThumb(m.url),
     featured: !!m.featured,
   }))
   // Lauren (Nov 23): more of her TV pieces from the Save One Person YouTube channel, incl. PIX11 "Help Me Howard".
