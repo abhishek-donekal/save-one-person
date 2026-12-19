@@ -765,3 +765,6 @@ Rules: move only bulk marketing/clickbait to Recently Deleted (Trash). Never emp
 
 - 2026-12-18 (NIGHT run 23:13-~23:46 ET, 1st run of the Dec 18-19 night): NOTHING DONE. Chrome on Lauren's computer was not connected (tried 4 times from 23:14 to ~23:46; it was also not connected at 7:50 PM). Cleared 0, unsubscribed 0, rescued 0, erased 0. Inbox not seen. Lauren not messaged (asleep).
   NEXT (if Chrome is back): carry on from the "NEXT" and "Scans DONE" lists above. 4:13 run: if Chrome was off all night, tell Lauren in her one message to wake the computer and open Chrome. Spam and Recently Deleted are still full.
+
+- 2026-12-19 (NIGHT run 00:13-~00:46 ET, 2nd run of the Dec 18-19 night): NOTHING DONE. Chrome on Lauren's computer still not connected (tried 4 times from 00:14 to 00:45). Cleared 0, unsubscribed 0, rescued 0, erased 0. Inbox not seen. Lauren not messaged (asleep).
+  NEXT: same as the 23:13 entry above (carry on from the "NEXT" / "Scans DONE" lists if Chrome is back; if it was off all night, the 4:13 run's one message should ask Lauren to wake the computer and open Chrome).
