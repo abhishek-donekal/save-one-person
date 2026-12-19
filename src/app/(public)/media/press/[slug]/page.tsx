@@ -46,16 +46,16 @@ export default async function PressClipPage({ params }: Props) {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 18, fontSize: 17, lineHeight: 1.8, color: 'rgba(28,32,41,0.85)', marginBottom: 32 }}>
             {c.summary.map((p, i) => <p key={i}>{p}</p>)}
           </div>
+          {c.link && (
+            <a href={c.link} target="_blank" rel="noopener noreferrer" className="btn btn-emerald" style={{ marginBottom: 32, padding: '15px 30px', fontSize: 17, display: 'inline-block' }}>
+              Read the full article on {c.outlet} →
+            </a>
+          )}
 
           <a href={c.image} target="_blank" rel="noopener noreferrer" style={{ display: 'block', borderRadius: 'var(--r-3xl)', overflow: 'hidden', boxShadow: 'var(--shadow-soft)', background: '#fff' }}>
             <Image src={c.image} alt={`${c.outlet}: ${c.title}`} width={c.w} height={c.h} sizes="(max-width: 896px) 100vw, 896px" style={{ width: '100%', height: 'auto' }} priority />
           </a>
           <p style={{ marginTop: 10, fontSize: 13, color: 'var(--muted)' }}>{c.link ? 'Photo: Lauren Finkelstein' : 'Tap the clipping to open it full size.'}</p>
-          {c.link && (
-            <a href={c.link} target="_blank" rel="noopener noreferrer" className="btn btn-navy" style={{ marginTop: 20, padding: '13px 26px', display: 'inline-block' }}>
-              Read the full interview on {c.outlet} →
-            </a>
-          )}
 
           <div style={{ marginTop: 32 }}>
             <SharePanel path={`/media/press/${c.slug}`} text={`${c.outlet} featured Save One Person: ${c.title}`} label="Share this story" align="left" />
