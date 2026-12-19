@@ -342,3 +342,13 @@ Kept this week: Person of the Week (Prof. Zhong-Lin Lu) Dec 15 5:03 PM, funny sp
 - Dec 18 3:50 PM ET: Lauren: 3 Shorts/day OK on our socials now (was 2). New AW video v2 sent ('Ann Wigmore - She Was Given Months to Live v2.mp4', wk/aw2/build.py): viral-model boxed hook top (modeled on Dr. Neal Shah 12.2M-view reel), Pexels fruit/veg/greens/wheatgrass/brush b-roll; waiting for Lauren's own Ann Wigmore photo to open on (can't use web photo of a real person). Not scheduled. Private caption draft 4ngmAtqcYyA deleted.
 | 2026-12-19 | Sat | Weekend (and Shabbat): NO new daily post made (this routine makes one main post on weekdays only). Today's post is already Lauren-approved (Dec 18, 7:20 AM): Staying Alive with Carolyn 12:03 PM (YT 474384681, IG+TT 474384698, FB 474384712, all live-scheduled; checked in Metricool, untouched; nothing else is scheduled today). Nothing sent to Lauren, nothing scheduled. | none | NOT PROPOSED (weekend) |
 - 2026-12-19 Short #31 "Learn About Universal Energy": NOT sent for OK (~5:55 AM ET). No #31 posts (draft or live) exist in Metricool for today; Lauren's Dec 15, 12:51 PM rotation change moved it to Jan 6. No approval email sent, nothing changed or published in Metricool. The 12:03 PM slot is Staying Alive with Carolyn (YT 474384681, IG+TT 474384698, FB 474384712, LIVE, approved Dec 18), the only posts scheduled today.
+
+## Dec 19, 2026 — Ann Wigmore "Dead in 3 Months" (final cut, Lauren approved)
+- YouTube Short posted now (Metricool 475895984, 9:00 AM ET Sat Dec 19) — Lauren wants the link to send people.
+- Sun Dec 20 6:00 PM ET: FB Reel 475896258; IG Reel + TikTok 475896386 (Madisyn collab).
+- Edits: hook "Doctors said she would be DEAD IN 3 MONTHS. 3 things Ann Wigmore DID TO LIVE." (Lauren's wording); swish pans with whoosh; pictures swish straight into each other (no face flashes); sunflower greens instead of broccoli/grapes; red seaweed for sea vegetables/dulse (stock, not real dulse); 3. Flushing out toxins / Processed & acidic food; full "Imagine" (start at 0.0); white flash before end card; tighter crop to keep cleavage out.
+
+## Dec 19 — Media page fixes
+- Torrey Greene PIX11 card had the Rebecca's Law video frame (cPDufd_cEhA is Rebecca's Law) → now Torrey's own photo.
+- ShoutoutMiami moved from Radio to Articles.
+- Publication labels moved to bottom on NE readers-offer, Jewish Week, Hi Magazine, Suburban Life; Cosmo bottom-right. Our Town card now shows Lauren (PIX11 frame).
