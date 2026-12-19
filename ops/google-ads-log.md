@@ -341,3 +341,13 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Judgment call to watch: general health topics (water, heart foods, peptides) are further from the mission; Ad Grants wants mission-based ads and the account was deactivated for Website policy until Dec 15.
 - Not checked: numeric Quality Scores, every ad and keyword status.
 - No changes made in Google Ads (only the morning/night checkup task edits, after Lauren's YES).
+
+## 2026-12-19 daily check (scheduled run, ~10:30 AM ET, look only)
+- Gmail (last 7 days): nothing new from Google Ads / Ad Grants support since the Dec 17 Peptides disapproval email (handled). No request from Google.
+- Ads UI (684-224-8625, Chrome): still ACTIVE, no deactivation banner. Bell: "account is unsuspended", Customer Match, EU political ads status (none acted on).
+- Dec 1-19: 626 impressions, 20 clicks, **CTR 3.19% (was 3.43% yesterday; rule is 5%)**, 0 conversions, $101.78 of grant credit. Heart Healthy Foods 284 / 10 (3.52%), Daily Water 331 / 9 (2.72%), Brand 2 / 1. Health Tips is nearly all of the traffic.
+- Budgets still total **$529/day** (limit in the task rules: $329). Change history: no newer entry than the Dec 17 Peptides upload.
+- Brand still "Misconfigured: Your website is missing a Google tag"; Become a Living Kidney Donor is "Limited by search volume".
+- Waiting on Lauren's YES (also asked in the Dec 18 weekly report; no answer found in ops/ or the Gmail search): pause Daily Water; budgets Become $70, Children $50, Urgent $50, Year-End $80, Brand $29, Health Tips $50 = $329/day.
+- Not checked: keyword statuses, Quality Scores, every ad's status, Policy manager page (link gave a 404).
+- No changes made in Google Ads (only the morning/night checkup task edits, after Lauren's YES).
