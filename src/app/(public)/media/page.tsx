@@ -55,7 +55,7 @@ export default async function MediaPage() {
     'michael-rapaport-endorses-saving-lives-through-the-media': 'https://img.youtube.com/vi/o_IuYMbjO2c/hq2.jpg',
     // Lauren (Dec 18): real video frames instead of logo/graphic thumbnails.
     'fox-picks-up-save-one-alert': 'https://img.youtube.com/vi/zWyr-fi42MI/hq1.jpg',
-    'pix11-saves-a-life-with-save-one-person-florida-teacher-finds-nj-kidne': 'https://img.youtube.com/vi/cPDufd_cEhA/hq1.jpg',
+    'pix11-saves-a-life-with-save-one-person-florida-teacher-finds-nj-kidne': '/images/media/torrey-greene.jpg', // Lauren (Dec 19): Torrey Greene himself, not the Rebecca video
     'rebeccas-legacy-pix11-on-drivers-license-bone-marrow-kits': 'https://img.youtube.com/vi/ayufzKXUjAE/hq2.jpg',
     'nycs-top-50-heroes-1010-wins-features-lauren-finkelstein': 'https://img.youtube.com/vi/sg74nXwzreE/hq1.jpg',
   }
@@ -69,7 +69,8 @@ export default async function MediaPage() {
     id: m.id,
     title: m.title,
     outlet: fixOutlet(m.outlet_name),
-    type: m.media_type,
+    // Lauren (Dec 19): ShoutoutMiami is a magazine article, not radio.
+    type: fixOutlet(m.outlet_name) === 'ShoutoutMiami' ? 'article' : m.media_type,
     href: m.slug ? `/media/${m.slug}` : (m.url || '/media'),
     thumb: (m.slug && THUMB_OVERRIDES[m.slug]) || (isTinyLogo(m.thumbnail_url) ? null : m.thumbnail_url) || youtubeThumb(m.url),
     featured: !!m.featured,
