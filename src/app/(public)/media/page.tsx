@@ -110,6 +110,14 @@ export default async function MediaPage() {
     cPDufd_cEhA: 'hq3', '7wpjH3n4WkM': 'hq1', aVic2Qqg5QY: 'hq1', aguW8OjSI7A: 'hq2',
     gQxetEWJhJg: 'hq3', ayufzKXUjAE: 'hq2', EBBlcr1IhrY: 'hq3', Vte9KuQuMXs: 'hq2',
   }
+  // Lauren (Dec 19): card crops that show the full headline / full faces.
+  const CARD_CROP: [RegExp, string][] = [
+    [/national-enquirer-readers-offer-to-donate-kidney/, '/images/media/ne-scarduzio-card.jpg'],
+    [/from-advertiser-to-lifesaver/, '/images/media/jewish-week-card.jpg'],
+    [/cosmopolitan-fun-fearless-female/, '/images/media/cosmo-card.jpg'],
+    [/hi-magazine-lauren-finkelstein/, '/images/media/hi-card.jpg'],
+  ]
+  for (const c of cards) for (const [re, img] of CARD_CROP) if (c.thumb && re.test(c.thumb)) c.thumb = img
   for (const c of cards) {
     const m = c.thumb?.match(/img\.youtube\.com\/vi\/([A-Za-z0-9_-]{11})\/hqdefault\.jpg/)
     if (m && FRAME[m[1]]) c.thumb = `https://img.youtube.com/vi/${m[1]}/${FRAME[m[1]]}.jpg`
