@@ -66,6 +66,10 @@ export default async function MediaPage() {
     const c = PRESS_CLIPS.find((x) => x.slug === cslug)
     if (c) THUMB_OVERRIDES[mslug] = c.image
   }
+  // Lauren (Dec 19): show Steven Scarduzio's full face on this card.
+  for (const k of Object.keys(THUMB_OVERRIDES)) {
+    if (/national-enquirer-readers-offer-to-donate-kidney/.test(THUMB_OVERRIDES[k])) THUMB_OVERRIDES[k] = '/images/media/ne-scarduzio-card.jpg'
+  }
   const items = (media || []) as MediaItem[]
   const cards: MediaCard[] = items.map((m) => ({
     id: m.id,
