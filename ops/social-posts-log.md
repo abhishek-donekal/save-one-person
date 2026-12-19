@@ -352,3 +352,4 @@ Kept this week: Person of the Week (Prof. Zhong-Lin Lu) Dec 15 5:03 PM, funny sp
 - Torrey Greene PIX11 card had the Rebecca's Law video frame (cPDufd_cEhA is Rebecca's Law) → now Torrey's own photo.
 - ShoutoutMiami moved from Radio to Articles.
 - Publication labels moved to bottom on NE readers-offer, Jewish Week, Hi Magazine, Suburban Life; Cosmo bottom-right. Our Town card now shows Lauren (PIX11 frame).
+- FIX 9:30 AM: first YouTube upload (I104t7QPhsI) was an OLD cut (yt file never re-encoded + same filename). Set to PRIVATE (not deleted). Correct cut re-uploaded: https://youtube.com/shorts/gntQBxQTqi0 (Metricool 475916686). Sunday FB (now 475916825) and IG/TT (now 475916842) re-pointed to /social/2026-12-20/aw-dead-3-months-final.mp4 (verified size). Lesson: use a NEW filename for every re-cut; Vercel CDN caches the old one.
