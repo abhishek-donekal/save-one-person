@@ -353,3 +353,11 @@ Kept this week: Person of the Week (Prof. Zhong-Lin Lu) Dec 15 5:03 PM, funny sp
 - ShoutoutMiami moved from Radio to Articles.
 - Publication labels moved to bottom on NE readers-offer, Jewish Week, Hi Magazine, Suburban Life; Cosmo bottom-right. Our Town card now shows Lauren (PIX11 frame).
 - FIX 9:30 AM: first YouTube upload (I104t7QPhsI) was an OLD cut (yt file never re-encoded + same filename). Set to PRIVATE (not deleted). Correct cut re-uploaded: https://youtube.com/shorts/gntQBxQTqi0 (Metricool 475916686). Sunday FB (now 475916825) and IG/TT (now 475916842) re-pointed to /social/2026-12-20/aw-dead-3-months-final.mp4 (verified size). Lesson: use a NEW filename for every re-cut; Vercel CDN caches the old one.
+
+## Dec 19 midday — more media page fixes (Lauren)
+- Card crops: NE Scarduzio full face, Jewish Week full headline, Cosmo + Hi full face (public/images/media/*-card.jpg), images anchored to top.
+- Removed empty "Magazine Articles on Save One Person" card.
+- ShoutoutMiami: own condensed page /media/press/shoutoutmiami-meet-lauren-finkelstein (paraphrased summary, her photo, button to full interview Mar 22, 2023). Old DB detail page was about something else.
+- eHealth Radio card → podbean episode; Loren Lahav podcast card → Apple Podcasts ep 111.
+- NYC Mayor's Office label moved to top-left (off her face).
+- Richard Branson email approved; send 7 PM tonight from save1person@aol.com (reminder trig_01FCDQb5b15krRzZNndJbgAN; text in /home/claude/wk/richard-email-final.txt). YouTube final link ouv_vZlNlC4; gntQBxQTqi0 still up pending her OK to delete.
