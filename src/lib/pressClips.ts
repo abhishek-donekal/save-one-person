@@ -9,9 +9,28 @@ export type PressClip = {
   w: number
   h: number
   summary: string[]
+  link?: string // original online article, when there is one
 }
 
 export const PRESS_CLIPS: PressClip[] = [
+  {
+    // Lauren (Dec 19): her real ShoutoutMiami interview, condensed (no ad blanks). Full piece linked.
+    slug: 'shoutoutmiami-meet-lauren-finkelstein',
+    title: 'Meet Lauren Finkelstein, Founder of Save One Person',
+    outlet: 'ShoutoutMiami',
+    date: 'March 22, 2023',
+    image: 'https://cdn.shoutoutmiami.com/wp-content/uploads/2023/03/c-PersonalLaurenFinkelstein__lauren_1677639826960.jpg',
+    w: 890,
+    h: 1000,
+    link: 'https://shoutoutmiami.com/meet-lauren-finkelstein-founder-saveoneperson-org/',
+    summary: [
+      'Shoutout Miami sat down with Lauren Finkelstein to talk about how she gets big things done, why she started Save One Person, and the lives it has helped save.',
+      'Her secret for tackling what looks impossible: don\u2019t stare at the whole mountain. Take the next step, then the next one, and give every project a deadline.',
+      'Lauren told the story of Stuart Zimmer, who found a living kidney donor after a Save One Alert aired on 1010 WINS; an 11-year-old girl from Israel who was matched with a stranger in England who read an alert online; and Bonnie, who saw a PIX11 story, stepped forward and set off a kidney swap that saved 8 lives.',
+      'She started Save One Person after coming close to a suicide bombing in Israel. Her mentor, Rabbi Simon Jacobson, told her to use her worldly skills to make the world better, so the TV promotion producer began using the media to save lives. Tony Robbins and his team later helped her grow it, including her weekly videos on preventing and reversing disease.',
+      'Her dream: just five minutes a day on every media outlet in the world to save a life.',
+    ],
+  },
   {
     slug: 'national-enquirer-man-saved-by-a-total-stranger',
     title: 'Man Dying of Kidney Disease Saved by a Total Stranger',

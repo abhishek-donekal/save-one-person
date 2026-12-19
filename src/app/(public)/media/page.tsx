@@ -75,7 +75,10 @@ export default async function MediaPage() {
     if (/hi-magazine-lauren-finkelstein/.test(THUMB_OVERRIDES[k])) THUMB_OVERRIDES[k] = '/images/media/hi-card.jpg'
   }
   // Lauren (Dec 19): drop the empty 'Magazine Articles on Save One Person' card.
-  const SHOUTOUT_URL = 'https://shoutoutmiami.com/meet-lauren-finkelstein-founder-saveoneperson-org/'
+  const RADIO_LINKS: Record<string, string> = {
+    'ehealth-radio-covers-save-one-persons-journey': 'https://ehealthradio.podbean.com/e/save-1-person-creating-massive-awareness-for-people-in-need-of-living-organ-donors',
+    'get-real-stay-true-podcast-with-loren-lahav': 'https://podcasts.apple.com/us/podcast/111-the-heart-behind-save-one-person-with/id1472439669?i=1000644388537',
+  }
   const SHOUTOUT_IMG = 'https://cdn.shoutoutmiami.com/wp-content/uploads/2023/03/c-PersonalLaurenFinkelstein__lauren_1677639826960.jpg'
   const items = ((media || []) as MediaItem[]).filter((m) => !/^magazine articles on save one person$/i.test((m.title || '').trim()))
   const cards: MediaCard[] = items.map((m) => ({
@@ -84,8 +87,9 @@ export default async function MediaPage() {
     outlet: fixOutlet(m.outlet_name),
     // Lauren (Dec 19): ShoutoutMiami is a magazine article, not radio.
     type: fixOutlet(m.outlet_name) === 'ShoutoutMiami' ? 'article' : m.media_type,
+    // Lauren (Dec 19): eHealth Radio and the Loren Lahav podcast cards open the actual episodes.
     // Lauren (Dec 19): the ShoutoutMiami card goes straight to her real interview (Mar 22, 2023), with her photo from it.
-    href: fixOutlet(m.outlet_name) === 'ShoutoutMiami' ? SHOUTOUT_URL : m.slug ? `/media/${m.slug}` : (m.url || '/media'),
+    href: RADIO_LINKS[m.slug || ''] || (fixOutlet(m.outlet_name) === 'ShoutoutMiami' ? '/media/press/shoutoutmiami-meet-lauren-finkelstein' : m.slug ? `/media/${m.slug}` : (m.url || '/media')),
     thumb: fixOutlet(m.outlet_name) === 'ShoutoutMiami' ? SHOUTOUT_IMG : (m.slug && THUMB_OVERRIDES[m.slug]) || (isTinyLogo(m.thumbnail_url) ? null : m.thumbnail_url) || youtubeThumb(m.url),
     featured: !!m.featured,
   }))
@@ -100,7 +104,7 @@ export default async function MediaPage() {
   ]
   const mapped = new Set(Object.values(CLIP_FOR_MEDIA_SLUG))
   for (const c of PRESS_CLIPS) {
-    if (mapped.has(c.slug)) continue
+    if (mapped.has(c.slug) || c.slug.startsWith('shoutoutmiami')) continue
     cards.push({ id: `press-${c.slug}`, title: c.title, outlet: c.outlet, type: 'article', href: `/media/press/${c.slug}`, thumb: c.image, featured: false })
   }
   const seen = new Set(cards.map((c) => c.thumb || ''))

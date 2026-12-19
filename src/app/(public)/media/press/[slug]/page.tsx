@@ -50,7 +50,12 @@ export default async function PressClipPage({ params }: Props) {
           <a href={c.image} target="_blank" rel="noopener noreferrer" style={{ display: 'block', borderRadius: 'var(--r-3xl)', overflow: 'hidden', boxShadow: 'var(--shadow-soft)', background: '#fff' }}>
             <Image src={c.image} alt={`${c.outlet}: ${c.title}`} width={c.w} height={c.h} sizes="(max-width: 896px) 100vw, 896px" style={{ width: '100%', height: 'auto' }} priority />
           </a>
-          <p style={{ marginTop: 10, fontSize: 13, color: 'var(--muted)' }}>Tap the clipping to open it full size.</p>
+          <p style={{ marginTop: 10, fontSize: 13, color: 'var(--muted)' }}>{c.link ? 'Photo: Lauren Finkelstein' : 'Tap the clipping to open it full size.'}</p>
+          {c.link && (
+            <a href={c.link} target="_blank" rel="noopener noreferrer" className="btn btn-navy" style={{ marginTop: 20, padding: '13px 26px', display: 'inline-block' }}>
+              Read the full interview on {c.outlet} →
+            </a>
+          )}
 
           <div style={{ marginTop: 32 }}>
             <SharePanel path={`/media/press/${c.slug}`} text={`${c.outlet} featured Save One Person: ${c.title}`} label="Share this story" align="left" />
