@@ -23,6 +23,7 @@ Sent list (Hannah, Raylin, Heather) to Chaya at kidneymitzvah@aol.com Dec 13 (La
 ## Other people who wrote in (not form sign-ups)
 | Date | Who | What | Status |
 |---|---|---|---|
+| Dec 18, 2026 9:39 AM | Zhong-Lin Lu (zhonglin@nyu.edu) | Thanks; sent a short AI-assisted video appeal we may share (link in Gmail); offers to work with media partners | Told Lauren Dec 18; no reply sent to this last email |
 | Dec 17, 2026 11:43 AM | Blane Bachelor (address in the admin@ inbox) | Reply to the Dec 17 James Ellsworth Save One Alert: "Remove me from this list" | Told Lauren Dec 17; needs to be unsubscribed in Kit (waiting for her OK). No reply sent. Do not email again |
 | Dec 16, 2026 2:35 AM | AlveoliX (info@alveolix.com) | Reply to Dec 15 sponsorship letter: not interested | Told Lauren Dec 16; no reply sent. Do not contact again |
 | Dec 14, 2026 10:25 AM | Yankees Community Relations (community@yankees.com) | Reply to Dec 11 pitch: thanks, will reach out if an opportunity arises | Told Lauren Dec 14; no reply sent |
@@ -39,3 +40,5 @@ Daily check Dec 17 7:50 PM: no new donor sign-ups, contact messages or urgent-re
 - Dec 18 10:30 AM: Lauren chose "check twice a day" (no outside email service): the approvals check-in now also checks admin messages/urgent requests and emails her (AOL + cc Gmail) about each new person. Blane Bachelor (blanebachelor@gmail.com) UNSUBSCRIBED in Kit (Lauren OK). Mariame Guilavogui's page PUBLISHED again (Lauren: "put it back up"). No new write-ins since Dec 7 (forms) / Dec 17 (admin@).
 
 - Dec 18 ~11:45 AM: LINK FIX + TEST (Lauren: "test and fix all"). All 29 "email Lauren" mailto buttons/links now go to /contact (subject prefilled). Crawled 24 main pages + 186 internal links: only 2 broken (Save One Alerts links to Lu + William, fixed). Test contact message "TEST - Claude link check" saved in admin Messages OK, but the FormSubmit email copy did NOT arrive in Gmail within 2 min (FormSubmit's confirm page returned 500 today). Also saveoneperson.org serves the same site and its FormSubmit was never activated (unread activation emails Dec 3 + Dec 6, link now dead) -> sign-ups made on saveoneperson.org (e.g. Hannah Dec 3, EA Dec 6) never emailed. Twice-daily check-in now covers all write-ins regardless. Test row can be ignored.
+
+Daily check Dec 18 7:50 PM: PARTIAL. Chrome on Lauren's computer was not connected, so website admin (messages, urgent requests) and the admin@ mailbox were NOT checked; last look at them was Dec 18 ~10:30 AM. Next check must cover from then on. Gmail checked: no new sign-ups or form emails; 1 new email from Zhong-Lin Lu (above), otherwise auto-replies and newsletters.
