@@ -98,6 +98,91 @@ export const HEALTH_TOPICS: HealthTopic[] = [
     ],
     helpLine: 'Your kidneys work hard for you every day. Thousands of people are waiting for a kidney right now. One of them could be helped by someone like you. Read their story and share it.',
   },
+  {
+    slug: 'how-to-live-longer-naturally',
+    label: 'Live Longer',
+    title: 'How to Live Longer Naturally: 7 Simple Habits',
+    seoTitle: 'How to Live Longer Naturally: 7 Simple Habits',
+    description:
+      'Simple, natural habits linked to a longer, healthier life: plant-rich food, daily movement, sleep, less stress, purpose and people you love. Short videos from Lauren Finkelstein.',
+    intro:
+      'You do not need a miracle pill to live a longer, healthier life. The habits that matter most are simple, free and natural, and you can start one today.',
+    videos: ['yXMI88Gj--8', 'VVXYFd3R3XE', 'W2s7o-yfjAw'],
+    tips: [
+      { title: 'Eat mostly plants', text: 'Fill your plate with vegetables, greens, beans, fruit, nuts and whole grains.' },
+      { title: 'Move every day', text: 'Walking, stretching, dancing or bouncing on a rebounder. Daily movement matters more than hard workouts.' },
+      { title: 'Sleep well', text: 'Aim for 7 to 9 hours, and go to bed at about the same time each night.' },
+      { title: 'Calm your stress', text: 'Slow breathing, time outside and quiet moments help your body reset.' },
+      { title: 'Stay close to people', text: 'Friends, family and community are linked to longer lives.' },
+      { title: 'Live with purpose', text: 'Having a reason to get up in the morning, like helping others, keeps you going.' },
+      { title: 'Go easy on alcohol and quit smoking', text: 'Both shorten lives. Cutting back is one of the biggest gifts you can give your body.' },
+    ],
+    helpLine: 'Want a life that matters? Help someone else live. Right now, a person is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
+  },
+  {
+    slug: 'foods-that-help-you-live-longer',
+    label: 'Longevity Foods',
+    title: 'Foods That Help You Live Longer',
+    seoTitle: 'Foods That Help You Live Longer: 8 to Eat More Of',
+    description:
+      'Foods eaten most in the places where people live the longest: beans, greens, nuts, whole grains, berries, olive oil, sprouts and fermented foods. Short videos from Lauren Finkelstein.',
+    intro:
+      'In the places where people live the longest, meals are built on simple, real, mostly plant foods. Here are easy ones to add to the plate you already eat.',
+    videos: ['VVXYFd3R3XE', 'NCn-DD6Ui98', 'Y4F9fmR6sXk'],
+    tips: [
+      { title: 'Beans and lentils', text: 'A daily staple in many of the longest-living communities. Cheap, filling and full of fiber.' },
+      { title: 'Leafy greens', text: 'Kale, spinach, chard and other greens are packed with vitamins and minerals.' },
+      { title: 'Sprouts', text: 'Sunflower and other sprouts are living foods you can grow on your kitchen counter.' },
+      { title: 'Nuts and seeds', text: 'A small handful a day of walnuts, almonds, flax or chia.' },
+      { title: 'Whole grains', text: 'Oats, brown rice and barley instead of white bread and sugar.' },
+      { title: 'Berries and fruit', text: 'Colorful fruit adds fiber and sweetness without added sugar.' },
+      { title: 'Olive oil', text: 'Use it in place of butter and other solid fats.' },
+      { title: 'Fermented foods', text: 'Sauerkraut, kimchi and other fermented vegetables help feed good gut bacteria.' },
+    ],
+    helpLine: 'Good food can add years to your life. Sharing one story can add a whole lifetime to someone else\u2019s. Read about a person who needs a living kidney donor and share it today.',
+  },
+  {
+    slug: 'how-to-improve-gut-health',
+    label: 'Gut Health',
+    title: 'How to Improve Gut Health Naturally',
+    seoTitle: 'How to Improve Gut Health Naturally: 7 Easy Steps',
+    description:
+      'Easy, natural ways to improve gut health: more fiber and plants, fermented foods, water, less sugar and processed food, sleep and less stress. Short videos from Lauren Finkelstein.',
+    intro:
+      'Your gut is home to trillions of tiny helpers that affect digestion, energy and mood. The good news: what you eat every day can help them thrive.',
+    videos: ['VVXYFd3R3XE', 'NCn-DD6Ui98', '0Ism8fM1kC0'],
+    tips: [
+      { title: 'Eat more fiber', text: 'Vegetables, fruit, beans, whole grains, nuts and seeds feed the good bacteria in your gut.' },
+      { title: 'Eat many different plants', text: 'Try to eat lots of different plant foods each week. Variety helps your gut.' },
+      { title: 'Add fermented foods', text: 'Sauerkraut, kimchi, plain yogurt and other fermented foods add helpful bacteria.' },
+      { title: 'Drink water', text: 'Water helps food move through your body.' },
+      { title: 'Cut back on sugar and processed food', text: 'Packaged snacks and sweets can crowd out the foods your gut loves.' },
+      { title: 'Chew slowly', text: 'Digestion starts in your mouth. Slow down and enjoy your food.' },
+      { title: 'Sleep and calm down', text: 'Poor sleep and stress can upset your gut. Rest helps it heal.' },
+    ],
+    helpLine: 'A healthy body starts on the inside. So does a kind heart. Someone is waiting for a living kidney donor right now. Read their story and share it. It takes one minute.',
+  },
+  {
+    slug: 'how-to-reduce-inflammation-naturally',
+    label: 'Inflammation',
+    title: 'How to Reduce Inflammation Naturally',
+    seoTitle: 'How to Reduce Inflammation Naturally: 7 Simple Ways',
+    description:
+      'Natural ways to help reduce inflammation: colorful plant foods, healthy fats, less sugar and processed food, movement, sleep and less stress. Short videos from Lauren Finkelstein.',
+    intro:
+      'Inflammation that lingers in the body is linked to many health problems. Everyday habits, starting with what is on your plate, can help calm it down.',
+    videos: ['Y4F9fmR6sXk', 'tVcxVnwFh2M', 'lAz7Zu5xpuk'],
+    tips: [
+      { title: 'Eat the rainbow', text: 'Colorful vegetables, greens and berries are full of natural plant compounds.' },
+      { title: 'Choose healthy fats', text: 'Olive oil, walnuts, flax and chia seeds instead of fried food.' },
+      { title: 'Cut back on sugar and white flour', text: 'Sweets, soda and white bread are some of the first things to trim.' },
+      { title: 'Skip processed snacks', text: 'Make your own crunchy snacks from vegetables, nuts and seeds instead.' },
+      { title: 'Move gently every day', text: 'Walking, stretching or bouncing on a rebounder keeps your body moving.' },
+      { title: 'Sleep and calm stress', text: 'Rest and slow breathing help your body recover.' },
+      { title: 'Talk to your doctor', text: 'If you have pain or swelling that does not go away, get it checked.' },
+    ],
+    helpLine: 'Taking care of your body is a gift. So is helping someone else. A person is waiting for a living kidney donor right now. Read their story and share it.',
+  },
 ]
 
 export function getHealthTopic(slug: string) {

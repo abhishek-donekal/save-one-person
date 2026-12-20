@@ -61,6 +61,7 @@ const nextConfig: NextConfig = {
       // Seasonal pages taken down (Giving Tuesday is over; gift guide was a store-style page).
       { source: "/giving-tuesday", destination: "/donate", permanent: false },
       { source: "/meaningful-holiday-gifts", destination: "/shop", permanent: false },
+      { source: "/health/heart-foods", destination: "/health/heart-healthy-foods", permanent: true },
       { source: "/walker", destination: "/urgent-requests/walker-danek", permanent: false },
       { source: "/mason", destination: "/urgent-requests/mason-burke", permanent: false },
       { source: "/gavin", destination: "/urgent-requests/gavin-durham", permanent: false },
