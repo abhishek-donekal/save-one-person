@@ -392,3 +392,11 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) confirmed paused.
 - Wording to decide: live Year-End Giving ads (Kidney Charity Donation and Year-End Tax-Deductible Giving) say "kidney donors", and Kidney Charity Donation has the keyword "kidney charity donation". Google shows them Eligible, but Lauren's wording rule says to avoid these. Left as is.
 - 8:01 AM: Lauren's idea -> new RSA in Peptides ad group: "The Downside of Peptides" (+ Are Peptides Safe?, risks, ask your doctor) -> /health/are-peptides-safe. No product names.
+
+## 2026-12-20 daily check (scheduled run, ~10:30 AM ET, look only)
+- Gmail (last 4 days): only new Google email is the 7:02 AM ET "Ads disapproved (1)" for Health Tips (404), the same "Heart Healthy Foods List" ad the morning checkup already reported to Lauren. Nothing from Ad Grants support since Dec 15; no request from Google.
+- Ads UI (684-224-8625): ACTIVE, no deactivation banner. Bell still shows "1 ad disapproved". Budgets $100 + $79 + $150 = $329/day.
+- Dec 1-20: 906 impressions, **CTR 2.87%** (rule is 5%; about 26 clicks), 0 conversions, $170.71 of grant credit. Slightly lower than the 7:45 AM reading; same-day numbers still move. Heart Healthy Foods 403 / 4.22%; Daily Water (paused) 463 / 1.94%. No traffic yet on the living donor ads that were read.
+- /health/heart-foods redirects to the working heart-healthy-foods page (checked in Chrome). Appeal still not submitted; needs Lauren's YES (asked in the morning email, with the second ads for Reduce Stress/Peptides and the Year-End wording).
+- Not checked: keywords, sitelinks, and the ads further down the list (only the first 16 were read).
+- No changes made in Google Ads (only the morning/night checkup task edits).
