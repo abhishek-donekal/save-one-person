@@ -4,6 +4,7 @@ export const YOUTUBE_CHANNEL = 'https://www.youtube.com/@SavePerson1/shorts'
 
 export const HEALTH_HACKS: { id: string; title: string; src?: string; poster?: string }[] = [
   { id: 'peptide-buzzkill', title: 'The Peptide Buzzkill: 3 Things to Be Aware Of', src: '/videos/health-hacks/peptide-buzzkill.mp4', poster: '/videos/health-hacks/peptide-buzzkill.jpg' },
+  { id: 'unlG6UhPHpM', title: 'Staying Alive with Carolyn: Healthy Crunchy Snacks' },
   { id: 'qNfAex-Iwus', title: 'The 90-Second Rule for Stress' },
   { id: 'NCn-DD6Ui98', title: 'Stop Paying $5 for Sprouts: Grow Them at Home' },
   { id: 'Y4F9fmR6sXk', title: 'People Fly In From All Over the World for This Soup' },

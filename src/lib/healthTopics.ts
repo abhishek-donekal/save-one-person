@@ -128,7 +128,7 @@ export const HEALTH_TOPICS: HealthTopic[] = [
       'Foods eaten most in the places where people live the longest: beans, greens, nuts, whole grains, berries, olive oil, sprouts and fermented foods. Short videos from Lauren Finkelstein.',
     intro:
       'In the places where people live the longest, meals are built on simple, real, mostly plant foods. Here are easy ones to add to the plate you already eat.',
-    videos: ['VVXYFd3R3XE', 'NCn-DD6Ui98', 'Y4F9fmR6sXk'],
+    videos: ['unlG6UhPHpM', 'VVXYFd3R3XE', 'NCn-DD6Ui98'],
     tips: [
       { title: 'Beans and lentils', text: 'A daily staple in many of the longest-living communities. Cheap, filling and full of fiber.' },
       { title: 'Leafy greens', text: 'Kale, spinach, chard and other greens are packed with vitamins and minerals.' },
@@ -171,7 +171,7 @@ export const HEALTH_TOPICS: HealthTopic[] = [
       'Natural ways to help reduce inflammation: colorful plant foods, healthy fats, less sugar and processed food, movement, sleep and less stress. Short videos from Lauren Finkelstein.',
     intro:
       'Inflammation that lingers in the body is linked to many health problems. Everyday habits, starting with what is on your plate, can help calm it down.',
-    videos: ['Y4F9fmR6sXk', 'tVcxVnwFh2M', 'lAz7Zu5xpuk'],
+    videos: ['unlG6UhPHpM', 'Y4F9fmR6sXk', 'lAz7Zu5xpuk'],
     tips: [
       { title: 'Eat the rainbow', text: 'Colorful vegetables, greens and berries are full of natural plant compounds.' },
       { title: 'Choose healthy fats', text: 'Olive oil, walnuts, flax and chia seeds instead of fried food.' },
