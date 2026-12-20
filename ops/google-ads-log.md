@@ -391,3 +391,4 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Keywords: all 165 read. None disapproved, none with Quality Score 1 or 2 (lowest is 3, in paused Daily Water). Most new keywords have no score yet. At least 3 enabled keywords are "Low search volume".
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) confirmed paused.
 - Wording to decide: live Year-End Giving ads (Kidney Charity Donation and Year-End Tax-Deductible Giving) say "kidney donors", and Kidney Charity Donation has the keyword "kidney charity donation". Google shows them Eligible, but Lauren's wording rule says to avoid these. Left as is.
+- 8:01 AM: Lauren's idea -> new RSA in Peptides ad group: "The Downside of Peptides" (+ Are Peptides Safe?, risks, ask your doctor) -> /health/are-peptides-safe. No product names.

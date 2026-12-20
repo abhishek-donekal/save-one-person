@@ -702,3 +702,4 @@ More ARPA-H PRINT companies for later Tuesdays: AcroCyte, Triple Ring, Evia Bio,
 | 2026-12-19 | 3D | Syntax Bio (programmed stem cells) | Brad Merrill | brad@cellgorithm.com | same | draft r-7315497704236977801 |
 - Blog draft "The future of organ donation" at ops/blog-drafts/2026-12-future-of-living-organ-donation.md (not published).
 - Podcasts / media units / philanthropists: left to the regular Wed/Thu/Fri runs.
+- 2026-12-20 ~8:00 AM: Lauren OK -> SENT 18 drafts: 9 Share-the-Alert (Kiwanis, WMCHealth, Living Lutheran, Optimist, VFW, Knights of Columbus, ABC7 Chicago, ABC7 L.A., KTUU), 6 organ/3D $25K partner letters (AcroCyte, Triple Ring, Evia Bio, LighTopTech, 37degrees, Syntax Bio), 3 Dec 18 drafts (CBS2 NY, NY Community Trust, BICO). Neil Fox answered with Lauren's own words (condensed).
