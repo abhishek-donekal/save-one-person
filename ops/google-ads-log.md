@@ -365,3 +365,9 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Status right after upload: Walker, Gavin, both Donate, How to Become = Eligible (policy review pending); Riyanshi, Heart Healthy Foods List = Under review.
 - Budgets unchanged: $175 + $120 + $25 + $9 = $329/day.
 - NEXT: once new ads show Approved, pause old "How to Donate a Kidney"/"Donate a Kidney to a Stranger" ads and the James Ellsworth ad group; add sitelinks, negative keywords, conversion tracking, QS-rule; appeal blocked keywords.
+
+## Dec 20, 2026 ~5:07 AM ET — 4 health/longevity ad groups LIVE (health-longevity-ads-1220.csv, 32 changes, 0 errors)
+- Lauren's picks: How to live longer naturally, Foods that help you live longer, How to improve gut health, How to reduce inflammation naturally. In Health Tips campaign (budget unchanged $25/day; total still $329).
+- New landing pages: /health/how-to-live-longer-naturally, /health/foods-that-help-you-live-longer, /health/how-to-improve-gut-health, /health/how-to-reduce-inflammation-naturally (all live). Each has 5 keywords and 2 RSAs.
+- Fixed: Heart Healthy Foods ad pointed to /health/heart-foods (did not exist) -> redirect to /health/heart-healthy-foods.
+- Open: Lauren wants the "apple pie" video with Carolyn (Ann Wigmore) on these pages — not found in repo/YouTube yet; asked her.
