@@ -133,7 +133,7 @@ export default async function MediaPage() {
     { id: 'radio', label: 'Radio & Podcasts', title: 'On the radio and in podcasts.', items: cards.filter((c) => c.type === 'interview' || c.type === 'podcast').sort(byFeatured) },
     { id: 'articles', label: 'Articles', title: 'In newspapers and magazines.', items: cards.filter((c) => c.type === 'article').sort(byFeatured) },
   ].filter((sec) => sec.items.length > 0)
-  const OUTLETS = ['PIX11', 'NY1 News', 'FOX 5', '1010 WINS', 'WWOR Radio', 'eHealth Radio', 'Tony Robbins Podcast', 'National Enquirer', 'Star Magazine', 'Cosmopolitan', 'Our Town', 'ShoutoutMiami', 'NYC Mayor\u2019s Office']
+  const OUTLETS = ['PIX11', 'NY1 News', 'FOX 5', '1010 WINS', 'WWOR Radio', 'eHealth Radio', 'Tony Robbins Podcast', 'National Enquirer', 'Star Magazine', 'Cosmopolitan', 'Our Town', 'ShoutoutMiami', 'Voyage MIA', 'NYC Mayor\u2019s Office']
 
   return (
     <>

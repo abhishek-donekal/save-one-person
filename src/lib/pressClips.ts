@@ -14,6 +14,20 @@ export type PressClip = {
 
 export const PRESS_CLIPS: PressClip[] = [
   {
+    // Lauren (Dec 19): her Voyage MIA magazine interview (July 9, 2026). Summary + link to the full piece.
+    slug: 'voyage-mia-meet-lauren-finkelstein',
+    title: 'Meet Lauren Finkelstein of Miami / South Florida',
+    outlet: 'Voyage MIA',
+    date: 'July 9, 2026',
+    image: 'https://voyagemia.com/wp-content/uploads/2026/07/c-1782406956897-personal_1782406956754_1782406956754_lauren_finkelstein_img_5018-1000x600.jpg',
+    w: 1000,
+    h: 600,
+    link: 'https://voyagemia.com/interview/meet-lauren-finkelstein-of-miami-south-florida/',
+    summary: [
+      'Voyage MIA magazine sat down with Lauren about her path from MTV and TV promos to founding Save One Person, and her mission to share one person\u2019s story with the world every week so a stranger can step forward and save a life.',
+    ],
+  },
+  {
     // Lauren (Dec 19): her real ShoutoutMiami interview, condensed (no ad blanks). Full piece linked.
     slug: 'shoutoutmiami-meet-lauren-finkelstein',
     title: 'Meet Lauren Finkelstein, Founder of Save One Person',

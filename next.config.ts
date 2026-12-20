@@ -26,6 +26,7 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "img.youtube.com" },
       { protocol: "https", hostname: "i.ytimg.com" },
       { protocol: "https", hostname: "cdn.shoutoutmiami.com" },
+      { protocol: "https", hostname: "voyagemia.com" },
     ],
   },
   async headers() {
