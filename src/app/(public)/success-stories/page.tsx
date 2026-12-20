@@ -5,6 +5,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { createClient } from '@/lib/supabase/server'
 import DonateCallout from '@/components/ui/DonateCallout'
+import { storyPhoto } from '@/lib/storyPhotos'
 
 export const metadata: Metadata = {
   title: 'Success Stories: Donors Found Through the Media',
@@ -50,12 +51,12 @@ export default async function SuccessStoriesPage() {
                 <div key={story.id} className="story-card">
                   <div className="story-card-img">
                     <Image
-                      src={story.image_url || 'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/legacy/assets/hero-hands-f9VxfxAk.jpg'}
+                      src={storyPhoto(story.slug, story.image_url) || 'https://kglvtgohmfulykkspfmj.supabase.co/storage/v1/object/public/site-assets/legacy/assets/hero-hands-f9VxfxAk.jpg'}
                       alt={/^unnamed/i.test(story.patient_name || '') ? story.title : story.patient_name}
                       width={400}
                       height={240}
                       sizes="(max-width: 640px) 100vw, 400px"
-                      style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: focusFor(story.image_url) }}
+                      style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: focusFor(storyPhoto(story.slug, story.image_url) || '') }}
                     />
                   </div>
                   <div className="story-card-body">
