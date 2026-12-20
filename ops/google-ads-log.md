@@ -358,3 +358,10 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Note: Google never charges/spends past the $329/day grant cap; the over-budget setting is a tidy-up, not a money risk.
 - 2026-12-20 ~4:25 AM ET, Lauren YES ("You're not following the grant rules... we could lose our account"): Become $120 -> $70, Health Tips $100 -> $50. TOTAL NOW $329/day (Children 50, Urgent 50, Become 70, Year-End 80, Brand 29, Health Tips 50). Paused ad group "Daily Water" (463 impr / 9 clicks MTD).
 - Morning/night checkup task (trig_01B5URwTcKKrJe7EdzgtcMef) updated: now emails save1person@aol.com + phone push every run (she wasn't seeing chat-only reports), checks budget total <= $329 and auto-fixes it, uses saveoneperson.org as the approved domain.
+
+## Dec 20, 2026 ~4:56 AM ET — new ads LIVE (bulk upload living-donor-ads-1220.csv)
+- Lauren said "Yes, put them live." Upload: 32 changes, 0 errors, finished successfully.
+- New ad groups: Become a Living Donor (9 keywords, 2 RSAs), Patient Stories (4 general keywords; Walker Danek, Gavin Durham, Riyanshi Das RSAs), Donate to Charity (6 keywords, 2 RSAs). Heart Healthy Foods got 3 keywords + 1 new RSA.
+- Status right after upload: Walker, Gavin, both Donate, How to Become = Eligible (policy review pending); Riyanshi, Heart Healthy Foods List = Under review.
+- Budgets unchanged: $175 + $120 + $25 + $9 = $329/day.
+- NEXT: once new ads show Approved, pause old "How to Donate a Kidney"/"Donate a Kidney to a Stranger" ads and the James Ellsworth ad group; add sitelinks, negative keywords, conversion tracking, QS-rule; appeal blocked keywords.
