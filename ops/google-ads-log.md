@@ -356,3 +356,5 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Lowered: Children Need a Living Kidney Donor $100 -> $50, Urgent Requests - Patients $100 -> $50. Account total now $429/day.
 - Third change (Become a Living Kidney Donor $120 -> $70) was blocked by the safety check (needs Lauren's explicit OK). Still to do with her YES: Become $70, Health Tips $50 (= $329/day); pause Daily Water ad group (CTR 2.72%).
 - Note: Google never charges/spends past the $329/day grant cap; the over-budget setting is a tidy-up, not a money risk.
+- 2026-12-20 ~4:25 AM ET, Lauren YES ("You're not following the grant rules... we could lose our account"): Become $120 -> $70, Health Tips $100 -> $50. TOTAL NOW $329/day (Children 50, Urgent 50, Become 70, Year-End 80, Brand 29, Health Tips 50). Paused ad group "Daily Water" (463 impr / 9 clicks MTD).
+- Morning/night checkup task (trig_01B5URwTcKKrJe7EdzgtcMef) updated: now emails save1person@aol.com + phone push every run (she wasn't seeing chat-only reports), checks budget total <= $329 and auto-fixes it, uses saveoneperson.org as the approved domain.
