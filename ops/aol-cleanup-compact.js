@@ -77,3 +77,6 @@ window.kscan=async(qs,t)=>{KDONE=0;for(const q of qs){if(STOP)break;const [kw,o]
 window.poll=async(s=34)=>{const t0=Date.now();while(Date.now()-t0<s*1000&&!(QDONE&&KDONE))await sleep(400);const L=OUT.splice(0,150);HIST.push(...L);const r=['Q'+QDONE+' K'+KDONE+' '+QI+' err'+ERRS+' gone'+GONE.length];for(let i=0;i<L.length;i+=11)r.push(L.slice(i,i+11).join(' ## ').replace(/[=&?%]/g,' '));return r};
 // job([spoof domains],[brand domains],[scan queries],seconds each,[sweepQ queries]) runs everything in order.
 window.job=async(s,b,q,t,sw=[])=>{if(s.length)await runQ(s,'s');if(b.length)await runQ(b,'b');if(sw.length)await sweepQ(sw);if(q.length)await kscan(q,t)};
+
+// ===== Dec 20 03:13 run additions =====
+// LOOK-ALIKE WORDS: job([],[],['prequaiify','heaith','smaii','ioans','caii','totai','lnsurance'],6) with MIS=1 lists spoof domains that write capital I for l. Then job([new domains],[],[next words],6).
