@@ -373,3 +373,6 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Open: Lauren wants the "apple pie" video with Carolyn (Ann Wigmore) on these pages — not found in repo/YouTube yet; asked her.
 - 5:10 AM: Lauren OK'd dropping brand ads -> Save One Person Brand campaign PAUSED, its $9 moved to Health Tips ($25 -> $34). Enabled total: 175 + 120 + 34 = $329.
 - Proposed (NOT done, awaiting her yes): Health $150 / Living donors $100 / Donations $79.
+- 5:13 AM: Healthy Desserts ad group LIVE (6 keywords, 2 RSAs) -> /health/healthy-desserts (Carolyn's "Staying Alive" crunchy snacks/flax crackers video, where they talk about apple pie, + "Stop Buying Chips").
+- 5:15 AM: Lauren said "Yeah, let's try it" to the new split. Budgets now: Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79, Brand PAUSED. Total $329/day.
+- Rule going forward (Lauren: "we don't have time to play"): each checkup, pause any ad/ad group with ~100+ impressions and CTR under 4%.
