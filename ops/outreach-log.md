@@ -688,3 +688,17 @@ Gmail DRAFTS ~11:30 AM ET, white logo inline, "What X gains" + press footer, sig
 More ARPA-H PRINT companies for later Tuesdays: AcroCyte, Triple Ring, Evia Bio, LighTopTech, 37degrees, Syntax Bio.
 - Dec 18 12:10 PM: Lauren: "do 25k for ask". The 10 drafts above were deleted and re-made with "Presenting Partner: $25,000 for one year" (Partners page + homepage logo 12 mo, Save One Alert feature, "presented by" on POTW videos, named campaign). New draft ids: Matricelf r-8131153515061741154, Ossiform r3274498649980048299, Advanced Solutions r-6630479367635839446, IVIVA r3469566192402153881, UPM r5213526475256135489, Auxilium r-2440625942434854947, Cytoink r7933556572146916986, 3D BioLabs r-2514061127957191525, Vascugen r4755432404670152400, Trailhead r7020738175088717696. Still waiting for Lauren's OK to send.
 - Dec 18 ~12:50 PM ET: Lauren "Yes, send all 10". SENT all 10 $25K 3D Presenting Partner letters from save1person1@gmail.com (msgs 1a28a462d843a449 … 1a28a464a0f56c8e).
+
+## 2026-12-19 (Sat night, overnight work Lauren asked for) — drafts only, nothing sent
+- Share-the-Alert (for Mon Dec 21): the 9 held drafts were re-made with **Riyanshi Das, age 12** as Person of the Week (blurb + links to /urgent-requests/riyanshi-das and nkr.org/KKP525; new heart logo inline). Old William versions deleted. New draft ids: KTUU r3639030265466184894, ABC7 LA r5222685807592369248, ABC7 Chicago r253517512970862744, Knights of Columbus r1133425492354235405, VFW r-5445840674679159334, Optimist r2449863426535941567, Living Lutheran r6445237016330217855, WMCHealth r2253754124310980842, Kiwanis r7062326943574059584.
+- 3D (for Tue Dec 22), $25K Presenting Partner, same letter as the Dec 18 batch Lauren approved; contacts from ARPA-H PRINT teaming page; Gmail Sent checked, none contacted before:
+| Date | Theme | Org | Contact | Email | Source | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-19 | 3D | AcroCyte Therapeutics (organoids from small samples) | Ying Chih Chang | CEO@acrocyte.com | https://arpa-h.gov/explore-funding/programs/print/teaming | draft r-4977900086731134170 |
+| 2026-12-19 | 3D | Triple Ring Technologies | H. Roger Tang, PhD | rtang@tripleringtech.com | same | draft r1633740587562291288 |
+| 2026-12-19 | 3D | Evia Bio (non-toxic cryopreservation) | Adam Joules | Adam.joules@eviabio.com | same | draft r-3086741878823018523 |
+| 2026-12-19 | 3D | LighTopTech (3D tissue imaging) | Cristina Canavesi, PhD | cristina@lightoptech.com | same | draft r-8354153924215775277 |
+| 2026-12-19 | 3D | 37degrees (portable cell culture) | Tilak Jain | tilak.jain@37-degrees.com | same | draft r-3609330976469676722 |
+| 2026-12-19 | 3D | Syntax Bio (programmed stem cells) | Brad Merrill | brad@cellgorithm.com | same | draft r-7315497704236977801 |
+- Blog draft "The future of organ donation" at ops/blog-drafts/2026-12-future-of-living-organ-donation.md (not published).
+- Podcasts / media units / philanthropists: left to the regular Wed/Thu/Fri runs.
