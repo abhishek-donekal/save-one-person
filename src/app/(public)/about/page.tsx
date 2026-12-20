@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import YouTubeFacade from '@/components/ui/YouTubeFacade'
 
 export const metadata: Metadata = {
   title: 'About Us: How We Use the Media to Find Living Donors',
@@ -217,14 +218,9 @@ export default function AboutPage() {
                 Our long-term goal is to inspire every media outlet — TV, radio, print, and digital — to create their own Save One Person unit. Watch how one story, shared widely, can become a life-saving connection.
               </p>
             </div>
-            <div style={{ borderRadius: 'var(--r-3xl)', overflow: 'hidden', boxShadow: 'var(--shadow-soft)', aspectRatio: '16/9', background: '#000' }}>
-              <iframe
-                src="https://www.youtube.com/embed/ZEF9VNqnK-M"
-                title="Save One Person — Our Vision"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-                style={{ width: '100%', height: '100%', border: 0 }}
-              />
+            {/* Lauren (Dec 19): real video frame instead of the "Our Mission" graphic */}
+            <div style={{ borderRadius: 'var(--r-3xl)', overflow: 'hidden', boxShadow: 'var(--shadow-soft)' }}>
+              <YouTubeFacade id="ZEF9VNqnK-M" poster="https://i.ytimg.com/vi/ZEF9VNqnK-M/hq2.jpg" title="Save One Person — Our Vision" />
             </div>
           </div>
 
