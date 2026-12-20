@@ -376,3 +376,4 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - 5:13 AM: Healthy Desserts ad group LIVE (6 keywords, 2 RSAs) -> /health/healthy-desserts (Carolyn's "Staying Alive" crunchy snacks/flax crackers video, where they talk about apple pie, + "Stop Buying Chips").
 - 5:15 AM: Lauren said "Yeah, let's try it" to the new split. Budgets now: Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79, Brand PAUSED. Total $329/day.
 - Rule going forward (Lauren: "we don't have time to play"): each checkup, pause any ad/ad group with ~100+ impressions and CTR under 4%.
+- 5:21 AM: New living donor ads showing Eligible -> PAUSED old ad groups James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger (Lauren asked to take them down).
