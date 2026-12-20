@@ -151,3 +151,9 @@ Shorts: the archive Shorts (FOX 5, Why I Started, Sara Saw Him, How You Can Help
 | aVic2Qqg5QY | 1 |
 | 7wpjH3n4WkM | 1 |
 | Vte9KuQuMXs | 3 |
+
+## Dec 19, 2026 (night) — all graphic covers → real frames (Lauren: "change all graphics on youtube to real video")
+- 107 long videos had graphic covers. Picked the best of YouTube's 3 stills for each (smile/closed mouth; never mouth wide open), uploaded as 1280x720 custom thumbnails (maxres, else sd/hq cropped to 16:9). Picks: Studio localStorage `_pm` and /home/claude/wk/thumbpicks.json.
+- DONE ~88. YouTube's "Daily custom thumbnail limit reached" stopped the last few. Re-do Dec 20 night: KOYL8hKHWKA, pMBS-9IccE4, 7wpjH3n4WkM, Vte9KuQuMXs (+ check F0_4ZxpQXRw, __ge40gDGOg, gQxetEWJhJg, m0PAIiQQxfk).
+- SKIPPED on purpose: every still has her mouth wide open — "Living Liver Donation", "How You Can Help Save a Life", "What Are Poisons?" (need a frame from the video file); the whole video is the old Save1Person graphic layout, so no real frame exists — "How to Save the World!", "Success Story: Jessica Vares", "Save One Person in the Media", both "Jack Guida" videos; private, no stills — Torrey Green (one copy), Molly Pearce (one copy).
+- Method that works: JS puts the file into `input#file-loader` (DataTransfer), then a REAL mouse click on Save (1251,96). JS `.click()` on #save does not save.
