@@ -10,7 +10,7 @@ export const FEATURED_REQUESTS = [
     medical_condition: 'FSGS (Focal Segmental Glomerulosclerosis), Kidney Failure',
     story_text: `💛 SAVE ONE PERSON ALERT: Riyanshi Das, 12, needs a living kidney donor.
 
-Riyanshi is a 7th grader at North Forsyth Middle School in Georgia. She loves to laugh and play with her friends, and making new friends is her favorite thing to do. She also loves reading books and crafting.
+Riyanshi is a 7th grader in Georgia. She loves to laugh and play with her friends, and making new friends is her favorite thing to do. She also loves reading books and crafting.
 
 Back in India, Riyanshi was diagnosed with nephrotic syndrome in 2022. Her kidney disease is caused by FSGS, a rare condition that leaves scar tissue in the kidneys. Since then her kidney function has gotten much worse, and now both of her kidneys are failing. She has been referred for a transplant evaluation.
 
