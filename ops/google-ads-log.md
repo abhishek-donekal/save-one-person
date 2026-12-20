@@ -377,3 +377,17 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - 5:15 AM: Lauren said "Yeah, let's try it" to the new split. Budgets now: Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79, Brand PAUSED. Total $329/day.
 - Rule going forward (Lauren: "we don't have time to play"): each checkup, pause any ad/ad group with ~100+ impressions and CTR under 4%.
 - 5:21 AM: New living donor ads showing Eligible -> PAUSED old ad groups James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger (Lauren asked to take them down).
+
+## 2026-12-20 morning checkup (scheduled run, ~7:45 AM ET)
+- **No changes made in Google Ads.** Nothing met a pause or budget rule.
+- Budget: $329/day total (Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79). Only these 3 campaigns are enabled. OK.
+- Dec 1-20: 889 impressions, 27 clicks, **account CTR 3.04% (rule is 5%)**, 0 conversions, $177.51 of grant credit.
+- Per ad group (impr / clicks / CTR): Heart Healthy Foods 396 / 17 / 4.29%; Daily Water (paused) 463 / 9 / 1.94%; How to Donate a Kidney (paused) 8 / 0; Gut Health 5 / 0; Donate a Kidney to a Stranger (paused) 4 / 0; Reduce Stress 4 / 0; Healthy Desserts 4 / 0; Live Longer Naturally 2 / 0; Reduce Inflammation 1 / 0; all others 0. Counts moved by a few while reading.
+- Fast rule (100+ impr, under 4%): Daily Water is the only one, already paused. Heart Healthy Foods is just above the line; watch it.
+- Disapproved: 1 ad, "Heart Healthy Foods List" (Destination not working, 404 on /health/heart-foods). Google last checked at 5:01 AM ET. The address now redirects to /health/heart-healthy-foods and loads (checked in Chrome). Appeal form was opened and CANCELLED, not submitted: it needs a personal confirmation statement. Needs Lauren's OK.
+- Limited: "How to Become a Living Donor" ad (Become a Living Donor), Policy (Clickbait). Still able to run.
+- 2-ads rule gaps: Reduce Stress has 1 ad, Peptides has 1 ad, Heart Healthy Foods has 2 but only 1 can run.
+- Sitelinks: 3 Eligible. OK.
+- Keywords: all 165 read. None disapproved, none with Quality Score 1 or 2 (lowest is 3, in paused Daily Water). Most new keywords have no score yet. At least 3 enabled keywords are "Low search volume".
+- Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) confirmed paused.
+- Wording to decide: live Year-End Giving ads (Kidney Charity Donation and Year-End Tax-Deductible Giving) say "kidney donors", and Kidney Charity Donation has the keyword "kidney charity donation". Google shows them Eligible, but Lauren's wording rule says to avoid these. Left as is.
