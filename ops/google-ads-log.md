@@ -371,3 +371,5 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - New landing pages: /health/how-to-live-longer-naturally, /health/foods-that-help-you-live-longer, /health/how-to-improve-gut-health, /health/how-to-reduce-inflammation-naturally (all live). Each has 5 keywords and 2 RSAs.
 - Fixed: Heart Healthy Foods ad pointed to /health/heart-foods (did not exist) -> redirect to /health/heart-healthy-foods.
 - Open: Lauren wants the "apple pie" video with Carolyn (Ann Wigmore) on these pages — not found in repo/YouTube yet; asked her.
+- 5:10 AM: Lauren OK'd dropping brand ads -> Save One Person Brand campaign PAUSED, its $9 moved to Health Tips ($25 -> $34). Enabled total: 175 + 120 + 34 = $329.
+- Proposed (NOT done, awaiting her yes): Health $150 / Living donors $100 / Donations $79.
