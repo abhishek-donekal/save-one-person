@@ -46,3 +46,9 @@ Daily check Dec 18 7:50 PM: PARTIAL. Chrome on Lauren's computer was not connect
 | Dec 19, 2026 8:44 AM | Neil Fox (neilfox@northfoxdigital.com) | Contact form: wants a statement for an article about Save One Person on northfoxdigital.com (possible paid-article pitch) | Emailed Lauren Dec 19 7:05 PM; no reply sent |
 
 Daily check Dec 19 7:05 PM: 1 new contact message (Neil Fox, above). No new donor sign-ups. Urgent requests: Riyanshi Das still DRAFT (as before). admin@ mailbox not checked this round.
+| Dec 19, 2026 5:07 PM | M.R. (Peru; full name and details not written here because this repo is public: see Gmail "Help.", Dec 19) | Asked for money, not a donor | Kind "that's not the work we do" reply sent Dec 19 ~7:50 PM. Nothing more to do |
+| Dec 19, 2026 10:51 AM | Kent Bressler (Kent's Kidney Stories podcast) | Reply to Nov 18 pitch: short call in January, recording end of Feb or later | Lauren replied herself Dec 19 12:02 PM (any time after Jan 19). Waiting for Kent |
+
+Update on Neil Fox: Lauren replied herself Dec 19 9:00 AM; he answered 9:15 AM that the feature is free and asked what she learned from the first Save One Alerts. Already on her waiting-for-OK list; no reply sent.
+
+Daily check Dec 19 7:50 PM: all three places checked. No new donor sign-ups, contact messages or urgent-request drafts since 7:05 PM. admin@ mailbox (Focused and Other): nothing from real people since Blane Bachelor Dec 17, only bounces. Riyanshi Das: her page is already live from the website code (Lauren OK), so the DRAFT row in the admin is a leftover copy; don't publish it or it may show twice. Her live page text names her school, against the Dec 18 note to leave it off; asked Lauren. Spreadsheet copy on her computer not updated (folder not connected).
