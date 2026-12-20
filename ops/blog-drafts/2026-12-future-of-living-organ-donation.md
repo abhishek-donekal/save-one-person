@@ -1,4 +1,4 @@
-# DRAFT (not published) — for the website blog + a newsletter panel
+# PUBLISHED Dec 19 (Lauren: "yes a blog post") — live copy is in src/lib/blogPosts.ts
 
 **Title:** The Future of Organ Donation Is Coming. Here's Why Living Kidney Donors Still Matter Today
 **Suggested newsletter panel title:** "Printed organs, pig kidneys and you"

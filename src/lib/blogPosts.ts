@@ -29,6 +29,78 @@ export interface StaticBlogPost {
 
 export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
   {
+    id: 'static-2026-12-20-future-of-organ-donation',
+    slug: 'future-of-organ-donation-printed-organs-pig-kidneys-living-donors',
+    title: 'The Future of Organ Donation Is Coming. Here’s Why Living Kidney Donors Still Matter Today',
+    seo_title: 'Printed Organs, Pig Kidneys and Living Kidney Donors',
+    seo_description:
+      '3D-printed organs and gene-edited pig kidneys are on the way. Here is where they stand in 2026, and why a living kidney donor is still the miracle that works today.',
+    excerpt:
+      'Scientists are printing kidney tissue and testing gene-edited pig kidneys in people. Here is what is real, what is still years away, and how you can help someone who needs a living kidney donor right now.',
+    featured_image_url: 'https://i.ytimg.com/vi/GCAg_vUkurc/hq3.jpg',
+    image_alt: 'Bonnie LaRossa, whose kidney swap helped save 8 lives after she saw a Save One Alert on PIX11',
+    author: 'Save One Person',
+    category: 'Living Donation',
+    published_at: '2026-12-20T09:00:00-05:00',
+    tags: ['Future of organ donation', '3D-printed organs', 'Pig kidney', 'Xenotransplant', 'Paired kidney exchange', 'Living kidney donor'],
+    share_text: 'Printed organs and pig kidneys are coming. Until then, a living kidney donor is the miracle that works today:',
+    show_donate: true,
+    related: [
+      { href: '/urgent-requests', label: 'Who needs a living kidney donor this week' },
+      { href: '/blog/not-a-match-you-can-still-help-paired-kidney-exchange', label: 'Not a match? How a kidney swap still helps' },
+      { href: '/blog/how-living-kidney-donation-works', label: 'How living kidney donation works, step by step' },
+      { href: '/become-a-donor', label: 'Join our living kidney donor list' },
+    ],
+    content: `More than 90,000 people in the U.S. are waiting for a kidney right now, and about 12 of them die every day while they wait. Science is racing to change that. Here are three things happening right now, and what each one means for someone who needs a **living kidney donor** today.
+
+## 1. Printing organs on demand
+
+A U.S. government health agency, ARPA-H, runs a program called PRINT. Its goal sounds like science fiction: 3D-print a new kidney, liver or heart from a patient’s own cells, so it matches their body and they don’t need anti-rejection drugs for life.
+
+Teams are already at work. In January 2026, the Wake Forest Institute for Regenerative Medicine received an award of up to $24.8 million over five years to bioprint kidney tissue that can help failing kidneys work better. Other teams are working on printed livers and on the special "inks" that keep living cells alive.
+
+**What it means today:** it is real and it is coming, but it is still years away from patients. It can’t help someone who needs a kidney this year.
+
+## 2. Pig kidneys that work in people
+
+Scientists can now edit the genes of specially raised pigs so their kidneys are less likely to be rejected by a human body.
+
+- In November 2026, Mass General Brigham and eGenesis announced that a 58-year-old woman had lived more than a year without dialysis after receiving a gene-edited pig kidney, a first.
+- Tim Andrews lived for about a year with a pig kidney and then, in January 2026, received a human kidney.
+- Clinical trials have started at hospitals including NYU Langone. Experts at the National Kidney Foundation hope the treatment could be approved within 5 to 10 years.
+
+**What it means today:** huge hope for the future, especially for people who may never find a match. For now, it is only available in trials.
+
+## 3. Kidney swaps: help that works right now
+
+Here is the part that saves lives today. Many people have a family member or friend who wants to give them a kidney but isn’t a match. Through **paired exchange**, a "kidney swap," that donor gives to a stranger who does match, and the patient gets a kidney from someone else’s donor. One generous person can start a chain that saves several lives.
+
+The National Kidney Registry runs the biggest swap network in the country and is part of close to a third of all living-donor kidney transplants in the U.S.
+
+That is how Bonnie LaRossa’s story went. She saw a Save One Alert on PIX11, entered a kidney swap, and 8 lives were saved. [Read Bonnie’s story](/success-stories).
+
+## The bottom line
+
+Printed organs and pig kidneys are the future. A living kidney donor is the miracle that works today, and living-donor kidneys often come sooner and last longer.
+
+**How you can help right now:**
+
+- See who needs a living kidney donor this week: [Urgent Requests](/urgent-requests)
+- You don’t have to be a match to help. Share a story. The right person may be one share away.
+
+**Enough talk. Let’s save one.**
+
+## Sources
+
+- [ARPA-H PRINT program](https://arpa-h.gov/explore-funding/programs/print)
+- [Wake Forest PRINT award, January 2026](https://newsroom.wakehealth.edu/news-releases/2026/01/arpa-h-print-program-supports-wfirm-led-award)
+- [American College of Surgeons: two pig kidney milestones, December 2026](https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/december-1-2026-issue/kidney-xenotransplantation-reaches-two-major-clinical-milestones/)
+- [Tim Andrews case report](https://eurekalert.org/news-releases/1142310)
+- [National Kidney Foundation: pig kidney transplants explained](https://www.kidney.org/news-stories/pig-kidney-transplants-humans-xenotransplantation-explained-experts)
+- [NYU Langone: first trial surgery](https://nyulangone.org/news/first-gene-edited-pig-kidney-transplant-clinical-trial-begins-nyu-langone-health)
+- [UAB: the National Kidney Registry’s share of living-donor transplants](https://www.uab.edu/news/health-medicine/uab-performs-first-national-kidney-registry-transplants-in-alabama)`,
+  },
+  {
     id: 'static-2026-12-15-lauren-media-journey',
     slug: 'lauren-finkelstein-tv-producer-who-uses-the-news-to-find-living-kidney-donors',
     title: 'Five Minutes of Airtime Can Save a Life: How a TV Producer Turned the News Into a Lifeline',
