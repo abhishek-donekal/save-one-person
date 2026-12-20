@@ -67,3 +67,13 @@ window.judge3=judge;window.judge=x=>ME(x)||/save one person/i.test(x.txt)?0:/^\W
 // After new domains are in SPOOF, sweepQ(['from:online','from:.us','from:.pro']) clears dozens at once. Never queue charitytick.com or approvedfunding.com (real kidney-donation contacts).
 window.NM3=/^\W*(Chase Online (Unusual|Security Alert)|M&T Alerts|Must See Places|Devastating Disasters|Detangle Love|PersonalWinners|Brainy Savings|Renewal ?By ?Andersen|EZ ?Vision|Spacebag|Space Chews|Us Weekly Magazine|Kids Live Safe|JG ?Wentworth|Cartoons For Us|CreditCardBonus|PersonalLoanPro|LendingForBadCredit|Ultra Thrive Labs)/i;
 window.judge4=judge;window.judge=x=>ME(x)||/save one person/i.test(x.txt)?0:NM3.test(x.txt)&&!/(^|\.)(chase|mtb|renewalbyandersen|jgwentworth)\./.test(x.dom)?1:judge4(x);
+
+// ===== Dec 20 02:13 run additions (paste last) =====
+// MIS filter: with MIS=1, put() lists only senders whose display name does NOT match their domain (spoofs stand out). Results go to OUT; read them with `await poll(36)` (max 2-3 polls per browser_batch), no console needed.
+window.mism=(d,s)=>{const h=s.slice(0,44).toLowerCase(),dd=d.replace(/\W/g,'');if(/\bre:|\bfwd?:|via |contact form/i.test(s))return 0;for(const w of h.split(/[^a-z0-9]+/))if(w.length>=4&&dd.includes(w))return 0;const p=d.split('.');const m=(p.length>1?p[p.length-2]:p[0]).replace(/\W/g,'');if(m.length>=3&&h.replace(/\W/g,'').includes(m))return 0;return 1};
+window.MIS=1;window.OUT=[];window.HIST=[];
+window.put=()=>{for(const [d,a] of Object.entries(ALL).sort((a,b)=>b[1].n-a[1].n)){if(SHOWN.has(d)||hit(SPOOF,d)||hit(BRAND,d))continue;SHOWN.add(d);if(IGN.test(d)||(MIS&&!mism(d,a.s[0]||'')))continue;OUT.push(a.n+' '+d+' | '+(a.s[0]||'').slice(0,48))}ALL={}};
+window.kscan=async(qs,t)=>{KDONE=0;for(const q of qs){if(STOP)break;const [kw,o]=q.split('|');await collect('/f/search?keyword='+encodeURIComponent(kw)+'&folders=1'+(o?'&order='+o:''),t);put()}KDONE=1};
+window.poll=async(s=34)=>{const t0=Date.now();while(Date.now()-t0<s*1000&&!(QDONE&&KDONE))await sleep(400);const L=OUT.splice(0,150);HIST.push(...L);const r=['Q'+QDONE+' K'+KDONE+' '+QI+' err'+ERRS+' gone'+GONE.length];for(let i=0;i<L.length;i+=11)r.push(L.slice(i,i+11).join(' ## ').replace(/[=&?%]/g,' '));return r};
+// job([spoof domains],[brand domains],[scan queries],seconds each,[sweepQ queries]) runs everything in order.
+window.job=async(s,b,q,t,sw=[])=>{if(s.length)await runQ(s,'s');if(b.length)await runQ(b,'b');if(sw.length)await sweepQ(sw);if(q.length)await kscan(q,t)};
