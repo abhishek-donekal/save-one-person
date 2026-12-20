@@ -183,6 +183,27 @@ export const HEALTH_TOPICS: HealthTopic[] = [
     ],
     helpLine: 'Taking care of your body is a gift. So is helping someone else. A person is waiting for a living kidney donor right now. Read their story and share it.',
   },
+  {
+    slug: 'healthy-desserts',
+    label: 'Healthy Desserts',
+    title: 'Healthy Desserts That Actually Taste Good',
+    seoTitle: 'Healthy Desserts That Taste Good: Easy, Natural Ideas',
+    description:
+      'Tasty desserts made from real food: fruit, nuts, dates and seeds instead of white sugar and flour. Watch Carolyn Marin of the Ann Wigmore Institute make a healthy apple pie.',
+    intro:
+      'You do not have to give up dessert to eat well. Carolyn Marin, who runs the kitchen at the Ann Wigmore Institute (annwigmore.org), makes treats like apple pie from fruit, nuts and seeds.',
+    videos: ['unlG6UhPHpM', 'tVcxVnwFh2M', 'VVXYFd3R3XE'],
+    tips: [
+      { title: 'Start with fruit', text: 'Apples, berries, bananas and mangoes are naturally sweet.' },
+      { title: 'Sweeten with dates', text: 'Blended dates can stand in for white sugar in pies, bars and puddings.' },
+      { title: 'Make a nut crust', text: 'Ground nuts and dates pressed into a pan make a pie crust with no white flour.' },
+      { title: 'Add cinnamon and vanilla', text: 'Warm spices make fruit taste sweeter, so you need less sugar.' },
+      { title: 'Try frozen fruit "ice cream"', text: 'Blend frozen bananas until creamy. That is it.' },
+      { title: 'Add seeds', text: 'Chia, flax and hemp seeds add crunch and healthy fats.' },
+      { title: 'Keep portions small', text: 'Even healthy desserts are a treat. Enjoy a small slice and savor it.' },
+    ],
+    helpLine: 'Life is sweeter when you share it. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
+  },
 ]
 
 export function getHealthTopic(slug: string) {
