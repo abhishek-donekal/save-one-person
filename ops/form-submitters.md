@@ -52,3 +52,5 @@ Daily check Dec 19 7:05 PM: 1 new contact message (Neil Fox, above). No new dono
 Update on Neil Fox: Lauren replied herself Dec 19 9:00 AM; he answered 9:15 AM that the feature is free and asked what she learned from the first Save One Alerts. Already on her waiting-for-OK list; no reply sent.
 
 Daily check Dec 19 7:50 PM: all three places checked. No new donor sign-ups, contact messages or urgent-request drafts since 7:05 PM. admin@ mailbox (Focused and Other): nothing from real people since Blane Bachelor Dec 17, only bounces. Riyanshi Das: her page is already live from the website code (Lauren OK), so the DRAFT row in the admin is a leftover copy; don't publish it or it may show twice. Her live page text names her school, against the Dec 18 note to leave it off; asked Lauren. Spreadsheet copy on her computer not updated (folder not connected).
+
+- Dec 19 8:05 PM: Lauren OK -> Riyanshi Das urgent request PUBLISHED (top of list). Old YouTube Short gntQBxQTqi0 no longer exists in Studio (only ouv_vZlNlC4 remains). Lauren will record 3 new videos Dec 20.
