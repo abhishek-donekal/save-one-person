@@ -433,3 +433,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - ~8:40 AM (Lauren: "start with the healthy recipes", money not a factor): NEGATIVES added to Health Tips (25 broad: jobs, job, career, salary, pdf, near me, delivery, restaurant(s), menu, cookbook, pills, supplement(s), dog(s), cat, app, meme, lyrics, coupon, amazon, walmart, costco, calculator). 4 account CALLOUTS: Free Recipes & Tips / 501(c)(3) Nonprofit / Real Stories, Real People / Watch Free Videos.
 - NEW AD GROUP "Raw Vegan Recipes" (Health Tips): 12 exact/phrase keywords (raw vegan recipes, oil free salad dressing, zucchini noodles recipe, hummus without chickpeas, oil free pesto, chia seed smoothie, etc.); RSA 7 headlines (Lauren's hooks) + 4 descriptions; final URL saveoneperson.org/health/raw-vegan-recipes. Google: "no policy issues". Eligible.
 - Emailed Google Ad Grants support (case 4-0316000041441) asking which voluntary living-donor keywords are allowed + Clickbait fix (Lauren's request).
+
+## 2026-12-21 daily check (scheduled run, ~10:30 AM ET)
+- Gmail: Surya (Ad Grants support, Dec 21 9:10 AM ET, case 0-5793000041769) confirms account 684-224-8625 is "fully compliant", deactivation lifted, $10,000/month. This is a second confirmation of the Dec 15 reactivation (Rajani). No request from Google. Only other Google email: Dec 20 "Ads disapproved (1)" 404 on "Heart Healthy Foods List", already reported; this morning's checkup saw no disapproved ads.
+- Ads UI (684-224-8625, Chrome): ACTIVE, no deactivation banner. Dec 1-21: 34 clicks, 1.2K impr, $234, avg CPC $6.89 shown (flag for the checkup task: routine says max CPC $2).
+- No changes made (only the checkup task edits Google Ads). CHIEF_OF_STAFF already shows Ad Grants ACTIVE.
