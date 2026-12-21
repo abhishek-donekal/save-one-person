@@ -1,28 +1,30 @@
-# This week (week of 2026-12-14)
+# This week (week of 2026-12-21)
 
-## Person of the Week: Jeffrey (Jeff) Sorrell
-Link: https://www.saveonepersonnow.org/urgent-requests/jeffrey-sorrell (short link /jeff)
-Photo: https://www.saveonepersonnow.org/images/urgent/jeffrey.jpg
-Key facts (all from his page):
-1. Works in a research lab at Dana-Farber in Boston, plays guitar, loves Boston sports and Cape Cod, and is his nephews' biggest fan.
-2. In 2015 his sister donated a kidney so he could get one (part of a 35-pair kidney chain). That kidney gave him nine good years; now he's back on dialysis three days a week, before sunrise, while still going to work. He is hard to match.
-3. You don't have to be his match: through the National Kidney Registry you can donate on his behalf (paired exchange) at nkr.org/WAF939. Testing, surgery and hospital costs are covered; donors can live anywhere in the U.S.
-Never a money ask for Jeff. Website pop-up: Jeffrey Sorrell (weekOf 2026-12-14).
+## Person of the Week: Riyanshi Das, 12
+Link: https://www.saveonepersonnow.org/urgent-requests/riyanshi-das
+Photo: https://www.saveonepersonnow.org/images/urgent/riyanshi-das.jpg
+Key facts (all from her page):
+1. A 7th grader in Georgia who loves to laugh, make new friends, read books and do crafts.
+2. She has FSGS, a rare condition that scars the kidneys; both of her kidneys are failing and she has been referred for a transplant evaluation. In her words: "I want to go back to my normal life where I can roam around with my friends, play tennis with them, play pickleball..."
+3. You don't have to be her match: get screened with the National Kidney Registry at nkr.org/KKP525 and donate on her behalf through a paired exchange. Starting the screening does not commit you to donating.
+Never a money ask for Riyanshi. Website pop-up: already Riyanshi Das (weekOf 2026-12-18), left as is so visitors who closed it aren't shown it again.
 William Fritts still needs a living kidney donor: keep him pinned on Urgent Requests.
 
 ## Post angles (all drafts for Lauren's OK first)
-- Monday Dec 14: Meet Jeff (photo, guitar, Boston, "nine good years from his sister's kidney"), link /jeff. Newsroom video drafts already in Metricool for 5:03 PM (voice still pending).
-- Wednesday Dec 16: How to help / living donation facts: you don't have to be his match; paired exchange through the National Kidney Registry; costs covered; donors anywhere in the U.S.; the transplant team decides who can donate.
-- Friday Dec 18: Share-ask / urgency: "Jeff goes to dialysis before sunrise, then goes to work. Share his story with 3 people. One of them could be the one."
+- Monday Dec 21: Meet Riyanshi (photo, 7th grader, loves crafts and pickleball, "I want to go back to my normal life"), link /urgent-requests/riyanshi-das.
+- Wednesday Dec 23: How to help / living donation facts: you don't have to be her match; paired exchange through the National Kidney Registry; screening at nkr.org/KKP525 doesn't commit you.
+- Friday Dec 25 (Christmas): Share-ask: "The best gift this Christmas can't be wrapped. Share Riyanshi's story with 3 people. One of them could be her miracle."
+These run alongside the 12 Days of Miracles daily posts (ops/12-days-of-miracles.md). Keep to ~2 posts per account per day.
 
-## Go Bless Yourself (email + Friday rotation): last-minute stocking stuffer angle
-Caption: "Running out of shopping days? 🎄 Skip the mall. A 'Go Bless Yourself' tee is the gift that makes them laugh AND does good: every purchase helps Save One Person find living kidney donors. goblessyourself.org · saveonepersonnow.org/shop. Saveonepersonnow.org"
-Image idea: a fireplace mantel with stockings; one stocking has a folded Go Bless Yourself tee peeking out the top, with a little tag "Bless You Too"; "Saveonepersonnow.org" in the corner.
+## Go Bless Yourself (Friday rotation): "ring in 2027 blessed"
+Caption: "New year, same mission 🎉 Start 2027 with a little humor and a lot of heart. A 'Go Bless Yourself' tee makes people smile AND helps Save One Person find living kidney donors. goblessyourself.org · saveonepersonnow.org/shop. Saveonepersonnow.org"
+Image idea: a New Year's Eve countdown party, confetti falling, a friend in a Go Bless Yourself tee raising a glass of sparkling cider; "2027" balloons behind; "Saveonepersonnow.org" in the corner.
 
 Every post ends with "Saveonepersonnow.org".
 
-## Save One Alert (Mon Dec 14): ops/email/2026-12-14-save-one-alert-jeffrey.html
-Lauren approved it Dec 12 ("I think it's good"); scheduled in Kit (broadcast 27614885) for Mon Dec 14 8:00 AM EST. No new issue this week.
+## Save One Alert
+This week's issue (Riyanshi + year-end giving) already went out Sun Dec 20 (Lauren's Dec 18 decision; the Monday send was removed). 12 Days of Miracles emails continue Dec 22, 24, 26, 29, 31. No extra Monday issue this week unless Lauren asks for one.
+Dec 21 run: the Kit connector now says it needs a paid Kit plan, so Claude could not read or create Kit drafts.
 
 ## Standing reminders
 - Patients: the goal is a LIVING KIDNEY DONOR, never money.
