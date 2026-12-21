@@ -703,3 +703,23 @@ More ARPA-H PRINT companies for later Tuesdays: AcroCyte, Triple Ring, Evia Bio,
 - Blog draft "The future of organ donation" at ops/blog-drafts/2026-12-future-of-living-organ-donation.md (not published).
 - Podcasts / media units / philanthropists: left to the regular Wed/Thu/Fri runs.
 - 2026-12-20 ~8:00 AM: Lauren OK -> SENT 18 drafts: 9 Share-the-Alert (Kiwanis, WMCHealth, Living Lutheran, Optimist, VFW, Knights of Columbus, ABC7 Chicago, ABC7 L.A., KTUU), 6 organ/3D $25K partner letters (AcroCyte, Triple Ring, Evia Bio, LighTopTech, 37degrees, Syntax Bio), 3 Dec 18 drafts (CBS2 NY, NY Community Trust, BICO). Neil Fox answered with Lauren's own words (condensed).
+
+## 2026-12-21 (Mon) — Share the Save One Alert (ask: share this week's Person of the Week, Riyanshi Das, 12, Georgia, living kidney donor; ready-to-copy blurb + recent-issue link + sign-up; no money ask)
+Georgia + Indian American angle (Riyanshi lives in Georgia; first diagnosed in India in 2022, per her page). Heart logo inline (resized copy ops/email/outreach-2026-12-21/logo-600.png), "What X gains", press footer. Gmail DRAFTS saved ~05:26 ET; nothing sent, waiting for Lauren's OK. All logs + Gmail (anywhere) checked: none contacted before.
+| Date | Theme | Org | Contact | Email/form | Source URL | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-21 | Share Alert | FOX 5 Atlanta (Good Day Atlanta) | Good Day Atlanta story ideas | gooddayatlanta@fox.com | https://fox5atlanta.com/about-us | draft r2076246241182448132 |
+| 2026-12-21 | Share Alert | The Atlanta Journal-Constitution | community news & tips | communitynews@ajc.com | https://ajc.com/online/frequently-asked-questions-about-the-ajc-newsroom/PqkW7i5cIj1j0hxKELXaWO | draft r429864689950701391 |
+| 2026-12-21 | Share Alert | Rough Draft Atlanta | editors / news tips | editor@roughdraftatlanta.com | https://roughdraftatlanta.com/contact/ | draft r-6053730598458124350 |
+| 2026-12-21 | Share Alert | India Currents | editor | editor@indiacurrents.com | https://indiacurrents.com/contact/ | draft r7884405599616227493 |
+| 2026-12-21 | Share Alert | Khabar magazine (Atlanta) | editorial | letters@khabar.com | https://khabar.com/contact/ | draft r-8456617768506919300 |
+| 2026-12-21 | Share Alert | TV Asia | general | info@tvasiausa.com | https://tvasiausa.com/?p=3786 | draft r756940881594262459 |
+| 2026-12-21 | Share Alert | Indiaspora | community relations | communityrelations@indiaspora.org | https://indiaspora.org/contact/ | draft r5895204597065414695 |
+| 2026-12-21 | Share Alert | Sewa International USA (43 chapters) | general | info@sewausa.org | https://sewausa.org/FAQs | draft r3850069477551463031 |
+| 2026-12-21 | Share Alert | AAHOA (Atlanta HQ, hotel owners) | media inquiries | pr@aahoa.com | https://aahoa.com/about-aahoa/contact | draft r5250331052976516274 |
+| 2026-12-21 | Share Alert | Georgia PTA | office | office@georgiapta.org | https://georgiapta.org/about/contact-us | draft r4083199879092047203 |
+Letter files: ops/email/outreach-2026-12-21/ (build.py, .html, .txt).
+Skipped: American Kidney Fund (already emailed Oct 29 + Nov 12); Atlanta News First (unit invite Dec 3); WSB-TV (Nov 23). News India Times (only a subscription address on its own site). Form only (not used): GPB News https://www.gpb.org/news/pitch-us ; 11Alive (text line). No email found: WABE, Georgia Transplant Foundation.
+NOTE: https://www.saveonepersonnow.org/newsletter-preview.html still shows the Dec 7 Mason Burke issue, so letters call it "a recent issue". Updating it to the Riyanshi issue would help.
+Replies since last run: WMCHealth auto-reply (Andrew LaGuardia left; media contact now Nichole.Copas@wmchealth.org): suggested re-sending the Dec 20 letter to her, waiting for Lauren's OK. Coefficient Giving: automatic "received, will review" (no action). Kent (Kent's Kidney Stories): Lauren already replied herself. press@bico.com bounced again (do not use).
+Leftover drafts from other tasks (Dec 7-17 sponsor, tee, podcast, Upper Manhattan referral) were NOT part of today's list.
