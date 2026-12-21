@@ -409,3 +409,5 @@ Replies since Dec 14: AlveoliX DECLINED (Dec 16). Yankees sent a kind note (Laur
 - Updated 26 Metricool posts (13 spots × IG/FB/TT + YT, Dec 28–Jan 11) to the new -fm videos; captions now end "Food is nature's medicine." (replaces "Prevention starts on your plate.").
 - Re-voiced desserts with exact amounts: carrot cake, tembleque, sorbet (2 cups berries — our serving, manual has none), protein nuggets (1 cup pumpkin seeds + 1–2 bananas — our serving).
 - Almond Fruit Cake (Jan 3): manual gives no amounts — waiting on Carolyn for amounts, then redo.
+
+- 2026-12-21 11:16 AM Lauren: drop "Breathing with Carolyn" spots (3: deep relaxation, three-count calm, three-part breath) — "people don't need how to do that here". Never scheduled; removed from the plan, files kept.
