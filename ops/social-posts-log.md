@@ -379,3 +379,11 @@ NEWVIDEO 2026-12-21
 - 2026-12-21 Short #33 sent for OK (What Is Rejuvelac; ~5:55 AM ET; only YouTube draft 477274130 exists, still DRAFT; no FB/IG/TT drafts per Dec 18 Ann Wigmore rule; Rejuvelac already LIVE Thu 12-24 on FB/IG/TT 477040998; suggested skip; emailed save1person@aol.com, Gmail 1a2983b318d12fd1)
 
 - Dec 21 6:02 AM: Lauren (5:33 AM) wants "Prevention starts on your plate." at the end of every spot. Swapped media on ALL scheduled Carolyn posts (12/28-1/11: champagne, apple flax, sorbet, carrot cake, tembleque, almond fruit cake, fruit leather, protein nuggets, apple pie, energy soup, almond milk, popeye, seed cheese) to the -pv versions (public/social/2026-12-21/*-pv.mp4) and added the line to captions. 15 other new food spots also have -pv versions, awaiting OK.
+
+## Dec 21, 7:52 AM — approved & scheduled (new hooks + "Food is nature's medicine")
+- 1/12 Chia "Skip your morning coffee" 478474284/478474314
+- 1/13 Mango "Creamy dressing without oil" 478474345/478474368
+- 1/14 Avocado "No cow required" 478474396/478474422
+- 1/15 Carrot "Sweetest, healthiest sauce" 478474457/478474479
+- 1/16 Hummus "Without the gas" 478474515/478474540
+All 12:03 PM ET; IG/FB/TT reel (madisynshipman collab) + YouTube Short. Remaining 10 -fm spots await approval.
