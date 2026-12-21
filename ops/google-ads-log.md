@@ -400,3 +400,15 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - /health/heart-foods redirects to the working heart-healthy-foods page (checked in Chrome). Appeal still not submitted; needs Lauren's YES (asked in the morning email, with the second ads for Reduce Stress/Peptides and the Year-End wording).
 - Not checked: keywords, sitelinks, and the ads further down the list (only the first 16 were read).
 - No changes made in Google Ads (only the morning/night checkup task edits).
+
+## 2026-12-20 night checkup (scheduled run, ~8:50 PM ET)
+- **CHANGE: PAUSED ad group "Heart Healthy Foods"** (Health Tips). Lauren's fast rule: 494 impr / 19 clicks = **3.85% CTR** (was 4.22-4.29% this morning, now under 4%).
+- Budget: $329/day total (Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79; Brand paused). OK, no change.
+- Dec 1-20: ~1,120 impressions, 31 clicks, **account CTR 2.77% (rule is 5%)**, 0 conversions, $190.62 of grant credit.
+- Per ad group (impr / clicks / CTR): Heart Healthy Foods (now paused) 494 / 19 / 3.85%; Daily Water (paused) 463 / 9 / 1.94%; Healthy Desserts 68 / 2 / 2.94%; Reduce Inflammation 36 / 0; Gut Health 35 / 1 / 2.86%; How to Donate a Kidney (paused) 8 / 0; Reduce Stress 5 / 0; Donate a Kidney to a Stranger (paused) 4 / 0; Live Longer Naturally 3 / 0; Foods to Live Longer 2 / 0; Become a Living Donor 2 / 0; Patient Stories, Donate to Charity, Kidney Charity Donation, Year-End Tax-Deductible Giving, Peptides 0.
+- Watch next: Healthy Desserts ad "Healthy Dessert Recipes" 64 impr / 2 clicks (3.1%) - will hit the pause rule near 100 impr unless CTR improves. Reduce Inflammation 36 / 0 and Gut Health 35 / 1 also trending low.
+- Ads (34 read): no disapproved ads among enabled ad groups. "How to Become a Living Donor" still Eligible (Limited, Clickbait). 2-ads rule: only Reduce Stress has 1 ad (Peptides now has 2).
+- Sitelinks: 3, all Eligible. OK.
+- Keywords (all 165 read): none disapproved, none with Quality Score 1 or 2 (lowest 3/10). 4 enabled keywords "Low search volume".
+- Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
+- No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
