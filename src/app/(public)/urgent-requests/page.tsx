@@ -21,10 +21,23 @@ export default async function UrgentRequestsPage() {
     .eq('status', 'open')
     .order('created_at', { ascending: false })
 
-  const all = [
+  const nameKey = (n?: string | null) => (n || '').toLowerCase().replace(/[^a-z]/g, '')
+  const merged = [
     ...FEATURED_REQUESTS.filter((f) => !(dbRequests || []).some((r) => r.slug === f.slug)),
     ...(dbRequests || []),
-  ].map((r) => ({ ...r, image_url: liveImage(r.image_url, r.slug) }))
+  ]
+  // Show each person only once: if the same patient was posted twice (for example a
+  // form submission for someone already featured), keep the first one.
+  const seen = new Set<string>()
+  const all = merged
+    .filter((r) => {
+      const k = nameKey(r.patient_name)
+      if (!k) return true
+      if (seen.has(k)) return false
+      seen.add(k)
+      return true
+    })
+    .map((r) => ({ ...r, image_url: liveImage(r.image_url, r.slug) }))
   // Newest people first. Database entries use the date they were posted; people
   // built into the site use the date they were added below. Add each new one here.
   const ADDED: Record<string, string> = {
