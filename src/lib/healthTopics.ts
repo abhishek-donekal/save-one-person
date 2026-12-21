@@ -204,6 +204,27 @@ export const HEALTH_TOPICS: HealthTopic[] = [
     ],
     helpLine: 'Life is sweeter when you share it. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
   },
+  {
+    slug: 'raw-vegan-recipes',
+    label: 'Raw Vegan Recipes',
+    title: 'Raw Vegan Recipes: No Oil, No Flour, No Stove',
+    seoTitle: 'Easy Raw Vegan Recipes: Oil-Free Dressing, No-Flour Pasta, Hummus',
+    description:
+      'Simple raw vegan recipes from the Ann Wigmore Institute in Puerto Rico: zucchini pasta, oil-free creamy dressing, hummus with no beans, pesto with no oil, and a green smoothie instead of coffee.',
+    intro:
+      'Carolyn Marin, who runs the kitchen at the Ann Wigmore Institute (annwigmore.org), makes everyday favorites from fresh vegetables, seeds and fruit. No oil, no flour and no stove. Here are a few to try at home.',
+    videos: ['unlG6UhPHpM', 'tVcxVnwFh2M', 'VVXYFd3R3XE'],
+    tips: [
+      { title: 'Forget Little Italy: zucchini pasta', text: 'Spiral-cut 2 zucchini into noodles. Blend 2 cups tomatoes, 2 cups soaked sun-dried tomatoes, 1 cup carrot and 1 cup basil for the sauce.' },
+      { title: 'Creamy salad dressing, no oil', text: 'Blend 1 cup mango with 1/4 cup each cilantro, yellow pepper and tomato. Pour it on your greens.' },
+      { title: 'Creamy dressing, no cow required', text: 'Blend 4 avocados, 1 cucumber, 1/2 red pepper and 3 oz orange juice. Add 1 tsp dulse and cilantro to taste.' },
+      { title: 'Hummus without the gas', text: 'Blend 1 zucchini, 2 tsp lemon juice, 1 tsp each celery and leek powder, 2 tsp soaked flax and 3/4 cup soaked almonds.' },
+      { title: 'Oil-free pesto that is still creamy', text: 'Blend 1 cup almond cream (soaked almonds blended with water), 1 cup baby spinach and 1 cup basil.' },
+      { title: 'Skip your morning coffee', text: 'Soak 2 tbsp chia seeds in 1 cup water for 4 hours. Blend with 2 stalks celery, a bit of ginger, 1 to 3 cups berries and 2 cups baby greens.' },
+      { title: 'The sweetest, healthiest sauce', text: 'Blend 2 carrots, 1 zucchini, 1/2 cup chives, 2 stalks celery and 1/2 cup water. Add 1/3 cup ginger juice.' },
+    ],
+    helpLine: 'Food is nature\u2019s medicine. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
+  },
 ]
 
 export function getHealthTopic(slug: string) {
