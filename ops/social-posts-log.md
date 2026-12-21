@@ -411,3 +411,5 @@ Replies since Dec 14: AlveoliX DECLINED (Dec 16). Yankees sent a kind note (Laur
 - Almond Fruit Cake (Jan 3): manual gives no amounts — waiting on Carolyn for amounts, then redo.
 
 - 2026-12-21 11:16 AM Lauren: drop "Breathing with Carolyn" spots (3: deep relaxation, three-count calm, three-part breath) — "people don't need how to do that here". Never scheduled; removed from the plan, files kept.
+
+- 2026-12-21 11:22 AM Lauren OK for 10 more Carolyn -fm spots. Scheduled 12:03 PM ET (IG/FB/TT reel w/ madisynshipman + YT short): pasta 1/12 (478857891/478857920), pizza 1/17 (478857952/478857982), pesto 1/18 (478858014/478858037), cereal 1/19 (478858067/478858089), bagels 1/20 (478858132/478858164), wraps 1/21 (478859537/478859567), crackers 1/22 (478859612/478859637), tabbouleh 1/23 (478859685/478859715), parmesan 1/24 (478859756/478859782), celery salt 1/25 (478859811/478859834). Food spots now scheduled daily through 1/25.
