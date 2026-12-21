@@ -412,3 +412,15 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Keywords (all 165 read): none disapproved, none with Quality Score 1 or 2 (lowest 3/10). 4 enabled keywords "Low search volume".
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+
+## 2026-12-21 morning checkup (scheduled run, ~7:45 AM ET)
+- **No changes made in Google Ads.** Nothing met a pause or budget rule.
+- Budget: $329/day total (Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79; Brand paused). OK.
+- Dec 1-21: 1,187 impressions, 35 clicks, **account CTR 2.95% (rule is 5%)**, 0 conversions, $241.04 of grant credit.
+- Per ad group (impr / clicks / CTR): Heart Healthy Foods (paused) 500 / 20 / 4.00%; Daily Water (paused) 463 / 9 / 1.94%; Healthy Desserts 86 / 3 / 3.49%; Reduce Inflammation 57 / 0 / 0%; Gut Health 51 / 1 / 1.96%; How to Donate a Kidney (paused) 8 / 0; Reduce Stress 7 / 1 / 14.29%; Live Longer Naturally 5 / 0; Donate a Kidney to a Stranger (paused) 4 / 0; Foods to Live Longer 2 / 0; Become a Living Donor 2 / 0; Patient Stories, Donate to Charity, Kidney Charity Donation, Year-End Tax-Deductible Giving, Peptides, James Ellsworth (paused) 0.
+- Fast rule (~100+ impr, CTR under 4%): none yet. Closest: Healthy Desserts 86 / 3.49% (ad "Healthy Dessert Recipes" 82 / 3 = 3.66%) - pause next run if it passes ~100 and stays under 4%. Reduce Inflammation 57 / 0 and Gut Health 51 / 1 also heading for the rule.
+- Ads (36 read): none disapproved. "How to Become a Living Donor" still Eligible (Limited, Clickbait). 2-ads rule: only Reduce Stress has 1 ad.
+- Sitelinks: 3, all Eligible. OK.
+- Keywords (all 165 read): none disapproved, none with Quality Score 1 or 2 (lowest 3/10). 8 keywords "Low search volume" (mostly in paused ad groups).
+- Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
+- No "Confirm it's you" prompt.
