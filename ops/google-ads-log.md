@@ -424,3 +424,9 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Keywords (all 165 read): none disapproved, none with Quality Score 1 or 2 (lowest 3/10). 8 keywords "Low search volume" (mostly in paused ad groups).
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt.
+
+## 2026-12-21 ~8:25 AM ET (Lauren in chat: "change it now, asap")
+- CHANGE: RE-ENABLED ad group "Heart Healthy Foods" (500 impr / 20 clicks = 4.0%; exact [heart healthy foods] = 8.89%).
+- Search terms Dec 1-21: 873 impr / 27 clicks / 3.09%; no brand. Long-tail close variants drag CTR.
+- Built landing page /health/raw-vegan-recipes (Lauren's hooks + amounts) for new "Raw Vegan Recipes" ad group.
+- Replied to ChatGPT thread with data + plan (exact-match head terms, negatives, Raw Vegan Recipes group, callouts).
