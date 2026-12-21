@@ -157,3 +157,5 @@ Shorts: the archive Shorts (FOX 5, Why I Started, Sara Saw Him, How You Can Help
 - DONE ~88. YouTube's "Daily custom thumbnail limit reached" stopped the last few. Re-do Dec 20 night: KOYL8hKHWKA, pMBS-9IccE4, 7wpjH3n4WkM, Vte9KuQuMXs (+ check F0_4ZxpQXRw, __ge40gDGOg, gQxetEWJhJg, m0PAIiQQxfk).
 - SKIPPED on purpose: every still has her mouth wide open — "Living Liver Donation", "How You Can Help Save a Life", "What Are Poisons?" (need a frame from the video file); the whole video is the old Save1Person graphic layout, so no real frame exists — "How to Save the World!", "Success Story: Jessica Vares", "Save One Person in the Media", both "Jack Guida" videos; private, no stills — Torrey Green (one copy), Molly Pearce (one copy).
 - Method that works: JS puts the file into `input#file-loader` (DataTransfer), then a REAL mouse click on Save (1251,96). JS `.click()` on #save does not save.
+
+- Dec 20 ~10:35 PM ET: real-frame thumbnails SAVED (daily limit reset) on KOYL8hKHWKA, pMBS-9IccE4, 7wpjH3n4WkM, Vte9KuQuMXs, m0PAIiQQxfk, gQxetEWJhJg, __ge40gDGOg. F0_4ZxpQXRw was already done. Spot-checked KOYL8hKHWKA and pMBS-9IccE4 after save: new frames show.
