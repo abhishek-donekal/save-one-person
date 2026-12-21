@@ -430,3 +430,6 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Search terms Dec 1-21: 873 impr / 27 clicks / 3.09%; no brand. Long-tail close variants drag CTR.
 - Built landing page /health/raw-vegan-recipes (Lauren's hooks + amounts) for new "Raw Vegan Recipes" ad group.
 - Replied to ChatGPT thread with data + plan (exact-match head terms, negatives, Raw Vegan Recipes group, callouts).
+- ~8:40 AM (Lauren: "start with the healthy recipes", money not a factor): NEGATIVES added to Health Tips (25 broad: jobs, job, career, salary, pdf, near me, delivery, restaurant(s), menu, cookbook, pills, supplement(s), dog(s), cat, app, meme, lyrics, coupon, amazon, walmart, costco, calculator). 4 account CALLOUTS: Free Recipes & Tips / 501(c)(3) Nonprofit / Real Stories, Real People / Watch Free Videos.
+- NEW AD GROUP "Raw Vegan Recipes" (Health Tips): 12 exact/phrase keywords (raw vegan recipes, oil free salad dressing, zucchini noodles recipe, hummus without chickpeas, oil free pesto, chia seed smoothie, etc.); RSA 7 headlines (Lauren's hooks) + 4 descriptions; final URL saveoneperson.org/health/raw-vegan-recipes. Google: "no policy issues". Eligible.
+- Emailed Google Ad Grants support (case 4-0316000041441) asking which voluntary living-donor keywords are allowed + Clickbait fix (Lauren's request).
