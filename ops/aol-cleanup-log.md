@@ -886,3 +886,11 @@ Rules: move only bulk marketing/clickbait to Recently Deleted (Trash). Never emp
   Scans DONE: newest inbox rows; look-alike words prequaiify/heaith/ioans/lnsurance; from:finance/info/shop/health/home/deals - only real or kept senders (Chabad, Kit, Coinbase, Vanguard, Costco, Experian, Sunbit, Delta, Hilton, firstam.com SEC/closing mail, etc.).
   Kept/skipped: thespicehouse.com (0 rows matched this time), gotoliquorstoremail.com (has a past rescue), net-a-porter, radsix, sayuncke, northpoleretail, iwakpitik, bandkmfg, bullandbeartrend/swingtradeinsights, and all senders in earlier kept lines.
   Court check: 0 of the 6 rows deleted contain a court name or word (COURT guard active). Recently Deleted and Spam NOT re-read: the 4:13 run must do both before any erase. Tab closed.
+
+- 2026-12-22 (NIGHT run 01:14-~01:21 ET, 3rd run of the Dec 21-22 night): 5 junk to Recently Deleted, 1 put back. Inbox unread 316,784 -> 316,781. Unsubscribed 0 (no real brand offered in AOL's Unsubscribe view). Nothing erased (that is the 4:13 run). Ended early: yield ~0.
+  Cleared: fixhomedecoration.com 1 ("Serenesitz" clickbait); almanmaldives.com 1 ("SSA Statement Ready" Social Security spoof); returning brand promos: Trading Academy (mail.tradingacademy.com) 1, Sprinly 2.
+  RESCUED 1 (Recently Deleted -> Inbox): Sprinly "Reminder: Resume after the Christmas holiday" (may be her paused meal-delivery subscription). Treat Sprinly as kept going forward.
+  Scans DONE: newest ~250 inbox rows; from:finance/health/home/shop/deals/info/online/.us/wealth/trivia/recipe; prequaiify, heaith, lnsurance, ioans, smaii, totai, ReIief, "you qualify", "gift card", "final notice", stimulus, unclaimed, "walk-in tub" - only real or kept senders.
+  Tried, 0 matched by from: search (leave for later): zoneinteriordesign.com ("HomeStatus Report"), housingauthortiy.com ("Community Assestment Report"), baseballcardbeckett.com ("ModernLiving ... 345 E 73rd St").
+  Kept/skipped: junehomes, scholarshipowl, mcfc-usa (SBA loan), livelapis, 4blackbelt, integcomir.us, jpupdates, thespicehouse (0 rows), and all senders in earlier kept lines.
+  Court check: 0 of the 5 rows deleted contain a court name or word (COURT guard active). Recently Deleted and Spam NOT re-read: the 4:13 run must do both before any erase. Tab closed.
