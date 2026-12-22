@@ -5,7 +5,7 @@ import SaveOneAlertVideo from '@/components/ui/SaveOneAlertVideo'
 import SaveOneAlertSignup from '@/components/ui/SaveOneAlertSignup'
 
 export const metadata: Metadata = {
-  title: 'Save One Alert: Breaking News for People Who Need a Living Donor',
+  title: 'Save One Alert Videos: People Who Need a Living Donor',
   description: 'Watch every Save One Person Alert: breaking-news videos about real people who need a living kidney donor, and how you can help each one, even if you are not their match.',
   alternates: { canonical: '/save-one-alerts' },
 }

@@ -6,9 +6,9 @@ import { createClient } from '@/lib/supabase/server'
 import { STATIC_BLOG_POSTS } from '@/lib/blogPosts'
 
 export const metadata: Metadata = {
-  title: 'Living Donor Stories & Kidney Donation Blog',
+  title: 'Blog: Living Kidney Donor Stories, How-Tos and Health Hacks',
   description:
-    'Real stories of people who need a living kidney donor, how living donation works, paired exchange, and how sharing a story can save a life.',
+    'Real stories of people who need a living kidney donor, how living donation works, kidney swaps (paired exchange), success stories and free Health Hacks from Save One Person.',
   alternates: { canonical: '/blog' },
 }
 
@@ -93,7 +93,7 @@ export default async function BlogPage() {
                     {post.excerpt && <p>{post.excerpt}</p>}
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 16 }}>
                       <span style={{ fontSize: 12, color: 'var(--muted)' }}>
-                        {new Date(post.published_at || post.created_at || Date.now()).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
+                        {(post.published_at || post.created_at) ? new Date((post.published_at || post.created_at) as string).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : null}
                       </span>
                       <Link href={`/blog/${post.slug}`} className="btn btn-navy" style={{ padding: '8px 16px', fontSize: 12 }}>
                         Read More

@@ -29,6 +29,98 @@ export interface StaticBlogPost {
 
 export const STATIC_BLOG_POSTS: StaticBlogPost[] = [
   {
+    id: 'static-2026-12-22-health-hacks-new-year',
+    slug: 'free-health-hacks-for-the-new-year',
+    title: '7 Free Health Hacks for the New Year (and One That Can Save a Life)',
+    seo_title: '7 Free Health Hacks for the New Year: Simple Daily Habits',
+    seo_description:
+      'Seven free, simple health hacks to start the new year: slow breathing, water, sprouts, crunchy snacks, daily movement, sunrise walks and a green smoothie. Personal tips, not medical advice.',
+    excerpt:
+      'No gym, no pills, no cost. Seven small habits from Lauren’s Health Hacks videos that you can start this week, plus the one habit that could help someone stay alive.',
+    featured_image_url: '/images/newsletter/nl-health-hack-breath.jpg',
+    image_alt: 'Lauren Finkelstein, founder of Save One Person, in her Health Hack video "The Power of Breath"',
+    author: 'Save One Person',
+    category: 'Health Hacks',
+    published_at: '2026-12-22T12:00:00-05:00',
+    tags: ['Health Hacks', 'New Year health', 'Healthy habits', 'Stress relief', 'Healthy snacks', 'Living kidney donor'],
+    share_text: '7 free health hacks for the new year, and one that can save a life:',
+    show_donate: true,
+    related: [
+      { href: '/health-hacks', label: 'Watch all of Lauren’s Health Hacks videos' },
+      { href: '/health/how-to-reduce-stress', label: 'How to avoid stress: 7 simple ways' },
+      { href: '/health/healthy-smoothie-recipes', label: 'Healthy smoothie recipes' },
+      { href: '/health/how-much-water-should-i-drink-a-day', label: 'How much water should I drink a day?' },
+      { href: '/urgent-requests', label: 'Who needs a living kidney donor this week' },
+    ],
+    content: `New year, new you? You don’t need a gym membership, a cleanse kit or a cabinet full of pills. Some of the best things you can do for your body are free, and you can start them this week.
+
+These seven come from Lauren Finkelstein’s short [Health Hacks videos](/health-hacks) and the friends she has learned from along the way. They are personal tips, not medical advice. Please check with your doctor before you make big changes, especially if you have kidney disease or another health condition.
+
+## 1. Take one slow breath
+
+It sounds too simple to matter. In her video **The Power of Breath**, Lauren asks you to do just that: stop and breathe.
+
+**Try it:** breathe in through your nose for a count of four, then breathe out even slower. A few slow breaths tell your body it is safe. Do it at a red light, before a hard phone call, or before bed.
+
+More free ways to calm down: [How to avoid stress: 7 simple ways](/health/how-to-reduce-stress).
+
+## 2. Start your morning with a glass of water
+
+Before coffee, before breakfast: one glass of water. Water helps every part of your body work, including your kidneys, which filter your blood every day.
+
+**How much?** U.S. health experts say adult women need about 11.5 cups of fluid a day and men about 15.5 cups, from all drinks and foods together. Pale yellow urine usually means you are drinking enough. (If you have kidney disease, follow your care team’s advice on fluids.)
+
+Watch Lauren’s video and read the simple guide: [How much water should I drink a day?](/health/how-much-water-should-i-drink-a-day)
+
+## 3. Grow your own sprouts
+
+In **Stop Paying $5 for Sprouts**, Lauren shows how to grow them at home. Sunflower and other sprouts are living foods you can grow right on your kitchen counter, and they cost a lot less than the little box at the store.
+
+Toss them on a salad, a sandwich or a bowl of soup. More ideas: [Foods that help you live longer](/health/foods-that-help-you-live-longer).
+
+## 4. Swap the chips for a crunchy snack you make
+
+If you reach for chips in the afternoon, you are not alone. Lauren’s video **Stop Buying Chips** shows crunchy, healthy snacks you can make instead from vegetables, nuts and seeds.
+
+Our friend, nutritionist Dr. Lisa Young, PhD, RDN, has a simple portion tip for nuts: about one ounce, roughly 23 almonds. Small swaps add up. Nuts instead of chips. A bean burger instead of a hamburger. A colorful salad instead of fried sides.
+
+See her favorites: [Heart healthy foods](/health/heart-healthy-foods).
+
+## 5. Move a little, every day
+
+Daily movement matters more than hard workouts. Walking, stretching, dancing in the kitchen, or bouncing on a small trampoline, called a rebounder, which Lauren talks about in **Bounce to Better Health**.
+
+Pick the one you will actually do, and do it every day.
+
+## 6. Go outside and watch the sunrise
+
+Lauren asks a simple question in one of her videos: **When was the last time you watched a sunrise?** A short walk, your backyard, the first light of the morning. Time in nature is one of the quickest ways to quiet your mind.
+
+## 7. Trade your coffee for a green smoothie (once in a while)
+
+Carolyn Marin, who runs the kitchen at the Ann Wigmore Institute, makes a green smoothie she drinks instead of morning coffee:
+
+- Soak 2 tablespoons of chia seeds in 1 cup of water for 4 hours.
+- Blend with 2 stalks of celery, a bit of ginger, 1 to 3 cups of berries and 2 cups of baby greens.
+
+No added sugar and no powders. More recipes: [Healthy smoothie recipes](/health/healthy-smoothie-recipes).
+
+## The health hack that can save a life
+
+Here is one more habit, and it may be the most powerful of all: **help someone else.** Doing something kind for another person takes you out of your own worries. It is one of the best stress relievers there is.
+
+Right now, people are waiting for a living kidney donor. Two of them:
+
+- **William Fritts** is 3 years old. He has end-stage kidney disease and does 10 hours of dialysis every night. His family has been told a living donor may be his best chance. [Read William’s story](/help-william).
+- **Riyanshi Das** is 12, a 7th grader in Georgia who loves to laugh, read and do crafts. She has FSGS, a rare condition that scars the kidneys, and both of her kidneys are failing. "I want to go back to my normal life," she says, "where I can roam around with my friends, play tennis with them, play pickleball..." [Read Riyanshi’s story](/urgent-requests/riyanshi-das).
+
+You don’t have to be their match to help. Through a [paired kidney exchange](/blog/not-a-match-you-can-still-help-paired-kidney-exchange), a donor who isn’t a match can still help someone get a kidney. And anyone can share a story. It takes one minute. The person who saves William or Riyanshi might be one share away.
+
+Healthy habits help you live a longer, better life. Sharing a story can help someone else have a life at all.
+
+**Enough talk. Let’s save one.**`,
+  },
+  {
     id: 'static-2026-12-20-future-of-organ-donation',
     slug: 'future-of-organ-donation-printed-organs-pig-kidneys-living-donors',
     title: 'The Future of Organ Donation Is Coming. Here’s Why Living Kidney Donors Still Matter Today',

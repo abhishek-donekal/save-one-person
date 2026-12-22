@@ -89,9 +89,21 @@ export default async function HealthTopicPage({ params }: Props) {
           <p style={{ marginTop: 28, fontSize: 13, color: 'var(--muted)', textAlign: 'center', maxWidth: 640, marginLeft: 'auto', marginRight: 'auto' }}>
             These tips and videos share general information and personal experience. They are not medical advice. Please talk with your doctor before making changes to your health.
           </p>
-          <div style={{ marginTop: 16, textAlign: 'center' }}>
-            <Link href="/health-hacks" style={{ fontWeight: 600 }}>More Health Hacks →</Link>
-          </div>
+          <nav aria-label="More health topics" style={{ marginTop: 32, textAlign: 'center' }}>
+            <div style={{ fontWeight: 700, fontSize: 16 }}>More Health Hacks</div>
+            <div style={{ marginTop: 12, display: 'flex', flexWrap: 'wrap', gap: 10, justifyContent: 'center' }}>
+              {HEALTH_TOPICS.filter((o) => o.slug !== t.slug).map((o) => (
+                <Link key={o.slug} href={`/health/${o.slug}`} className="btn btn-outline-dark" style={{ padding: '8px 14px', fontSize: 13 }}>
+                  {o.label}
+                </Link>
+              ))}
+            </div>
+            <p style={{ marginTop: 16, fontSize: 15 }}>
+              <Link href="/blog/free-health-hacks-for-the-new-year" style={{ fontWeight: 600 }}>7 free health hacks for the new year →</Link>
+              {' · '}
+              <Link href="/health-hacks" style={{ fontWeight: 600 }}>All Health Hacks videos →</Link>
+            </p>
+          </nav>
         </div>
       </div>
       <DonateCallout />

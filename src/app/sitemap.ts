@@ -2,6 +2,7 @@ import { isRemoved } from '@/lib/shop/organize'
 import type { MetadataRoute } from 'next'
 import { createClient } from '@/lib/supabase/server'
 import { STATIC_BLOG_POSTS } from '@/lib/blogPosts'
+import { HEALTH_TOPICS } from '@/lib/healthTopics'
 
 const SITE_URL = 'https://saveoneperson.org'
 
@@ -46,6 +47,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     changeFrequency: r.changeFrequency,
     priority: r.priority,
   }))
+  for (const t of HEALTH_TOPICS) {
+    entries.push({
+      url: `${SITE_URL}/health/${t.slug}`,
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    })
+  }
   for (const p of STATIC_BLOG_POSTS) {
     entries.push({
       url: `${SITE_URL}/blog/${p.slug}`,

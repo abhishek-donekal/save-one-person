@@ -4,8 +4,8 @@ import { ORG_EIN } from '@/lib/org'
 import { stripeDonateUrl } from '@/lib/donate'
 
 export const metadata: Metadata = {
-  title: '12 Days of Miracles: Dec 20 to 31',
-  description: 'Twelve true stories of strangers who became living kidney donors and saved a life. One miracle a day, December 20 to 31.',
+  title: '12 Days of Miracles: True Living Kidney Donor Stories',
+  description: 'Twelve true stories of people who became living kidney donors and saved a life after seeing a story on TV, radio or online. One miracle a day, December 20 to 31.',
   alternates: { canonical: '/12-miracles' },
 }
 
