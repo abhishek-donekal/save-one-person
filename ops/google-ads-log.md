@@ -438,3 +438,14 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail: Surya (Ad Grants support, Dec 21 9:10 AM ET, case 0-5793000041769) confirms account 684-224-8625 is "fully compliant", deactivation lifted, $10,000/month. This is a second confirmation of the Dec 15 reactivation (Rajani). No request from Google. Only other Google email: Dec 20 "Ads disapproved (1)" 404 on "Heart Healthy Foods List", already reported; this morning's checkup saw no disapproved ads.
 - Ads UI (684-224-8625, Chrome): ACTIVE, no deactivation banner. Dec 1-21: 34 clicks, 1.2K impr, $234, avg CPC $6.89 shown (flag for the checkup task: routine says max CPC $2).
 - No changes made (only the checkup task edits Google Ads). CHIEF_OF_STAFF already shows Ad Grants ACTIVE.
+
+## 2026-12-21 night checkup (scheduled run, ~8:45 PM ET)
+- **CHANGE: PAUSED ad groups "Reduce Inflammation" (118 impr / 0 clicks = 0%) and "Gut Health" (155 impr / 3 clicks = 1.94%)** in Health Tips. Lauren's fast rule (~100+ impr, CTR under 4%). Google confirmed "2 ad groups paused".
+- Budget: $329/day total (Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79; Brand paused). OK, no change.
+- Dec 1-21: 1,596 impressions, 47 clicks, **account CTR 2.94% (rule is 5%)**, 0 conversions, ~$359 of grant credit. Two-thirds of the month gone; the month will very likely finish under 5% (1st month below).
+- Per ad group (impr / clicks / CTR): Heart Healthy Foods 598 / 24 / 4.01% (just above the line; ad "Heart Healthy Foods" 591 / 4.06%); Daily Water (paused) 463 / 9 / 1.94%; Healthy Desserts 159 / 9 / 5.66% (improved); Gut Health (now paused) 155 / 3 / 1.94%; Reduce Inflammation (now paused) 118 / 0; Live Longer Naturally 54 / 0 (watch, near the rule); Reduce Stress 26 / 1 / 3.85%; How to Donate a Kidney (paused) 8 / 0; Foods to Live Longer 6 / 0; Donate a Kidney to a Stranger (paused) 4 / 0; Become a Living Donor 2 / 0; Raw Vegan Recipes 1 / 0; Patient Stories, Donate to Charity, Kidney Charity Donation, Year-End Tax-Deductible Giving, Peptides, James Ellsworth (paused) 0.
+- Ads: none disapproved. "How to Become a Living Donor" still Eligible (Limited, Clickbait). 2-ads rule gaps: Reduce Stress (1 ad) and Raw Vegan Recipes (1 ad, new this morning).
+- Sitelinks: 3, all Eligible. Callouts: 4 added this morning.
+- Keywords (all 177 read): none disapproved, none with Quality Score 1 or 2 (lowest 3/10; 29 scored). 4 "Low search volume" in enabled groups (Kidney Charity Donation x2, Year-End Tax-Deductible Giving, Become a Living Donor).
+- Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
+- No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
