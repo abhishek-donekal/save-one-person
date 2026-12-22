@@ -476,3 +476,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Assets page: 3 campaign-level sitelinks on Health Tips are Disapproved, 404 (all updated Dec 22 8:11 AM MT, i.e. attached during this morning's ad saves): "Blog Posts" -> saveoneperson.org/category/blogpost; "Media Articles" -> saveoneperson.org/category/media-articles; "Around The World" -> saveoneperson.org/around-the-world-in-a-year-with-tony-robbins. "Medical Miracles Needed" sitelink is Eligible. Old business logo assets still "Past Violation" (not new).
 - No change made (this routine only looks). Suggested fix sent to Lauren for YES: remove those 3 broken sitelinks from Health Tips.
 - Dec 21 Surya email (account compliant, $10k/month) already logged; no request from Google.
+
+## 2026-12-22 ~12:00 PM ET fix (Lauren's standing rule: fix Grants problems, then tell her)
+- PAUSED (not removed) the 3 broken campaign-level sitelinks on Health Tips that were Disapproved for 404: "Around The World", "Blog Posts", "Media Articles". Reversible: select them on Assets > Sitelink and Enable.
+- Sugar-Free Desserts: only 1 ad shows (Eligible, 6 impr / 1 click); the "Dating and Companionship" ad no longer appears in the enabled/paused ads list. No change.
+- Policy manager also shows an old "Baby Lydia Pennenberg" liver ad (Approved limited, Clickbait) — patient-name ad; NOT changed, flagged to Lauren.
