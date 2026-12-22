@@ -449,3 +449,15 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Keywords (all 177 read): none disapproved, none with Quality Score 1 or 2 (lowest 3/10; 29 scored). 4 "Low search volume" in enabled groups (Kidney Charity Donation x2, Year-End Tax-Deductible Giving, Become a Living Donor).
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+
+## 2026-12-22 morning checkup (scheduled run, ~7:45 AM MT / 9:45 AM ET)
+- **CHANGE: PAUSED ad group "Heart Healthy Foods"** (Health Tips). Lauren's fast rule: 625 impr / 24 clicks = **3.84% CTR** (was 4.01% last night). Its main ad "Heart Healthy Foods" is at 618 / 24 = 3.88%. This is the group re-enabled on Dec 21 at Lauren's request; it has now dropped under 4% again.
+- Budget: $329/day total (Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79; Brand paused). OK, no change.
+- Dec 1-22: 1,653 impressions, 50 clicks, **account CTR 3.02% (rule is 5%)**, 0 conversions, $379.15 of grant credit.
+- Per ad group (impr / clicks / CTR): Heart Healthy Foods (now paused) 625 / 24 / 3.84%; Daily Water (paused) 463 / 9 / 1.94%; Healthy Desserts 182 / 12 / 6.59%; Gut Health (paused) 158 / 3 / 1.90%; Reduce Inflammation (paused) 117 / 0; Live Longer Naturally 56 / 0 (watch, near the rule); Reduce Stress 29 / 1 / 3.45%; How to Donate a Kidney (paused) 8 / 0; Foods to Live Longer 6 / 0; Donate a Kidney to a Stranger (paused) 4 / 0; Become a Living Donor 2 / 0; Raw Vegan Recipes 1 / 0; Patient Stories, Donate to Charity, Kidney Charity Donation, Year-End Tax-Deductible Giving, Peptides, James Ellsworth (paused) 0.
+- Healthy Desserts is the only enabled group with real traffic still running. The other enabled groups get very few impressions.
+- Ads (all 35 read): none disapproved. "How to Become a Living Donor" still Eligible (Limited, Clickbait). 2-ads rule gaps: Reduce Stress (1 ad) and Raw Vegan Recipes (1 ad).
+- Sitelinks: 3, all Eligible. OK.
+- Keywords (all 177 read): none disapproved, none with Quality Score 1 or 2 (lowest 3/10). "Not eligible: Low search volume" in enabled groups: "transplant patient charity", "donate to help kidney patients", "charity to donate to before year end", "give a kidney to a stranger".
+- Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
+- No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
