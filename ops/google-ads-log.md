@@ -461,3 +461,4 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Keywords (all 177 read): none disapproved, none with Quality Score 1 or 2 (lowest 3/10). "Not eligible: Low search volume" in enabled groups: "transplant patient charity", "donate to help kidney patients", "charity to donate to before year end", "give a kidney to a stranger".
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+- ~10:05 AM ET (Lauren in chat: "Heart healthy food has the highest click rate. You should give it time. Don't pause it." / "give these things like a week"): **CHANGE: RE-ENABLED ad group "Heart Healthy Foods"** (628 impr / 24 clicks). Now Eligible.
