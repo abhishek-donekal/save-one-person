@@ -10,7 +10,7 @@ Lauren: "do only big grants" / "5k doesn't really help me" / "send it unless i h
 
 # Grants — running list
 
-**Last updated: 2026-12-08.** This is a running list. Add new funders, update Status as things move, and move dead ends to "Not a fit / checked" so nobody re-researches them.
+**Last updated: 2026-12-22.** This is a running list. Add new funders, update Status as things move, and move dead ends to "Not a fit / checked" so nobody re-researches them.
 
 Each funder below was checked on its own website on 2026-11-17 (unless noted). Amounts and deadlines change, so re-check the link before applying. Nothing has been submitted and no accounts have been created.
 
@@ -141,6 +141,21 @@ Result this week: no new $25K+ funder that fits AND is open now without a new ac
 
 BMS re-checked 2026-12-15 on its own page: portal reopens **Jan 4, 2027, 8 AM ET**; window closes **Mar 1** (dates may change). Draft still ready.
 Mother Cabrini re-checked: no 2027 dates posted yet (2026 LOI was Mar 30 to Apr 23).
+
+## Added 2026-12-22 (big grants only)
+Checked on each funder's own site on 2026-12-22 unless noted. Nothing submitted, no accounts created.
+
+| # | Funder | Link | Amount | Deadline | Fit | Eligibility | How to apply | Status |
+|---|---|---|---|---|---|---|---|---|
+| 31 | **Bausch Health: Charitable Contributions** (US) | https://bauschhealth.com/responsibility/charitable-contributions/ | Not published. Suggested ask $50,000 [Lauren to confirm] | **Rolling**, request states its own timing | Medium. Gives for "indigent care, public education, advocacy..."; no kidney/transplant area named | Nonprofits with W-9 / proof of status | **Email only, no account:** charitablerequests@bauschhealth.com (letter + contact + W-9 + description with $ and timing) | **Draft ready:** ops/grants/bausch-health.md. Bausch already in conversation with Lauren (sponsor-outreach-log), so she decides |
+| 32 | **Achelis and Bodman Foundation** (NYC) | https://achelisbodman.org/guidelines/ | Not published (third-party: $20K-$150K) | Rolling; trustees approve May, Sep, Dec | Low-medium; excludes "national health" orgs | 501(c)(3) based in NYC or northern NJ | Email inquiry letter to application@achelisbodman.org with annual report, audited financials, IRS letter | Check eligibility (SOP now Miami-based) |
+| 33 | **William G. Pomeroy Foundation: Fight Blood Cancer grants** | https://www.wgpfoundation.org/apply-for-life-grant/ | Past grants median $300K (gave DKMS $300K for donor awareness) | **Closed**, program under review | High for bone marrow donor awareness | 501(c)(3)s | Online portal when it reopens | **Watch**, check monthly |
+| 34 | **Mirum Pharmaceuticals: Patient Advocacy Grant** | https://mirumpharma.com/medical-affairs/grants-sponsorships/ | Not published | Year-round; 60+ days ahead | Low-medium; rare liver disease areas only | US 501(c)(3), programs in Mirum's areas | Email grants@mirumpharma.com | Researched; Mirum was already pitched as a sponsor (sponsor-outreach-log) |
+| 35 | **Madrigal Pharmaceuticals: Community Screening & Educational Events** | https://madrigalcorporategiving.com/ | Not published | Open | Low; MASH (fatty liver) screening/education events only | US nonprofits | Portal (new account) | Researched |
+
+Ruled out 2026-12-22: AOPO Foundation (OPO investigators only, max $25K, https://aopo.org/foundation/grant-proposal-and-research-application/); GSK US (invitation only); Merck / Merck Foundation (no unsolicited proposals); Ipsen US donations (closed for 2026, no liver/transplant area); Ipsen Biliary Atresia RFP (clinician education, closed Aug 12, 2026); Baxter International Foundation (non-US access grants); J&J Therapeutic Giving (immunology only, Mar 1-May 31); NIHCM journalism grants (closed Oct 2, 2026, topic mismatch); Lennar Foundation (no unsolicited proposals); DCI Foundation (own programs only); U.S. Renal Care (partnerships only); Thermo Fisher / One Lambda (no grant program); AbbVie (no kidney/transplant area); Keenova/Mallinckrodt (no public process); Kyowa Kirin NA (page empty, re-check later); Pfizer Healthcare Charitable Contributions (UNVERIFIED: disease-awareness funding possible via portal; page blocked, re-check next week).
+
+Result this week: still no high-fit $25K+ funder open now without an account. Priorities: **BMS (#23) opens Jan 4, 2027, 8 AM ET, closes Mar 1** (draft bms-us-corporate-giving.md); Bausch (#31) letter ready to email.
 
 ## Big-funder search, Dec 3 afternoon (Lauren: big grants only, no new accounts)
 Result: no $25K+ foundation found that fits Save One Person AND accepts a letter by email without an account. Checked: Health Foundation of South Florida (portal; inquiry sent via contact form), Batchelor Foundation (closed to new grantees since Nov 2023), Dunspaugh-Dalton (invitation, median $10K), NY Health Foundation (portal; excludes awareness campaigns), Doris Duke (online form, rarely funds unsolicited), Karpus (portal; focus mismatch), Donor Alliance (CO/WY only, ≤$15K), Donate Life Wisconsin (WI only), HRSA living-donation education (closed; single large grantee), CHCF/Ahmanson (California only), MacKenzie Scott/Yield Giving ($1M+ budgets only), Astellas (invitation RFP), CareDx grants (research only).
