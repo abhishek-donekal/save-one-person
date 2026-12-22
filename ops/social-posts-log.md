@@ -429,3 +429,5 @@ NEWVIDEO 2026-12-22
 - Feb 24-Mar 3: Miracle Bites lifestyle (3-part breath, 3-count calm, melt stress, stiff neck, dry brushing, mini trampoline, water, easiest habit) — end line "Small habits. Big miracles." + Ann Wigmore credit.
 - Captions of 13 scheduled Rejuvelac/seed-cheese spots got "New to Rejuvelac/seed cheese?" how-to lines (Lauren OK).
 - On hold: Miracle Bites Rejuvelac (needs Lauren's own photos of real rejuvelac). Seed cheese loaf skipped (duplicate).
+
+## 2026-12-21 9:00 PM — 8 new Blending recipe spots made (WAITING for Lauren OK in the morning): almond-carrot dressing, vegetable dressing, avocado-kraut dressing, homemade sauerkraut, green Thai soup, celery soup, vegetable soup, vegetable cocktail. All say amounts + "Save this video for the recipe!". Plan: schedule Mar 4-11 once approved. Next: ~20 more from the manual (homemade products + Miracle Bites tips).
