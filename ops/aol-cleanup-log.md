@@ -901,3 +901,9 @@ Rules: move only bulk marketing/clickbait to Recently Deleted (Trash). Never emp
   Kept/skipped: ac.travelocity.com ("RE: your next trip" row, KB filter kept it), avera-paris ("Your parcel has left the warehouse" - may be an order), miamiplasticsurgery, financebuzz ("auto quote" - unclear), e.gavinnewsom.com (political), scientology.net (religious), fasttrackjustice.info (lawyer word), and all senders in earlier kept lines.
   Note: navigating the SPA to /d/folders/1 shows "Page not available"; use /f/folders/1.
   Court check: 0 of the 1 row deleted contains a court name or word (COURT guard active). Recently Deleted and Spam NOT re-read: the 4:13 run must do both before any erase. Tab closed.
+
+- 2026-12-22 (NIGHT run 03:14-~03:30 ET, 5th run of the Dec 21-22 night): 2 junk to Recently Deleted. Inbox unread 316,784 -> 316,783 (new mail keeps arriving). Unsubscribed 0 (both were spoofs; no real brand to unsubscribe). Rescued 0. Nothing erased (that is the 4:13 run). Ended early: yield ~0.
+  Cleared: capitalgrowthadvisors.info 1 ("Stash Partner ... lnvesting" homoglyph spoof); cashflowproperty.info 1 ("Cheap lnsurance Quoter" auto-insurance lead-gen spoof).
+  Scans DONE: newest ~225 inbox rows (~150 sender domains, all real or kept); lnvesting, prequaiify, heaith, lnsurance, ioans, "after:2026/12/21 partner" - only real or kept senders.
+  Kept/skipped by guards: s.savingsonquotes.com + s.autoprotectionquote.com (rows name "Ms. Finkelstein" - COURT guard; also her BMW quote per Dec 12 kept line), mail.tarot.com, em.walmart.com and recoverywellnesspoint.com (Kept list), nc1polanse.com (Ah Blick), dealerserviceplans.com (Jeep service), firstam.com, and all senders in earlier kept lines.
+  Court check: 0 of the 2 rows deleted contain a court name or word (COURT guard active). Recently Deleted and Spam NOT re-read: the 4:13 run must do both before any erase. Tab closed.
