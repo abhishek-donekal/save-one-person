@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Miracle Bites photos</title><meta name="robots" content="noindex"></head>
+<body style="font-family:Arial,sans-serif;text-align:center;padding:40px">
+<h1 style="font-size:40px">Miracle Bites with Lauren - photos</h1>
+<p style="font-size:24px">7 more free photos from Pexels (free to use). Click the button once.</p>
+<button id="b" style="font-size:48px;padding:40px 80px;background:#ec4899;color:#fff;border:0;border-radius:20px;cursor:pointer">DOWNLOAD PHOTOS</button>
+<p id="s" style="font-size:28px;margin-top:30px"></p>
+<script>
+const pick={d_shampoo:13516802,d_shampoo2:8167172,d_castile:4202469,d_castile2:6690197,d_soda:4202505,d_soda2:4202485,d_tooth:12065623,d_coco:725998,d_coco2:3986706,d_deo:8490122,d_deo2:14788377,d_aloe:7408838,d_aloe2:4299556,d_razor:4429185,d_razor2:9456810,d_shea:4735913,d_shea2:6963142,d_spray:10566507,d_spray2:5217889,d_acv:3718457,d_vinegar:10054922,d_laundry:10566513,d_laundry2:10566506,d_lemon:8459491,d_lemon2:13373185,d_shirt:28576633,d_dish:3829549,d_dish2:5018049,d_dish3:3829559,d_oil:7795817,d_oil2:6693878,d_oil3:6694183,d_jar:14939902};
+const enc=new TextEncoder();
+function hdr(name,size){const h=new Uint8Array(512);const w=(s,o,l)=>{const b=enc.encode(s);h.set(b.slice(0,l),o)};w(name,0,100);w('0000644\0',100,8);w('0000000\0',108,8);w('0000000\0',116,8);w(size.toString(8).padStart(11,'0')+'\0',124,12);w(Math.floor(Date.now()/1000).toString(8).padStart(11,'0')+'\0',136,12);w('        ',148,8);h[156]=48;w('ustar\0',257,6);w('00',263,2);let s=0;for(const b of h)s+=b;w(s.toString(8).padStart(6,'0')+'\0 ',148,8);return h;}
+let blob=null;const s=document.getElementById('s');
+(async()=>{s.textContent='Getting photos ready...';const parts=[];let n=0;for(const [k,id] of Object.entries(pick)){const r=await fetch(`https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1400`);const b=new Uint8Array(await r.arrayBuffer());parts.push(hdr(k+'_'+id+'.jpg',b.length),b,new Uint8Array((512-b.length%512)%512));n++;s.textContent='Getting photos ready... '+n+' of '+Object.keys(pick).length;}parts.push(new Uint8Array(1024));blob=new Blob(parts,{type:'application/octet-stream'});s.textContent='Ready! Click the pink button.';})();
+document.getElementById('b').onclick=()=>{if(!blob){s.textContent='Almost ready, wait a few seconds and click again.';return;}const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='diy-photos-6.tar';document.body.appendChild(a);a.click();s.textContent='Downloading! You can close this page.';};
+</script></body></html>
