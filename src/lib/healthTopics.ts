@@ -226,6 +226,69 @@ export const HEALTH_TOPICS: HealthTopic[] = [
     ],
     helpLine: 'Food is nature\u2019s medicine. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
   },
+  {
+    slug: 'healthy-smoothie-recipes',
+    label: 'Healthy Smoothies',
+    title: 'Healthy Smoothie Recipes: Easy, Green and Naturally Sweet',
+    seoTitle: 'Healthy Smoothie Recipes: Easy Green Smoothies, No Added Sugar',
+    description:
+      'Easy healthy smoothie recipes made from fruit, leafy greens and seeds. No added sugar, no powders. Simple ideas from the kitchen of the Ann Wigmore Institute.',
+    intro:
+      'A good smoothie is breakfast in a glass. Carolyn Marin, who runs the kitchen at the Ann Wigmore Institute (annwigmore.org), blends fruit, leafy greens and seeds. No added sugar and no powders. Here are easy ones to try.',
+    videos: ['VVXYFd3R3XE', 'unlG6UhPHpM', 'tVcxVnwFh2M'],
+    tips: [
+      { title: 'Green smoothie instead of coffee', text: 'Soak 2 tbsp chia seeds in 1 cup water for 4 hours. Blend with 2 stalks celery, a bit of ginger, 1 to 3 cups berries and 2 cups baby greens.' },
+      { title: 'Berry smoothie', text: 'Blend 2 cups berries with 1 banana and a cup of water. Frozen berries make it thick and cold.' },
+      { title: 'Start with greens you cannot taste', text: 'Baby spinach blends in smoothly. A handful turns any fruit smoothie green without changing the flavor much.' },
+      { title: 'Sweeten with fruit, not sugar', text: 'A ripe banana, a mango or a couple of dates make a smoothie sweet with no added sugar.' },
+      { title: 'Make it creamy with no milk', text: 'Blend soaked almonds or seeds with water, or add half an avocado.' },
+      { title: 'Add seeds', text: 'Chia, flax and hemp seeds add healthy fats and keep you full longer.' },
+      { title: 'Drink it fresh', text: 'Smoothies taste best right after you make them. Sip slowly and enjoy it.' },
+    ],
+    helpLine: 'Food is nature\u2019s medicine. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
+  },
+  {
+    slug: 'sugar-free-desserts',
+    label: 'Sugar-Free Desserts',
+    title: 'Sugar-Free Desserts: Sweet Treats With No Added Sugar',
+    seoTitle: 'Sugar-Free Desserts: Easy Treats With No Added Sugar',
+    description:
+      'Easy desserts with no added sugar, sweetened only with fruit and dates. Berry sorbet, banana "ice cream", fruit pie and more from the Ann Wigmore Institute kitchen.',
+    intro:
+      'You can have dessert without white sugar. Carolyn Marin, who runs the kitchen at the Ann Wigmore Institute (annwigmore.org), makes treats sweetened only by fruit and dates. Here are simple ones to try at home.',
+    videos: ['unlG6UhPHpM', 'tVcxVnwFh2M', 'VVXYFd3R3XE'],
+    tips: [
+      { title: 'Berry sorbet', text: 'Blend 2 cups frozen berries until smooth. Eat it right away or freeze it for a firmer sorbet.' },
+      { title: 'Banana "ice cream"', text: 'Blend frozen bananas until creamy. No sugar, no cream. Add cinnamon or berries if you like.' },
+      { title: 'Sweeten with dates', text: 'Blended dates can stand in for white sugar in pies, bars and puddings.' },
+      { title: 'Fruit pie with a nut crust', text: 'Press ground nuts and dates into a pan, then fill with sliced apples or berries.' },
+      { title: 'Use spices for sweetness', text: 'Cinnamon, vanilla and nutmeg make fruit taste sweeter, so you do not miss the sugar.' },
+      { title: 'Read the label', text: '"Sugar-free" packaged desserts often use artificial sweeteners. Whole fruit is the simplest choice.' },
+      { title: 'Keep portions small', text: 'Even a healthy dessert is a treat. Enjoy a small serving and savor it.' },
+    ],
+    helpLine: 'Life is sweeter when you share it. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
+  },
+  {
+    slug: 'no-bake-desserts',
+    label: 'No-Bake Desserts',
+    title: 'Healthy No-Bake Desserts: No Oven, No White Sugar',
+    seoTitle: 'Healthy No-Bake Desserts: Easy Treats With No Oven',
+    description:
+      'Easy healthy no-bake desserts made from fruit, nuts, dates and seeds. No oven, no white flour, no white sugar. Ideas from the Ann Wigmore Institute kitchen.',
+    intro:
+      'You do not need an oven to make a great dessert. Carolyn Marin, who runs the kitchen at the Ann Wigmore Institute (annwigmore.org), makes pies, bites and treats from fruit, nuts and seeds, with no baking at all.',
+    videos: ['unlG6UhPHpM', 'tVcxVnwFh2M', 'VVXYFd3R3XE'],
+    tips: [
+      { title: 'Pumpkin seed bites', text: 'Blend 1 cup pumpkin seeds with 1 to 2 ripe bananas. Roll into small balls and chill.' },
+      { title: 'No-bake pie crust', text: 'Pulse nuts and dates until sticky, then press into a pie dish. No flour and no oven.' },
+      { title: 'No-bake apple pie', text: 'Fill the nut crust with thin apple slices tossed with cinnamon and blended dates. Chill before serving.' },
+      { title: 'Date and nut bites', text: 'Blend dates with nuts or seeds, roll into balls, and roll them in shredded coconut.' },
+      { title: 'Frozen banana treats', text: 'Slice bananas, top with a little nut butter, and freeze for an easy bite-size treat.' },
+      { title: 'Chia pudding', text: 'Stir chia seeds into almond milk and let it sit until thick. Top with fresh fruit.' },
+      { title: 'Chill, do not bake', text: 'A few hours in the fridge or freezer sets most no-bake desserts.' },
+    ],
+    helpLine: 'Life is sweeter when you share it. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
+  },
 ]
 
 export function getHealthTopic(slug: string) {
