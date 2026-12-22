@@ -469,3 +469,10 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
   - NEW AD GROUP "Sugar-Free Desserts" (Health Tips): 11 keywords (sugar free desserts, desserts without sugar, no sugar desserts, banana ice cream recipe, berry sorbet recipe, etc.). Ad 1 **DISAPPROVED: "Dating and Companionship"** (automated; likely "sugar" + "sweet"/"treats" read as dating slang). Ad 2 reworded with no "sweet"/"treat" words: Google said no policy issues. Appeal of ad 1 NOT submitted (needs Lauren's OK).
   - Side effect: a campaign-level sitelink "Blog Posts" (existing asset) got attached to Health Tips during the ad saves (Under review). Left in place.
   - Still open (asked Lauren, not done): tighten Heart Healthy Foods to exact head terms; 2nd ads for Reduce Stress + Raw Vegan Recipes; change checkup to give new groups 7 days + exempt Heart Healthy Foods.
+
+## 2026-12-22 Ad Grants watch (scheduled run, ~10:30 AM ET, look only)
+- Account 684-224-8625: no deactivation banner; ads running (Dec 1-22: 1,709 impr, $392.87 grant credit). Only the generic "Improve account security" banner (not acted on). No "Confirm it's you".
+- Gmail: Google Ads "Ads disapproved (1)" Dec 22 9:53 AM ET: 1 ad (Health Tips, "Dating and Companionship" = the Sugar-Free Desserts ad 1, already known) + 2 assets "Destination not working" (404).
+- Assets page: 3 campaign-level sitelinks on Health Tips are Disapproved, 404 (all updated Dec 22 8:11 AM MT, i.e. attached during this morning's ad saves): "Blog Posts" -> saveoneperson.org/category/blogpost; "Media Articles" -> saveoneperson.org/category/media-articles; "Around The World" -> saveoneperson.org/around-the-world-in-a-year-with-tony-robbins. "Medical Miracles Needed" sitelink is Eligible. Old business logo assets still "Past Violation" (not new).
+- No change made (this routine only looks). Suggested fix sent to Lauren for YES: remove those 3 broken sitelinks from Health Tips.
+- Dec 21 Surya email (account compliant, $10k/month) already logged; no request from Google.
