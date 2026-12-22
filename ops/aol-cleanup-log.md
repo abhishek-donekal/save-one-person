@@ -894,3 +894,10 @@ Rules: move only bulk marketing/clickbait to Recently Deleted (Trash). Never emp
   Tried, 0 matched by from: search (leave for later): zoneinteriordesign.com ("HomeStatus Report"), housingauthortiy.com ("Community Assestment Report"), baseballcardbeckett.com ("ModernLiving ... 345 E 73rd St").
   Kept/skipped: junehomes, scholarshipowl, mcfc-usa (SBA loan), livelapis, 4blackbelt, integcomir.us, jpupdates, thespicehouse (0 rows), and all senders in earlier kept lines.
   Court check: 0 of the 5 rows deleted contain a court name or word (COURT guard active). Recently Deleted and Spam NOT re-read: the 4:13 run must do both before any erase. Tab closed.
+
+- 2026-12-22 (NIGHT run 02:14-~02:24 ET, 4th run of the Dec 21-22 night): 1 junk to Recently Deleted. Inbox unread 316,783 -> 316,782. Unsubscribed 0. Rescued 0. Nothing erased (that is the 4:13 run). Ended early: yield ~0.
+  Cleared: triviaconnect.com 1 (returning brand promo).
+  Scans DONE: newest ~150 inbox rows (125 sender domains, all real or kept); prequaiify, heaith, lnsurance, from:finance/deals/health/info, "you qualify" - only real or kept senders (health plans, FPL, AT&T, UBS, Upgrade, Best Egg, iprg/serhant brokers, Chabad/rabbis, coaches).
+  Kept/skipped: ac.travelocity.com ("RE: your next trip" row, KB filter kept it), avera-paris ("Your parcel has left the warehouse" - may be an order), miamiplasticsurgery, financebuzz ("auto quote" - unclear), e.gavinnewsom.com (political), scientology.net (religious), fasttrackjustice.info (lawyer word), and all senders in earlier kept lines.
+  Note: navigating the SPA to /d/folders/1 shows "Page not available"; use /f/folders/1.
+  Court check: 0 of the 1 row deleted contains a court name or word (COURT guard active). Recently Deleted and Spam NOT re-read: the 4:13 run must do both before any erase. Tab closed.
