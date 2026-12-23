@@ -1,4 +1,5 @@
 # Person of the Week log (newest first)
+- 2026-12-23: Weekly newsroom SAVE ONE PERSON ALERT NOT made (no browser in the cloud run). Planned person: Brittany Hood (brittany-hood). Waiting on Lauren's laptop + Chrome.
 - 2026-11-30: William Fritts (#1, pop-up, weekOf 2026-11-30) — help-william-find-a-living-kidney-donor
 - 2026-11-30: Gavin Durham (#2, posts + weekly Save One Alert) — gavin-durham. (Nicholas Rodriguez not used: still waiting for Lauren's YES and no page yet.) Live Urgent Requests API could not be reached from the cloud run; order taken from the site's built-in list.
 - Nov 29: Newsroom video for Nicholas Rodriguez made (public/social/dramas/potw-nicholas-newsroom.mp4, 21s; Dreamina newsroom images; his photo cropped from his own FB appeal, hat logo blurred; link /nicholas not built yet). Shown to Lauren; proposed Mon 11-30 5 PM all SOP accounts + personal FB. Waiting for her YES on Nicholas as POTW.
