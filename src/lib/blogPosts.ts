@@ -655,6 +655,7 @@ This article is for general information and is not medical advice. Every transpl
     share_text: 'Need a living kidney donor, or know someone who does? This step-by-step guide can help:',
     show_donate: true,
     related: [
+      { href: 'https://save-one-person-inc.kit.com/5c129162dc', label: 'Get the free guide: How to Find a Living Kidney Donor' },
       { href: '/ready-to-help', label: 'Join the Ready to Help list' },
       { href: '/urgent-requests/submit', label: 'Ask Save One Person to share your story' },
       { href: '/living-kidney-donation-myths-facts', label: 'Myth vs Fact: Living Kidney Donation' },
@@ -665,6 +666,8 @@ This article is for general information and is not medical advice. Every transpl
     content: `More than 94,000 people in the United States are waiting for a kidney transplant ([HRSA/OPTN data, January 2026](https://hrsa.unos.org/data)). Many will wait years for a kidney from a deceased donor. A **living donor** can change that: a healthy person gives one of their two kidneys, and the patient can get a transplant much sooner. In 2025, [7,237 people became living organ donors](https://unos.org/?p=321603) in the U.S.
 
 But the hardest part is often the ask itself. Some patients say finding a donor is harder than the transplant. Here are the steps that work.
+
+**Free guide:** want these steps in one simple guide you can keep? [Get our free guide, How to Find a Living Kidney Donor](https://save-one-person-inc.kit.com/5c129162dc), sent to your email.
 
 ## 1. Start with your transplant center
 
