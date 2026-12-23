@@ -463,3 +463,4 @@ NEWVIDEO 2026-12-23
 - 2026-12-23: NEW on list — Miracle Bites with Lauren: Ann Wigmore Green Chia Smoothie (manual p.210: 2 tbsp chia soaked in 1 cup water 4h/overnight in fridge, 2 celery, ginger, 1-3 cups berries, 2+ cups baby greens) + Lauren's tip wild blueberries. VO text set in Luvvoice; waiting on Lauren to tick the Cloudflare box.
 - 2026-12-23 7:58 AM: Lauren APPROVED short-52 liver recut -> SCHEDULED Sat 1/2/2027 5:03 PM: FB/IG/TT reel w/ Madisyn 482339054, YT 482339098. (Jan 9 old liver YT draft stays draft.)
 - 2026-12-23 ~8:20 AM: Miracle Bites Green Chia Smoothie built (ttsMP3 'Sulafat' voice — Luvvoice Cloudflare loop), 32.2s, public/social/2026-12-23/miracle-bites-green-chia-smoothie.mp4. WAITING for Lauren's OK.
+- 2026-12-23 8:29 AM: Lauren APPROVED Miracle Bites Chia Berry Smoothie (says 'Miracle Bites with Lauren') -> SCHEDULED Fri 12/25 12:03 PM: FB/IG/TT reel w/ Madisyn 482393476, YT 482393500.
