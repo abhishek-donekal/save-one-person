@@ -3,6 +3,7 @@
 export const YOUTUBE_CHANNEL = 'https://www.youtube.com/@SavePerson1/shorts'
 
 export const HEALTH_HACKS: { id: string; title: string; src?: string; poster?: string }[] = [
+  { id: 'buckwheat-cereal', title: 'I Quit Boxed Cereal: Homemade Buckwheat Cereal', src: '/videos/health-hacks/buckwheat-cereal.mp4', poster: '/videos/health-hacks/buckwheat-cereal.jpg' },
   { id: 'peptide-buzzkill', title: 'The Peptide Buzzkill: 3 Things to Be Aware Of', src: '/videos/health-hacks/peptide-buzzkill.mp4', poster: '/videos/health-hacks/peptide-buzzkill.jpg' },
   { id: 'unlG6UhPHpM', title: 'Staying Alive with Carolyn: Healthy Crunchy Snacks' },
   { id: 'qNfAex-Iwus', title: 'The 90-Second Rule for Stress' },

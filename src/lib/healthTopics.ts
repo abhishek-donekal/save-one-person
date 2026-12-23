@@ -289,6 +289,27 @@ export const HEALTH_TOPICS: HealthTopic[] = [
     ],
     helpLine: 'Life is sweeter when you share it. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
   },
+  {
+    slug: 'healthy-cereal',
+    label: 'Healthy Cereal',
+    title: 'Forget the Granola: A Healthy Homemade Cereal',
+    seoTitle: 'Healthy Cereal: Homemade Buckwheat Cereal, No Added Sugar',
+    description:
+      'Forget the granola. This homemade buckwheat cereal has no added sugar and no nuts: sprouted buckwheat, berries and a little water. A recipe from the Ann Wigmore Institute kitchen.',
+    intro:
+      'Most boxed cereals and store granolas are full of added sugar. Carolyn Marin, director of the Ann Wigmore Institute (annwigmore.org), quit boxed cereal and makes her own from sprouted buckwheat and fresh berries. It takes a few minutes.',
+    videos: ['buckwheat-cereal'],
+    tips: [
+      { title: 'The recipe', text: 'Blend 1 cup sprouted buckwheat with 1/4 cup water and 1 cup berries to the texture you like. Eat it fresh.' },
+      { title: 'Sprout the buckwheat', text: 'Soak raw buckwheat groats in water for about 30 minutes, rinse, and let them sit for a day until tiny tails appear. Rinse well before using.' },
+      { title: 'Make it crunchy', text: 'Spread leftovers thin and dry them at a low temperature for a crunchy cereal you can keep in a jar.' },
+      { title: 'Why buckwheat', text: 'Buckwheat gives you fiber, protein and magnesium, and it has no gluten. Despite the name, it is not wheat.' },
+      { title: 'Sweeten with fruit', text: 'Berries, banana or a few dates make it sweet, so you do not need sugar.' },
+      { title: 'Add almond milk', text: 'Pour homemade almond milk over it for a breakfast that feels like cereal, without the box.' },
+      { title: 'Read the box', text: 'Many "healthy" granolas list sugar, honey or syrup near the top. Homemade lets you know exactly what is in your bowl.' },
+    ],
+    helpLine: 'Start your day by helping someone. Right now, someone is waiting for a living kidney donor. Read their story and share it. It takes one minute, and it could save a life.',
+  },
 ]
 
 export function getHealthTopic(slug: string) {
