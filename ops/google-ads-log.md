@@ -530,3 +530,4 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Keywords (all 272 read): none disapproved; QS 1-2 ones paused above. Some "Low search volume" as before.
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+- 2026-12-23 ~8:00 AM: Heart Healthy Foods — added (Lauren's ask) "heart healthy food list" + [exact], "heart healthy foods list", "best foods for your heart" + [exact], "what foods are good for your heart" + [exact]; [foods good for your heart] enabled. Under review.
