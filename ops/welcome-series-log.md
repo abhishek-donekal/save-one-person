@@ -1,0 +1,12 @@
+# Welcome series log
+- 2026-12-13: Lauren approved welcome-1/2/3 (ops/email/welcome-*.html) and chose to stay on Kit free: Kit sequences and automations need a paid plan. Weekly scheduled task trig_01Rr9nsWiMF37fCLGZCDiVz1 (Wed 2:19 PM ET) sends them as broadcasts by join date: 0-7 days -> email 1, 8-14 -> email 2, 15-21 -> email 3. First run Dec 16.
+- 2026-12-16 (first run): NOTHING SENT, no broadcasts created. Checked by reading the join dates on Kit's Subscribers page (Kit web app; newest first, Status = Confirmed, 8,489 total), no tag or segment made.
+  - Email 1 (joined Dec 9-16): 0 people, skipped.
+  - Email 2 (joined Dec 2-8): 4 people, all dated Dec 6 and all added by hand at Lauren's request, not sign-ups: loren@lorenlahav.com, merylrob@aol.com, maddieshipman@yahoo.com, jenniferfshipman@yahoo.com. HELD: CHIEF_OF_STAFF.md says never email Lauren's personal contacts or Madisyn Shipman, they never got email 1, and they already get two alerts on Dec 17. Waiting for Lauren's yes/no.
+  - Email 3 (joined Nov 25-Dec 1): bulk-imported media contacts (Nov 29 and Dec 1 imports, see outreach-log), not sign-ups. Exact count not taken. HELD: not "new Save One Alert subscribers", and the Nov 29 group was stopped for an 18% bounce rate. The "Save One Alert subscribers" tag has no one in this date range.
+  - One sign-up is stuck as Unconfirmed: Janet Wylie (Dec 7). Kit only sends broadcasts to confirmed subscribers, so she is not getting anything until she clicks Kit's confirmation email. Not changed.
+  - For future runs: count only real sign-ups. Leave out imported media contacts and people Lauren added by hand unless she says otherwise.
+- 2026-12-23 (weekly run): NOTHING SENT, no broadcasts created. Checked join dates on Kit's Subscribers page (Kit web app, Claude in Chrome; Status = Confirmed, newest first). Newest confirmed subscriber is still Dec 6; no tag or segment made.
+  - Email 1 (joined Dec 16-23): 0 people, skipped.
+  - Email 2 (joined Dec 9-15): 0 people, skipped.
+  - Email 3 (joined Dec 2-8): the same 4 people Lauren added by hand on Dec 6 (see Dec 16 entry). Still HELD: no reply from Lauren yet, and they never got email 1 or 2.
