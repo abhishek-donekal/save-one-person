@@ -493,3 +493,15 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 ## 2026-12-22 ~12:05-12:25 PM ET (Lauren in chat)
 - "yes pause lydia": PAUSED the old "How to Become a Living Donor" ad (Become a Living Kidney Donor) that carried the "Baby Lydia Pennenberg" patient-name content (Approved limited, Clickbait). Paused, not removed.
 - "can we try deserts with no sugar and fruit deserts": no-sugar searches already covered by Sugar-Free Desserts group (desserts without sugar, no sugar desserts). NEW AD GROUP "Fruit Desserts" (Health Tips) -> https://saveoneperson.org/health/sugar-free-desserts, path /Fruit-Desserts. 10 phrase keywords (fruit desserts, healthy fruit desserts, fruit dessert recipes, easy fruit desserts, healthy desserts with fruit, frozen fruit desserts, fruit sorbet recipe, raw fruit desserts, simple fruit desserts, fruit based desserts). 1 RSA, 9 headlines, 2 descriptions; NO "sugar/sweet/treat" wording. Status Eligible right after save. Needs a 2nd ad later (2-ads rule).
+
+## 2026-12-22 night checkup (scheduled run, ~8:45 PM ET)
+- **No changes made in Google Ads.**
+- Budget: $329/day total (Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79; Brand paused). OK.
+- Dec 1-22: 2,158 impressions, 70 clicks, **account CTR 3.24% (rule is 5%)**, 0 conversions, $555.70 of grant credit. Up from 3.02% this morning.
+- Per ad group (impr / clicks / CTR): Heart Healthy Foods 804 / 35 / 4.35% (back above 4%); Daily Water (paused) 463 / 9 / 1.94%; Healthy Desserts 273 / 13 / 4.76%; Gut Health (paused) 158 / 3 / 1.90%; **Healthy Smoothie Recipes (new today) 152 / 4 / 2.63%**; Reduce Inflammation (paused) 117 / 0; Live Longer Naturally 56 / 0; No-Bake Desserts 44 / 2 / 4.55%; Reduce Stress 35 / 1 / 2.86%; Sugar-Free Desserts 22 / 1 / 4.55%; How to Donate a Kidney (paused) 8 / 0; Raw Vegan Recipes 6 / 1; Fruit Desserts 6 / 0; Foods to Live Longer 6 / 0; Donate a Kidney to a Stranger (paused) 4 / 0; Become a Living Donor 2 / 0; Patient Stories, Donate to Charity, Kidney Charity Donation, Year-End Tax-Deductible Giving, Peptides, James Ellsworth (paused) 0.
+- Fast rule: **Healthy Smoothie Recipes** is over it (152 impr, 2.63%; its ad "Green Smoothie Recipes" 137 / 3 = 2.19%). NOT paused: the group launched this morning and Lauren said today to "give these things like a week". Flagged to Lauren to decide (pause, or keep for a week).
+- Ads (all read): none disapproved. 2-ads rule gaps: Reduce Stress (1), Raw Vegan Recipes (1), Become a Living Donor (1 enabled; the Clickbait ad is paused).
+- Sitelinks: 3 account-level, all Eligible. The 3 broken Health Tips sitelinks (404) stay paused.
+- Keywords (all 220 read): none disapproved, none with Quality Score 1 or 2 (lowest 3/10). Low search volume: "transplant patient charity", "donate to help kidney patients", "charity to donate to before year end", "give a kidney to a stranger".
+- Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
+- No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
