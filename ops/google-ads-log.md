@@ -531,3 +531,7 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
 - 2026-12-23 ~8:00 AM: Heart Healthy Foods — added (Lauren's ask) "heart healthy food list" + [exact], "heart healthy foods list", "best foods for your heart" + [exact], "what foods are good for your heart" + [exact]; [foods good for your heart] enabled. Under review.
+
+## 2026-12-23 ~10:25 AM ET (old "reactivation watch" routine trig_01Vfn8K6kpbL6FjB5DJezB2n, look-only)
+- Gmail: no new Google Ads / Ad Grants mail since the Dec 22 policy emails and Dec 21 Surya reactivation email (all already logged). No request from Google.
+- Account is ACTIVE (per Dec 21 email and this morning's checkup). This routine's stored prompt still describes the Nov 17 deactivation, so it is outdated; only the morning/night checkup (trig_01B5URwTcKKrJe7EdzgtcMef) changes Google Ads. No changes made; browser not opened (checkup looked ~40 min earlier). Asked Lauren whether to turn this old routine off.
