@@ -548,3 +548,11 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Keywords (all 279 read): none disapproved; QS 1-2 only [chia pudding recipe] (1/10) and [no sugar desserts] (2/10), both already paused this morning. Low search volume: "transplant patient charity", "donate to help kidney patients", "charity to donate to before year end", "give a kidney to a stranger", [how to ask someone for a kidney].
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+
+## 2026-12-23 ~10:35 PM ET (Lauren in chat: "Let's make it happen" on reaching 5% for December)
+- **PAUSED ad group: Healthy Smoothie Recipes** (month 209 / 6 / 2.87%; 0 clicks from 24 impr since this morning). Lauren was offered this pause and said go. Do NOT turn back on in December.
+- **PAUSED keyword: "how to improve gut health"** (phrase, Gut Health; ~101 impr, 1 click, 0.99%). Fast rule. "foods for gut health" (6.98%) stays on.
+- Kept: Daily Water, Heart Healthy Foods, all dessert groups. Budgets unchanged ($329/day).
+- Target for Dec 24-31: about 6.3% CTR at ~350 impr/day gets December to 5%.
+- November account CTR shows 0.00% with 0 clicks, so December should not be treated as a "safe" low month under the two-months-in-a-row rule.
+- Second ads for Daily Water etc. must be shown to Lauren before going in.
