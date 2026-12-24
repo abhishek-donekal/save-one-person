@@ -558,3 +558,16 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Second ads for Daily Water etc. must be shown to Lauren before going in.
 - **~10:58 PM ET: NEW 2nd RSA in Daily Water** (daily-water-ad-1223.csv, 1 change, 0 errors), Lauren's idea, OK'd in chat. H: How Much Water Should I Drink? / Half Your Weight in Ounces? / What Experts Really Say / Are You Drinking Enough? / Cups a Day for Women and Men. Goes to /health/how-much-water-should-i-drink-a-day, which now answers the "half your weight" rule (live, checked). Daily Water now meets the 2-ads rule. CHECK in the morning: approved?
 - Still need a 2nd ad (show Lauren first): Reduce Stress, Raw Vegan Recipes, Become a Living Donor, Give in Honor or Memory.
+
+## 2026-12-24 morning checkup (scheduled run, ~7:45 AM MT / 9:45 AM ET)
+- **No changes made in Google Ads.**
+- Budget: $329/day total (Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79; Brand paused). OK.
+- Dec 1-24: 2,665 impressions, 98 clicks, **account CTR 3.68% (rule is 5%)**, 0 conversions, $821.32 of grant credit. Reporting lags (only ~19 impr since last night's run).
+- Per ad group (impr / clicks / CTR): Heart Healthy Foods 961 / 44 / 4.58%; Daily Water 557 / 14 / 2.51%; Healthy Desserts 318 / 15 / 4.72%; Healthy Smoothie Recipes (paused) 209 / 6 / 2.87%; Gut Health 188 / 5 / 2.66%; Reduce Inflammation (paused) 117 / 0; Sugar-Free Desserts 91 / 7 / 7.69%; No-Bake Desserts 76 / 4 / 5.26%; Live Longer Naturally 56 / 0; Reduce Stress 47 / 1 / 2.13%; Fruit Desserts 11 / 0; Foods to Live Longer 9 / 0; How to Donate a Kidney (paused) 8 / 0; Raw Vegan Recipes 7 / 1; Donate a Kidney to a Stranger (paused) 4 / 0; Become a Living Donor 2 / 0; Healthy Cereal 2 / 0; Find a Living Donor, Patient Stories, Donate to Charity, Kidney Charity Donation, Give in Honor or Memory, Year-End Tax-Deductible Giving, Peptides, James Ellsworth (paused) 0.
+- Since the Dec 23 morning keyword cleanup: Daily Water 94 impr / 5 clicks (5.3%), Gut Health 26 / 2 (7.7%).
+- Fast rule: Daily Water and Gut Health (and their main ads, 2.34% / 2.73%) are under 4% on month totals. **NOT paused** (same call as last 3 runs): Lauren's "give these a week" after the Dec 23 rework, and both are above 5% since the cleanup. Heart Healthy Foods' new ad "Heart Healthy Foods List" 44 / 1 (2.27%) - under 100 impr, watch. Live Longer Naturally ad 55 / 0 - watch.
+- Ads (49 read): none disapproved. Old Lydia ad stays Paused (Clickbait). **New Daily Water ad #2 is Eligible (approved)**; Daily Water now meets the 2-ads rule. 2-ads gaps (1 enabled ad): Reduce Stress, Raw Vegan Recipes, Become a Living Donor, Give in Honor or Memory.
+- Sitelinks: 3 account-level (Give a Year-End Gift, Success Stories, Become a Living Donor), all Eligible. OK.
+- Keywords (all 279 read): none disapproved; QS 1-2 only [chia pudding recipe] (1/10) and [no sugar desserts] (2/10), already paused. Low search volume: "transplant patient charity", "donate to help kidney patients", "charity to donate to before year end", "give a kidney to a stranger", [how to ask someone for a kidney].
+- Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
+- No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
