@@ -535,3 +535,16 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 ## 2026-12-23 ~10:25 AM ET (old "reactivation watch" routine trig_01Vfn8K6kpbL6FjB5DJezB2n, look-only)
 - Gmail: no new Google Ads / Ad Grants mail since the Dec 22 policy emails and Dec 21 Surya reactivation email (all already logged). No request from Google.
 - Account is ACTIVE (per Dec 21 email and this morning's checkup). This routine's stored prompt still describes the Nov 17 deactivation, so it is outdated; only the morning/night checkup (trig_01B5URwTcKKrJe7EdzgtcMef) changes Google Ads. No changes made; browser not opened (checkup looked ~40 min earlier). Asked Lauren whether to turn this old routine off.
+
+## 2026-12-23 night checkup (scheduled run, ~8:45 PM ET)
+- **No changes made in Google Ads.**
+- Budget: $329/day total (Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79; Brand paused). OK.
+- Dec 1-23: 2,646 impressions, 96 clicks, **account CTR 3.63% (rule is 5%)**, 0 conversions, $811.79 of grant credit. Up from 3.39% this morning. Reaching 5% for December would need roughly 6%+ CTR on everything for the last 8 days.
+- Per ad group (impr / clicks / CTR): Heart Healthy Foods 958 / 43 / 4.49%; Daily Water 549 / 13 / 2.37%; Healthy Desserts 317 / 15 / 4.73%; Healthy Smoothie Recipes 209 / 6 / 2.87%; Gut Health 185 / 5 / 2.70%; Reduce Inflammation (paused) 117 / 0; Sugar-Free Desserts 87 / 7 / 8.05%; No-Bake Desserts 76 / 4 / 5.26%; Live Longer Naturally 56 / 0; Reduce Stress 47 / 1 / 2.13%; Fruit Desserts 11 / 0; Foods to Live Longer 9 / 0; How to Donate a Kidney (paused) 8 / 0; Raw Vegan Recipes 7 / 1; Donate a Kidney to a Stranger (paused) 4 / 0; Healthy Cereal 2 / 0; Become a Living Donor, Find a Living Donor, Patient Stories, Donate to Charity, Kidney Charity Donation, Give in Honor or Memory, Year-End Tax-Deductible Giving, Peptides, James Ellsworth (paused) 0.
+- Since this morning's keyword cleanup: Daily Water +86 impr / +4 clicks (4.7%), Gut Health +23 / +2 (8.7%), Heart Healthy Foods +98 / +5 (5.1%), Smoothie +24 / 0.
+- Fast rule (~100+ impr, CTR < 4%): Daily Water, Gut Health, Healthy Smoothie Recipes (and their main ads) are under on month totals. **NOT paused**: Lauren reworked/re-enabled them this morning and said "give these things like a week"; most of their weak impressions came from keywords already paused, and Daily Water/Gut Health are above 4% since the cleanup. Flagged to Lauren again.
+- Ads: none disapproved (old Lydia ad stays Paused, Clickbait). 2-ads rule gaps (1 enabled ad): Daily Water, Reduce Stress, Raw Vegan Recipes, Become a Living Donor, Give in Honor or Memory.
+- Sitelinks: 3 account-level (Give a Year-End Gift, Success Stories, Become a Living Donor) + campaign "Medical Miracles Needed", all Eligible. OK.
+- Keywords (all 279 read): none disapproved; QS 1-2 only [chia pudding recipe] (1/10) and [no sugar desserts] (2/10), both already paused this morning. Low search volume: "transplant patient charity", "donate to help kidney patients", "charity to donate to before year end", "give a kidney to a stranger", [how to ask someone for a kidney].
+- Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
+- No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
