@@ -91,6 +91,7 @@ export const HEALTH_TOPICS: HealthTopic[] = [
     videos: ['0Ism8fM1kC0', 'Y4F9fmR6sXk', 'lAz7Zu5xpuk'],
     tips: [
       { title: 'A simple daily guide', text: 'U.S. health experts say adult women need about 11.5 cups (2.7 liters) of fluid a day and men about 15.5 cups (3.7 liters), from all drinks and foods together.' },
+      { title: 'Is the "half your weight" rule true?', text: 'It is a popular shortcut: a 160-pound person would drink 80 ounces, or 10 cups. Experts do not set one number for everyone, because you also get water from food and other drinks. If you have kidney or heart disease, ask your doctor how much is right for you.' },
       { title: 'Check your color', text: 'Pale yellow urine usually means you are drinking enough. Dark yellow means drink more.' },
       { title: 'Drink more when you sweat', text: 'Heat, exercise and illness all mean your body needs extra water.' },
       { title: 'Start your morning with a glass', text: 'Drink a glass of water before coffee or breakfast.' },
