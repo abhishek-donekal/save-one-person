@@ -80,6 +80,8 @@ Morning check Dec 23 6:15 AM: website messages and urgent requests checked. No n
 | Dec 23, 2026 10:49 AM | Sunshine Health Community Connections (Danielle) | Grant info (grants twice a year); someone already replied from Gmail 11:40 AM asking for a local intro | Told Lauren Dec 23 |
 | Dec 23, 2026 8:37 AM | Dade County Federal Credit Union marketing | Sponsorship request received, under review | Told Lauren Dec 23; nothing to do yet |
 | Dec 23, 2026 6:52 AM-1:52 PM | Zhong-Lin Lu (zhonglin@nyu.edu) | Recorded his Christmas Day appeal video "ChristmasPlead" (Google Drive link in Gmail); 7 people have registered as donors through his link; shorter friend's video on YouTube Shorts | Told Lauren Dec 23; no reply sent |
-| Dec 23, 2026 4:57 PM | Alexander Rusanov (alex.d.rusanov@gmail.com) | Email with only a CamScanner link, no text; link not opened (possible spam) | Told Lauren Dec 23; no reply sent |
+| Dec 23, 2026 4:57 PM | Alexander Rusanov (alex.d.rusanov@gmail.com) | Email with only a CamScanner link: a personal document Lauren was expecting (not a Save One Person contact) | Handled for Lauren Dec 23 |
 
 Daily check Dec 23 7:50 PM: all three places checked. No new donor sign-ups, contact messages or urgent-request drafts on the website (newest message still Neil Fox, Dec 19). admin@ mailbox (Focused and Other): nothing from real people since Dec 17, only automatic replies and bounces. Gmail: the people above. One reply sent (S.R.S.). Spreadsheet copy on her computer not updated (folder not connected).
+
+Night check Dec 23 8:15 PM: website messages and urgent requests checked. No new donor sign-ups, contact messages or urgent-request drafts (newest message still Neil Fox, Dec 19). Gmail: nobody new since the 7:50 PM check. Nothing sent.
