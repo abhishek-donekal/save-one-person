@@ -754,3 +754,21 @@ Skipped, already contacted (Gmail Sent): The Gifted Life (info@thegiftedlife.org
 Checked, no public email (ideas): How Can I Help? (Caitlin McHugh Stamos; best fit, each episode helps one person), Dear FoundHer (Lindsay Pinchuk, NY; guest form on dearfoundher.com, not verified), Miracles & Grace, A Cup Full of Hope, The Business of Giving (Denver Frederick), Pre to Post Transplant, Shari Leigh Roberts Podcast, Rare Rebels, On Call Off Script (Jackson Health Miami), Ripple Effect Project, Heart 2 Talk, Women Thrive, The Nonprofit Show. Inactive: Talking Zebras, Philanthropy in Phocus, Believe In People, Wow God Stories.
 Replies since last run: Emulate (PRCommunications@emulatebio.com) BOUNCED Dec 22 (policy reject). Auto-replies: InSphero (Rosi out until Jan 6), CDPHP (Jennifer Cassidy, holiday), Aurinia advocacy (receipt). KTC grant letter bounced (rahram@kidneytransplantcollaborative.com). Zhong-Lin Lu replied Dec 23 (6 people registered, Naples Media story); already answered by another run at 4:37 AM ET.
 - 2026-12-23 6:45 AM: Lauren "send out the 10 partner letters and Atlanta media drafts". Checked Gmail: all 10 Atlanta Share-Alert letters and 9 of the 10 Dec 22 3D letters were already SENT Dec 22 4:24 PM ET; the last one, ATEC (investorrelations@atecspine.com), SENT now (msg 1a2a2b23e672cd40). Neil Fox: already answered Dec 20 (her own words); nothing waiting.
+
+## 2026-12-24 (Thu, Christmas Eve) — Save One Person units, MEDIA STATIONS ONLY (invite to start a recurring "Save One Person unit" segment; no fees; 15-min call in January; inline heart logo + "What X gains" + press footer; William link as donor example)
+10 Gmail DRAFTS saved ~05:45 ET; nothing sent, waiting for Lauren's OK. Every address read on the station's own contact page; all logs + Gmail (anywhere) checked, none contacted before. Letter files: ops/email/outreach-2026-12-24/.
+| Date | Theme | Org | Contact | Email/form | Source URL | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-24 | Unit | First Alert 6 / WOWT (Omaha) | newsroom | news@firstalert6.com | https://www.wowt.com/about-us/contact-us | draft r-1444714530740075093 |
+| 2026-12-24 | Unit | KWQC TV6 (Quad Cities) | newsroom | news@kwqc.com | https://www.kwqc.com/about-us/contact-us | draft r-3813545956854022601 |
+| 2026-12-24 | Unit | KTTC (Rochester, MN) | newsroom | news@kttc.com | https://www.kttc.com/about-us/contact-us | draft r27967584212078748 |
+| 2026-12-24 | Unit | Dakota News Now (Sioux Falls) | newsroom | news@dakotanewsnow.com | https://www.dakotanewsnow.com/about-us/contact-us/ | draft r4346324008203633517 |
+| 2026-12-24 | Unit | KMVT (Twin Falls, ID) | newsroom | newstips@kmvt.com | https://www.kmvt.com/about-us/contact-us | draft r7853944273010324475 |
+| 2026-12-24 | Unit | Boise State Public Radio | newsroom | kbsxnewsroom@boisestate.edu | https://www.boisestatepublicradio.org/contact | draft r3474167257336031181 |
+| 2026-12-24 | Unit | KGOU (Oklahoma) | newsroom | news@kgou.org | https://www.kgou.org/contact-us | draft r9136818905326454041 |
+| 2026-12-24 | Unit | Red River Radio (Shreveport) | newsroom | rrrnewsroom@lsus.edu | https://www.redriverradio.org/contact-us | draft r-5158328472201789842 |
+| 2026-12-24 | Unit | WALB News 10 (Albany, GA) | newsroom | news@walb.com | https://www.walb.com/about-us/contact-us/ | draft r-6952857758697724147 |
+| 2026-12-24 | Unit | WRDW News 12 (Augusta, GA) | newsroom | newsroom@wrdw.com | https://www.wrdw.com/about-us/contact-us | draft r5716653850149100769 |
+Skipped, already contacted (Gmail Sent): KCTV5 (newsdesk@kctv5.com, Nov 12), WECT (newsroom@wect.com, Nov 8).
+Checked, no usable email: KOLD Tucson (public file only), KEVN/KOTA Rapid City (hidden), KAKE Wichita (hidden), KOSU + WFYI (forms only), Keys Weekly (phone only).
+Replies since last run: Dade County FCU (marketing@dcfcu.org, Dec 23): sponsorship request "under review" (suggested a short thank-you for Lauren's OK). Chris Klug Foundation: holiday auto-reply. PodcastDX: Lauren already answered herself (sent photo). premierguidemiami.com BLOCKED (another task's letter).
