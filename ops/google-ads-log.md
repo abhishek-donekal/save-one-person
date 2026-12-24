@@ -572,3 +572,7 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Keywords (all 279 read): none disapproved; QS 1-2 only [chia pudding recipe] (1/10) and [no sugar desserts] (2/10), already paused. Low search volume: "transplant patient charity", "donate to help kidney patients", "charity to donate to before year end", "give a kidney to a stranger", [how to ask someone for a kidney].
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+
+## 2026-12-24 ~10:25 AM ET (old "reactivation watch" routine trig_01Vfn8K6kpbL6FjB5DJezB2n, look-only)
+- Gmail: no new Google Ads / Ad Grants mail since the Dec 22 policy email (already logged). No request from Google.
+- Account is ACTIVE (Dec 21 reactivation; this morning's checkup). This routine's prompt is outdated; the morning/night checkup handles Google Ads. No changes made; browser not opened (checkup looked ~40 min earlier). Website-down issue already flagged by this morning's checkup. Asked Lauren again whether to turn this old routine off.
