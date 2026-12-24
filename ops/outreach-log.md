@@ -760,7 +760,7 @@ Replies since last run: Emulate (PRCommunications@emulatebio.com) BOUNCED Dec 22
 | Date | Theme | Org | Contact | Email/form | Source URL | Status |
 |---|---|---|---|---|---|---|
 | 2026-12-24 | Unit | First Alert 6 / WOWT (Omaha) | newsroom | news@firstalert6.com | https://www.wowt.com/about-us/contact-us | draft r-1444714530740075093 |
-| 2026-12-24 | Unit | KWQC TV6 (Quad Cities) | newsroom | news@kwqc.com | https://www.kwqc.com/about-us/contact-us | draft r-3813545956854022601 |
+| 2026-12-24 | Unit | KWQC TV6 (Quad Cities) | newsroom | news@kwqc.com | https://www.kwqc.com/about-us/contact-us | draft r295082670102497813 |
 | 2026-12-24 | Unit | KTTC (Rochester, MN) | newsroom | news@kttc.com | https://www.kttc.com/about-us/contact-us | draft r27967584212078748 |
 | 2026-12-24 | Unit | Dakota News Now (Sioux Falls) | newsroom | news@dakotanewsnow.com | https://www.dakotanewsnow.com/about-us/contact-us/ | draft r4346324008203633517 |
 | 2026-12-24 | Unit | KMVT (Twin Falls, ID) | newsroom | newstips@kmvt.com | https://www.kmvt.com/about-us/contact-us | draft r7853944273010324475 |
@@ -768,7 +768,7 @@ Replies since last run: Emulate (PRCommunications@emulatebio.com) BOUNCED Dec 22
 | 2026-12-24 | Unit | KGOU (Oklahoma) | newsroom | news@kgou.org | https://www.kgou.org/contact-us | draft r9136818905326454041 |
 | 2026-12-24 | Unit | Red River Radio (Shreveport) | newsroom | rrrnewsroom@lsus.edu | https://www.redriverradio.org/contact-us | draft r-5158328472201789842 |
 | 2026-12-24 | Unit | WALB News 10 (Albany, GA) | newsroom | news@walb.com | https://www.walb.com/about-us/contact-us/ | draft r-6952857758697724147 |
-| 2026-12-24 | Unit | WRDW News 12 (Augusta, GA) | newsroom | newsroom@wrdw.com | https://www.wrdw.com/about-us/contact-us | draft r5716653850149100769 |
+| 2026-12-24 | Unit | WRDW News 12 (Augusta, GA) | newsroom | newsroom@wrdw.com | https://www.wrdw.com/about-us/contact-us | draft r1416098812330727134 |
 Skipped, already contacted (Gmail Sent): KCTV5 (newsdesk@kctv5.com, Nov 12), WECT (newsroom@wect.com, Nov 8).
 Checked, no usable email: KOLD Tucson (public file only), KEVN/KOTA Rapid City (hidden), KAKE Wichita (hidden), KOSU + WFYI (forms only), Keys Weekly (phone only).
 Replies since last run: Dade County FCU (marketing@dcfcu.org, Dec 23): sponsorship request "under review" (suggested a short thank-you for Lauren's OK). Chris Klug Foundation: holiday auto-reply. PodcastDX: Lauren already answered herself (sent photo). premierguidemiami.com BLOCKED (another task's letter).

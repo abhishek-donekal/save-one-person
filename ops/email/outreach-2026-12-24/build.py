@@ -56,7 +56,7 @@ LETTERS = [
       gains=["A recurring, positive local story with a clear call to action: viewers can actually help a neighbor.",
              "Stories that bring the Omaha community together and show First Alert 6 at its most local."]),
  dict(key="02-kwqc", org="KWQC TV6 (Quad Cities)", short="KWQC TV6", to="news@kwqc.com",
-      source="https://www.kwqc.com/about-us/contact-us", area="the Quad Cities, on both sides of the river",
+      source="https://www.kwqc.com/about-us/contact-us", area="the Quad Cities",
       greeting="Dear Mareah Ruefer and the KWQC TV6 news team,",
       subject="An idea for KWQC TV6: a Save One Person unit for the Quad Cities",
       why=("TV6 serves viewers in both Iowa and Illinois, and your team already digs into stories that make a real "
@@ -129,7 +129,7 @@ LETTERS = [
       gains=["A recurring local story with a clear call to action that viewers can act on.",
              "Coverage that shows WALB helping South Georgia families when it matters most."]),
  dict(key="10-wrdw", org="WRDW News 12 (Augusta, GA)", short="News 12", to="newsroom@wrdw.com",
-      source="https://www.wrdw.com/about-us/contact-us", area="the Augusta area, on both sides of the river",
+      source="https://www.wrdw.com/about-us/contact-us", area="the Augusta area",
       greeting="Dear Estelle Parsley and the News 12 team,",
       subject="An idea for News 12: a Save One Person unit for the Augusta area",
       why=("News 12 serves families in both Georgia and South Carolina, and alongside the news you produce your own "

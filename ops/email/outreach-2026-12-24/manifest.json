@@ -16,8 +16,8 @@
    "to": "news@kwqc.com",
    "subject": "An idea for KWQC TV6: a Save One Person unit for the Quad Cities",
    "source": "https://www.kwqc.com/about-us/contact-us",
-   "html": "sha256:535d67002107826acb4de74276a8fac3d0dab6ed39e9ba94d1b8c9cc0b2da050:/home/claude/save-one-person/ops/email/outreach-2026-12-24/02-kwqc.html",
-   "text": "sha256:72f90d35d75daf88ffeadd1bc48759111fbcd538535d18981e26684c33ecb093:/home/claude/save-one-person/ops/email/outreach-2026-12-24/02-kwqc.txt"
+   "html": "sha256:a4b8adfc914c47c878c7cc050053aeadfd2ddab37172068cf1c8c6a0539014ce:/home/claude/save-one-person/ops/email/outreach-2026-12-24/02-kwqc.html",
+   "text": "sha256:f27c04b25338e413a6b45f154955e36e9099311af9caa1d3cbfeeaaac4e01129:/home/claude/save-one-person/ops/email/outreach-2026-12-24/02-kwqc.txt"
   },
   {
    "key": "03-kttc",
@@ -88,8 +88,8 @@
    "to": "newsroom@wrdw.com",
    "subject": "An idea for News 12: a Save One Person unit for the Augusta area",
    "source": "https://www.wrdw.com/about-us/contact-us",
-   "html": "sha256:354a173546b7edd980f892be49bae50a84883c5b3c55ef8d8ac50bd7b03eeeef:/home/claude/save-one-person/ops/email/outreach-2026-12-24/10-wrdw.html",
-   "text": "sha256:90fd8374e465309a2c6936748d34710de6fea1e982f2f649eb26aa8a551c4898:/home/claude/save-one-person/ops/email/outreach-2026-12-24/10-wrdw.txt"
+   "html": "sha256:284740fdc6a64bf66d2c8f1978030a85093affed720532b7a3eedb397a18c4b0:/home/claude/save-one-person/ops/email/outreach-2026-12-24/10-wrdw.html",
+   "text": "sha256:e222d8c60a9b049709c823bf9a20f7101c826818d59334a22748693a1ef892ea:/home/claude/save-one-person/ops/email/outreach-2026-12-24/10-wrdw.txt"
   }
  ]
 }
