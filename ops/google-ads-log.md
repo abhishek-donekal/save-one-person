@@ -556,3 +556,5 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Target for Dec 24-31: about 6.3% CTR at ~350 impr/day gets December to 5%.
 - November account CTR shows 0.00% with 0 clicks, so December should not be treated as a "safe" low month under the two-months-in-a-row rule.
 - Second ads for Daily Water etc. must be shown to Lauren before going in.
+- **~10:58 PM ET: NEW 2nd RSA in Daily Water** (daily-water-ad-1223.csv, 1 change, 0 errors), Lauren's idea, OK'd in chat. H: How Much Water Should I Drink? / Half Your Weight in Ounces? / What Experts Really Say / Are You Drinking Enough? / Cups a Day for Women and Men. Goes to /health/how-much-water-should-i-drink-a-day, which now answers the "half your weight" rule (live, checked). Daily Water now meets the 2-ads rule. CHECK in the morning: approved?
+- Still need a 2nd ad (show Lauren first): Reduce Stress, Raw Vegan Recipes, Become a Living Donor, Give in Honor or Memory.
