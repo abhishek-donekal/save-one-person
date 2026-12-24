@@ -72,3 +72,14 @@ Daily check Dec 22 7:50 PM: all three places checked. No new donor sign-ups, con
 Night check Dec 22 8:15 PM: website messages and urgent requests checked. No new donor sign-ups, contact messages or urgent-request drafts (newest message still Neil Fox, Dec 19). Nothing sent.
 
 Morning check Dec 23 6:15 AM: website messages and urgent requests checked. No new donor sign-ups, contact messages or urgent-request drafts (newest message still Neil Fox, Dec 19). Nothing sent.
+
+| Dec 23, 2026 9:03 AM | S.R.S. (Pakistan; details not written here because this repo is public: see Gmail "Urgent personal appeal for help and safety", Dec 23) | Asked for money for business debt; mentioned suicidal thoughts | Kind "that's not the work we do" reply sent Dec 23 ~8:00 PM, with Pakistan emergency numbers (1122/15) and findahelpline.com. Told Lauren. |
+| Dec 23, 2026 12:45 PM | PodcastDX (Jean Marie McNamara, info@podcastdx.com) | Reply to Dec 23 pitch: would love to have Lauren on as a guest (Jean Marie is herself a living kidney donor) | Told Lauren Dec 23; no reply sent |
+| Dec 23, 2026 3:05 PM | 305 Hive (info@305hive.com, Miami) | Reply to Dec 23 pitch: glad to run Save One Person as a free community PSA in their classifieds | Told Lauren Dec 23; no reply sent |
+| Dec 23, 2026 8:37 AM | Jeffrey Firestone, Charitees (jeff@charitees.org) | Reply to Go Bless Yourself merch pitch: happy to work together, asks for a time to talk | Told Lauren Dec 23; no reply sent |
+| Dec 23, 2026 10:49 AM | Sunshine Health Community Connections (Danielle) | Grant info (grants twice a year); someone already replied from Gmail 11:40 AM asking for a local intro | Told Lauren Dec 23 |
+| Dec 23, 2026 8:37 AM | Dade County Federal Credit Union marketing | Sponsorship request received, under review | Told Lauren Dec 23; nothing to do yet |
+| Dec 23, 2026 6:52 AM-1:52 PM | Zhong-Lin Lu (zhonglin@nyu.edu) | Recorded his Christmas Day appeal video "ChristmasPlead" (Google Drive link in Gmail); 7 people have registered as donors through his link; shorter friend's video on YouTube Shorts | Told Lauren Dec 23; no reply sent |
+| Dec 23, 2026 4:57 PM | Alexander Rusanov (alex.d.rusanov@gmail.com) | Email with only a CamScanner link, no text; link not opened (possible spam) | Told Lauren Dec 23; no reply sent |
+
+Daily check Dec 23 7:50 PM: all three places checked. No new donor sign-ups, contact messages or urgent-request drafts on the website (newest message still Neil Fox, Dec 19). admin@ mailbox (Focused and Other): nothing from real people since Dec 17, only automatic replies and bounces. Gmail: the people above. One reply sent (S.R.S.). Spreadsheet copy on her computer not updated (folder not connected).
