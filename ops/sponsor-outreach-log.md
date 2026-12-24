@@ -185,3 +185,24 @@ Ideas for later Thursdays: DP World (Living Donor Circle of Excellence; press em
 Still unsent, from the Dec 14 fundraising batch (re-offered today): Aurinia r2276679673489666079, Dade County FCU r1233942602145408041, CDPHP r-5405275341043077236, Cook Medical r1604672898916679244.
 Replies check Dec 17: all 4 Dec 10 letters were SENT Dec 10. Santander auto-reply: no sponsorships left this year, grant portal expected to reopen in January. Penn Medicine: auto-reply only. No new sponsor reply needs an answer.
 RULE CONFLICT to settle with Lauren: the scheduled task (Nov 18 rule) says nothing is sent without her OK; on Dec 15 she said sponsor letters can go out without her. This run followed the task and only drafted; she was asked which one she wants.
+
+## 2026-12-24 (Thu, Christmas Eve) - 7 drafts waiting for Lauren's OK (nothing sent)
+Rotation this week: pharma/med-device (dialysis, diabetes, hospital products), bank (NY + Miami), national consumer brand, transplant centers. Each email was seen printed on the source page. Each draft: white logo inline at top, "What X gains" section, $25k ask with Presenting Sponsor benefits, Partners page link, signature.html footer, plain-text body. Letters in ops/email/sponsor-2026-12-24/.
+| Date | Company | Contact (name/role) | Email / portal | Source URL | Gmail draft | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-24 | ICU Medical | Donation & grant requests inbox (wants 501(c)(3) letter + mission, 60 days ahead) | donationandgrantrequests@icumed.com | https://www.icumed.com/support/medical-affairs/donations/ | r-47787828746970833 | drafted |
+| 2026-12-24 | CorMedix Therapeutics (DefenCath, hemodialysis) | Tegan Berry, Director Corporate Communications | pr@cormedix.com | https://finviz.com/news/432993/cormedix-therapeutics-announces-novel-agreement-with-medicare-advantage-provider-establishing-separate-payment-reimbursement-for-defencath-beginning-january-2027 | r2584926251884969732 | drafted |
+| 2026-12-24 | embecta (diabetes) | Christian Glazar, Sr Director Corporate Communications | media.relations@embecta.com | https://www.globenewswire.com/news-release/2025/11/14/3188162/0/en/embecta-Announces-Major-New-Commitment-to-Direct-Relief-on-World-Diabetes-Day.html | r-3824458087206627182 | drafted |
+| 2026-12-24 | HSBC Bank USA | Cassandra Osei, US Head of Wealth Communications | cassandra.osei@us.hsbc.com | https://www.about.us.hsbc.com/newsroom/media-contacts | r-1799277742156441228 | drafted |
+| 2026-12-24 | Hasbro | Abby Hodes, communications (philanthropy release Dec 16, 2026) | communications@hasbro.com | https://finviz.com/news/434387/hasbro-marks-2026-with-approximately-18-million-in-philanthropic-support-powered-by-employees-fans-and-community-partners | r-3056491426738105944 | drafted |
+| 2026-12-24 | UF Health (Shands transplant, Gainesville) | Peyton Wesner, Communications Manager | pwesner@ufl.edu | https://ufhealth.org/news/2026/uf-health-kidney-and-liver-transplant-programs-once-again-rank-among-nations-best | r-4695144496045126821 | drafted |
+| 2026-12-24 | MedStar Health (Georgetown Transplant Institute) | Ryan Miller, media contact | ryan.m.miller2@medstar.net | https://www.medstarhealth.org/news-and-publications/news/MGTI-performs-more-kidney-pancreas-transplants-in-dc-region | r6718051521690483077 | drafted |
+
+Portal/form only (given to Lauren, nothing submitted):
+| 2026-12-24 | Advocate Health (Atrium) | sponsorship portal, national orgs allowed, 12 weeks ahead | https://advocatehealth.versaic.com/login | - | portal |
+| 2026-12-24 | Merit Medical (dialysis access devices) | grant request portal | https://www.merit.com/compliance/grant-request-portal/ | - | portal |
+| 2026-12-24 | EverBank (Jacksonville; Queens branch) | web form / Michael Cosgrove 904-612-4160 | https://www.everbank.com/about/news | - | form |
+
+Checked and skipped (do not research again): VITAS Healthcare (media@vitas.com; hospice, held for tone like SCI); Mattel (contacts from Jan 2025, may be stale); Beta Bionics (smaller company); LifeScan (PR agency only, post-restructuring); Sentara (VA/NC only); Ally (Charlotte/Detroit only); USCB (mid-size, 2023 agency contact); Hotwire (email looks mistyped); Huntington (invite only); Colgate (no unsolicited); Clorox (Bay Area only); PepsiCo Foundation (no application process); Baptist Health Jacksonville (invite); Health First (foundation raises for itself); Akerman, Greenberg Traurig, Celsius, Perry Ellis, BrandsMart, Citadel (no giving email).
+Ideas for later Thursdays: Horizon Foundation for NJ; Atlantic Health System (page didn't load); Anheuser-Busch.
+Replies check Dec 24, ~6:15 AM ET: all 8 Dec 17 letters were SENT Dec 22-23. Dade County FCU (Dec 23): "under review", will contact us after a decision (suggested thank-you reply shown to Lauren). CDPHP and Zocdoc: auto-replies only. AlveoliX declined Dec 16.
