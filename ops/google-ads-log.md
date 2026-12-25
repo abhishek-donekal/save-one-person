@@ -604,3 +604,7 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
 - 2026-12-25 ~10:30 AM ET (Lauren in chat: colon health instead of gut health): Keyword Planner check only, nothing added to campaigns (draft plan "Plan from Dec 25, 2026, 6 AM" created by the tool). US monthly searches: colon health 1,300; best foods for colon health 880; foods for colon health 880; foods for a healthy colon 720; healthy colon diet 320; foods good for your colon 260; how to keep your colon healthy 170; how to improve colon health 140; colon health tips 10; high fiber foods for colon / natural ways to keep your colon clean too few to show; high fiber foods 1M (very broad). Lauren asked about "how to prevent cancer": advised against (account rule bans "cancer"; health-claim policy risk).
+
+## 2026-12-25 old deactivation-watch routine (~10:25 AM ET)
+- Gmail: no new Google Ads / Ad Grants mail since the Dec 22 policy email (already logged). No request from Google.
+- Account is ACTIVE (reactivated Dec 21); this morning's checkup already covered it. No changes made; browser not opened.
