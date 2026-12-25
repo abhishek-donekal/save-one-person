@@ -1,0 +1,48 @@
+{
+ "photo": "/home/claude/save-one-person/public/images/urgent/walker-danek.jpg",
+ "crop": [
+  120,
+  10,
+  390,
+  480
+ ],
+ "valign": 0.0,
+ "name": "Walker",
+ "side": "left",
+ "band1": "HELP WALKER FIND A",
+ "band2": "LIVING KIDNEY DONOR",
+ "caps": [
+  [
+   "MEET WALKER DANEK",
+   "19 MONTHS OLD, FROM EAST LONGMEADOW, MASSACHUSETTS"
+  ],
+  [
+   "HIS KIDNEYS ARE FAILING",
+   "STAGE 4 KIDNEY DISEASE, NEAR STAGE 5"
+  ],
+  [
+   "IT BEGAN BEFORE BIRTH",
+   "DOCTORS SAW IT AT HIS MOM'S 20-WEEK ULTRASOUND"
+  ],
+  [
+   "HE NEEDS A TRANSPLANT",
+   "LIKELY BEFORE HIS SECOND BIRTHDAY"
+  ],
+  [
+   "MEDICINES EVERY DAY",
+   "A FEEDING TUBE, AND HE ISN'T WALKING YET"
+  ],
+  [
+   "COULD YOU BE HIS DONOR?",
+   "18 OR OLDER. HE'S TYPE AB, SO ANY BLOOD TYPE MAY HELP"
+  ],
+  [
+   "“OUR CHRISTMAS MIRACLE”",
+   "COURTNEY, WALKER'S MOM. PLEASE SHARE HIS STORY."
+  ]
+ ],
+ "seg": 4.6,
+ "music": "/tmp/pa/music.wav",
+ "out": "/tmp/pa/alert-walker-danek.mp4",
+ "out_wide": "/tmp/pa/alert-walker-danek-wide.mp4"
+}

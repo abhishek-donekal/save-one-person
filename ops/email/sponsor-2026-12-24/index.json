@@ -1,0 +1,44 @@
+{
+ "icu": {
+  "company": "ICU Medical",
+  "to": "donationandgrantrequests@icumed.com",
+  "subject": "ICU Medical as Save One Person's 2027 Presenting Sponsor ($25,000)",
+  "words": 197
+ },
+ "cormedix": {
+  "company": "CorMedix Therapeutics",
+  "to": "pr@cormedix.com",
+  "subject": "CorMedix and Save One Person: a 2027 partnership for dialysis patients",
+  "words": 196
+ },
+ "embecta": {
+  "company": "embecta",
+  "to": "media.relations@embecta.com",
+  "subject": "embecta and Save One Person: from diabetes care to a second chance at life",
+  "words": 200
+ },
+ "hsbc": {
+  "company": "HSBC Bank USA",
+  "to": "cassandra.osei@us.hsbc.com",
+  "subject": "HSBC in New York and Miami: a 2027 partnership with Save One Person",
+  "words": 199
+ },
+ "hasbro": {
+  "company": "Hasbro",
+  "to": "communications@hasbro.com",
+  "subject": "Hasbro and Save One Person: a 2027 presenting sponsorship built on joy",
+  "words": 199
+ },
+ "ufhealth": {
+  "company": "UF Health",
+  "to": "pwesner@ufl.edu",
+  "subject": "UF Health and Save One Person: more living kidney donors for Florida",
+  "words": 191
+ },
+ "medstar": {
+  "company": "MedStar Health",
+  "to": "ryan.m.miller2@medstar.net",
+  "subject": "MedStar Georgetown and Save One Person: a 2027 living-donor partnership",
+  "words": 195
+ }
+}

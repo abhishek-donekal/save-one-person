@@ -1,0 +1,95 @@
+{
+ "logo": "sha256:9ca2205bf5065d2affaf6c1d7c30136a65610c570bdcc3ca6d32f19dbc488879:/home/claude/save-one-person/ops/email/outreach-2026-12-21/logo-600.png",
+ "letters": [
+  {
+   "key": "01-fox5-atlanta",
+   "org": "FOX 5 Atlanta (Good Day Atlanta)",
+   "to": "gooddayatlanta@fox.com",
+   "subject": "A Georgia 7th grader needs a living kidney donor: a ready-to-air story for Good Day Atlanta",
+   "source": "https://fox5atlanta.com/about-us",
+   "html": "sha256:fcf0b64bd836d6edc318a0b83dfb13a9cd61f8864872a5fc337569ad866b0255:/home/claude/save-one-person/ops/email/outreach-2026-12-21/01-fox5-atlanta.html",
+   "text": "sha256:391e821006f2800ec77622905b11c0d52ae64a668813560f38c980af140c0e76:/home/claude/save-one-person/ops/email/outreach-2026-12-21/01-fox5-atlanta.txt"
+  },
+  {
+   "key": "02-ajc",
+   "org": "The Atlanta Journal-Constitution",
+   "to": "communitynews@ajc.com",
+   "subject": "Community news: 12-year-old Riyanshi Das of Georgia needs a living kidney donor",
+   "source": "https://ajc.com/online/frequently-asked-questions-about-the-ajc-newsroom/PqkW7i5cIj1j0hxKELXaWO",
+   "html": "sha256:8fa9bf4780f863c26bea6f1c43b19522892ccaae4d72fbafbb088a98ea555d8e:/home/claude/save-one-person/ops/email/outreach-2026-12-21/02-ajc.html",
+   "text": "sha256:24f2e43c1889e3d9dc17a08744e30d7e00772826605a1c9939c227a41a2c1acd:/home/claude/save-one-person/ops/email/outreach-2026-12-21/02-ajc.txt"
+  },
+  {
+   "key": "03-rough-draft-atlanta",
+   "org": "Rough Draft Atlanta",
+   "to": "editor@roughdraftatlanta.com",
+   "subject": "For your Atlanta newsletters: a Georgia girl who needs a living kidney donor",
+   "source": "https://roughdraftatlanta.com/contact/",
+   "html": "sha256:2732fbe24d8130825df1b0333f28de2e71a9ca046cfab20c87d771c0c7090c38:/home/claude/save-one-person/ops/email/outreach-2026-12-21/03-rough-draft-atlanta.html",
+   "text": "sha256:38e27c808b56080c80d8ca61383e521c3bdf31e09c0a01f2d13d1ef885aae19a:/home/claude/save-one-person/ops/email/outreach-2026-12-21/03-rough-draft-atlanta.txt"
+  },
+  {
+   "key": "04-india-currents",
+   "org": "India Currents",
+   "to": "editor@indiacurrents.com",
+   "subject": "For India Currents readers: 12-year-old Riyanshi Das needs a living kidney donor",
+   "source": "https://indiacurrents.com/contact/",
+   "html": "sha256:2e51905d310316ee231133e5a6ded47923f89f743c86a16d5dae98f32c83e2b4:/home/claude/save-one-person/ops/email/outreach-2026-12-21/04-india-currents.html",
+   "text": "sha256:49eed0461cfb2aadf33999c42c761d6e044432770fbe8bb826622cf190390e76:/home/claude/save-one-person/ops/email/outreach-2026-12-21/04-india-currents.txt"
+  },
+  {
+   "key": "05-khabar",
+   "org": "Khabar magazine (Atlanta)",
+   "to": "letters@khabar.com",
+   "subject": "For Khabar readers in Georgia: Riyanshi Das, 12, needs a living kidney donor",
+   "source": "https://khabar.com/contact/",
+   "html": "sha256:9ecd6cb1b6887305cb812754419b7ef4ac9a507bf22b944229541625011eeb0e:/home/claude/save-one-person/ops/email/outreach-2026-12-21/05-khabar.html",
+   "text": "sha256:3ace5c46933feeaf2e11372dda3c629e7fed6202f643ac53fc6a670a561d9b1e:/home/claude/save-one-person/ops/email/outreach-2026-12-21/05-khabar.txt"
+  },
+  {
+   "key": "06-tv-asia",
+   "org": "TV Asia",
+   "to": "info@tvasiausa.com",
+   "subject": "A story for TV Asia viewers: 12-year-old Riyanshi Das needs a living kidney donor",
+   "source": "https://tvasiausa.com/?p=3786",
+   "html": "sha256:4fb1d57d6311b5e7c90b35b569c9f1ade3ce0aded9a4da273b67efb268fe2fee:/home/claude/save-one-person/ops/email/outreach-2026-12-21/06-tv-asia.html",
+   "text": "sha256:7071d3875583baf7a94b8bf3d01665247f0eee75e47f222f7124b42725f048bf:/home/claude/save-one-person/ops/email/outreach-2026-12-21/06-tv-asia.txt"
+  },
+  {
+   "key": "07-indiaspora",
+   "org": "Indiaspora",
+   "to": "communityrelations@indiaspora.org",
+   "subject": "For the Indiaspora network: a 12-year-old in Georgia needs a living kidney donor",
+   "source": "https://indiaspora.org/contact/",
+   "html": "sha256:f7ff77f15dbcb270d301224522f7355146d28a45f2dbb7ffb7083147a5f6b787:/home/claude/save-one-person/ops/email/outreach-2026-12-21/07-indiaspora.html",
+   "text": "sha256:857adc74df6fd2db83245a2ebe05eaccd8b78701dffaa435842082072fa29fc4:/home/claude/save-one-person/ops/email/outreach-2026-12-21/07-indiaspora.txt"
+  },
+  {
+   "key": "08-sewa",
+   "org": "Sewa International USA",
+   "to": "info@sewausa.org",
+   "subject": "For Sewa volunteers: a way to help a 12-year-old find a living kidney donor",
+   "source": "https://sewausa.org/FAQs",
+   "html": "sha256:f509f4d1e796128dadc9bfa24aca8a0b62dcdd9b4b2e06e8d757a220ee68955b:/home/claude/save-one-person/ops/email/outreach-2026-12-21/08-sewa.html",
+   "text": "sha256:db3000a67f014a5d6b72f9938c4cd56d3595155ba277e54a406bca2f76551d83:/home/claude/save-one-person/ops/email/outreach-2026-12-21/08-sewa.txt"
+  },
+  {
+   "key": "09-aahoa",
+   "org": "AAHOA (Asian American Hotel Owners Association)",
+   "to": "pr@aahoa.com",
+   "subject": "From Atlanta to your members: a Georgia girl who needs a living kidney donor",
+   "source": "https://aahoa.com/about-aahoa/contact",
+   "html": "sha256:85e1429ed1aa6275a6ffce992d816837aee6889eb66932705d367c774e5db23d:/home/claude/save-one-person/ops/email/outreach-2026-12-21/09-aahoa.html",
+   "text": "sha256:82dc1f592e8d0e30fedc10e78b3145c86e589b8633341f6fe382db51d06fdb4f:/home/claude/save-one-person/ops/email/outreach-2026-12-21/09-aahoa.txt"
+  },
+  {
+   "key": "10-georgia-pta",
+   "org": "Georgia PTA",
+   "to": "office@georgiapta.org",
+   "subject": "For Georgia PTA families: a 7th grader in Georgia needs a living kidney donor",
+   "source": "https://georgiapta.org/about/contact-us",
+   "html": "sha256:8ccd022d0325a2a45fdf4bdaeca8f5be18cb722c3c632876683463ce4481af2e:/home/claude/save-one-person/ops/email/outreach-2026-12-21/10-georgia-pta.html",
+   "text": "sha256:f781638c1f6f305f66f875da4c6abea9cbccec19801908aa400e70816337a3e7:/home/claude/save-one-person/ops/email/outreach-2026-12-21/10-georgia-pta.txt"
+  }
+ ]
+}

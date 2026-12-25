@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Miracle Bites photos</title><meta name="robots" content="noindex"></head>
+<body style="font-family:Arial,sans-serif;text-align:center;padding:40px">
+<h1 style="font-size:40px">Miracle Bites with Lauren - photos</h1>
+<p style="font-size:24px">7 more free photos from Pexels (free to use). Click the button once.</p>
+<button id="b" style="font-size:48px;padding:40px 80px;background:#ec4899;color:#fff;border:0;border-radius:20px;cursor:pointer">DOWNLOAD PHOTOS</button>
+<p id="s" style="font-size:28px;margin-top:30px"></p>
+<script>
+const pick={sf_pot:8640150,sf_pot2:9031152,sf_cut:6330448,sf_cut2:6330446,sf_close:12960364,sf_tray:36529715,sf_tex:8268850};
+const enc=new TextEncoder();
+function hdr(name,size){const h=new Uint8Array(512);const w=(s,o,l)=>{const b=enc.encode(s);h.set(b.slice(0,l),o)};w(name,0,100);w('0000644\0',100,8);w('0000000\0',108,8);w('0000000\0',116,8);w(size.toString(8).padStart(11,'0')+'\0',124,12);w(Math.floor(Date.now()/1000).toString(8).padStart(11,'0')+'\0',136,12);w('        ',148,8);h[156]=48;w('ustar\0',257,6);w('00',263,2);let s=0;for(const b of h)s+=b;w(s.toString(8).padStart(6,'0')+'\0 ',148,8);return h;}
+let blob=null;const s=document.getElementById('s');
+(async()=>{s.textContent='Getting photos ready...';const parts=[];let n=0;for(const [k,id] of Object.entries(pick)){const r=await fetch(`https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1400`);const b=new Uint8Array(await r.arrayBuffer());parts.push(hdr(k+'_'+id+'.jpg',b.length),b,new Uint8Array((512-b.length%512)%512));n++;s.textContent='Getting photos ready... '+n+' of 7';}parts.push(new Uint8Array(1024));blob=new Blob(parts,{type:'application/octet-stream'});s.textContent='Ready! Click the pink button.';})();
+document.getElementById('b').onclick=()=>{if(!blob){s.textContent='Almost ready, wait a few seconds and click again.';return;}const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='miracle-bites-photos-2.tar';document.body.appendChild(a);a.click();s.textContent='Downloading! You can close this page.';};
+</script></body></html>
