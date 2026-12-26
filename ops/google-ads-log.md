@@ -621,3 +621,7 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Keywords (all 298 read, up from 289): none disapproved; QS 1-2 only [chia pudding recipe] (1/10) and [no sugar desserts] (2/10), already paused. Low search volume: "river guide kidney", [tax deductible medical charities], the 5 Give in Honor or Memory phrases, "transplant patient charity", "donate to help kidney patients", "charity to donate to before year end", [how to ask someone for a kidney], "give a kidney to a stranger" and the kidney phrases in the paused old groups.
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+
+## 2026-12-26 old deactivation-watch routine (~10:25 AM ET)
+- Gmail: no new Google Ads / Ad Grants mail in the last 2 days. No request from Google.
+- Account is ACTIVE (reactivated Dec 21); the morning/night checkup handles Google Ads. No changes made; browser not opened.
