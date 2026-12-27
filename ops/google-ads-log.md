@@ -681,3 +681,7 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - PAUSED ad groups with 0 clicks: Foods to Live Longer (17/0), Fruit Desserts (12/0), Healthy Cereal (8/0).
 - PAUSED weak ads: Heart Healthy Foods List (64/1 = 1.6%; group keeps main 4.99% ad + 7 Foods 4.88%), Healthy No-Bake Desserts (38/1 = 2.6%; group keeps No-Bake Dessert Recipes 6.12%).
 - Enabled now: Heart Healthy Foods 4.80%, Healthy Desserts 4.70%, Sugar-Free Desserts 6.74%, No-Bake 5.15%, Raw Vegan 16.7%, Gluten-Free Meals (new).
+
+## 2026-12-27 ~10:22 AM (old "reactivation watch" routine trig_01Vfn8K6kpbL6FjB5DJezB2n)
+- Gmail: no new Google Ads / Ad Grants emails in the last 3 days.
+- This routine's prompt is out of date (written for the Nov 17 deactivation). The grant has been ACTIVE since Dec 15 and the morning/night checkup task (trig_01B5URwTcKKrJe7EdzgtcMef) is the only one allowed to change Google Ads; it last worked ~10:15 AM ET today. So this run made NO changes and did not open the account. Suggested to Lauren that this old routine be turned off.
