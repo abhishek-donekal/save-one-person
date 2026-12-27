@@ -653,3 +653,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Change history: nothing new since this morning's run (latest change Dec 26 3:31 AM MT, already logged).
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+
+## 2026-12-26 ~10:40 PM ET (Lauren in chat: "We still have 5 days. Make them count.")
+- PAUSED ad group **Gut Health** (Health Tips): 262 impr / 7 clicks = 2.67%, the only enabled group over 100 impr under 4%. Lauren's earlier "give these a week" superseded by tonight's ask.
+- Projection given to Lauren: if every day to Dec 31 matches Dec 26 (~154 impr / 12 clicks), December ends ~4,107 impr / 185 clicks = ~4.5% CTR (still under 5%), ~$1,230 of grant used.
+- Not done (small effect, ads list virtualized): pausing weak single ads under 100 impr (Heart Healthy Foods List, Sugar-Free Desserts, Healthy No-Bake Desserts) - next checkup to review.
