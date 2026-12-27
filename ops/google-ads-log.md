@@ -673,3 +673,11 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Change history: nothing new since last night's logged changes (latest Dec 26 7:44 PM MT, the 2 Sugar-Free ads).
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+
+## 2026-12-27 ~10:15 AM ET (Lauren: "build it and put it up and take down the ones with a low click rate ... get over 5%")
+- Overnight Dec 26 10:40 PM -> Dec 27 10 AM: +58 impr / +7 clicks (12% CTR). Month now 3,395 / 132 = 3.89% (was 3.79%).
+- NEW PAGE live: https://saveoneperson.org/health/easy-gluten-free-meals (added to src/lib/healthTopics.ts in Lauren's fork save1person1-cell via GitHub web editor; the live site deploys from the fork, NOT this repo). Keyword Planner (US): easy gluten free meals 4,400/mo, gluten free dairy free snacks 4,400, gluten free treats 3,600, list of gluten free foods and snacks 2,400, naturally gluten free foods 1,300, gluten free healthy foods 70. Brand/product terms (crackers 40,500 etc.) skipped.
+- NEW AD GROUP "Gluten-Free Meals" (Health Tips): 11 phrase/exact keywords (easy gluten free meals, naturally gluten free foods, list of gluten free foods, gluten free foods list, gluten free healthy foods, gluten free meal ideas, gluten free dairy free snacks, easy gluten free recipes, foods that are gluten free); 1 RSA, 15 headlines / 4 descriptions, path health/gluten-free.
+- PAUSED ad groups with 0 clicks: Foods to Live Longer (17/0), Fruit Desserts (12/0), Healthy Cereal (8/0).
+- PAUSED weak ads: Heart Healthy Foods List (64/1 = 1.6%; group keeps main 4.99% ad + 7 Foods 4.88%), Healthy No-Bake Desserts (38/1 = 2.6%; group keeps No-Bake Dessert Recipes 6.12%).
+- Enabled now: Heart Healthy Foods 4.80%, Healthy Desserts 4.70%, Sugar-Free Desserts 6.74%, No-Bake 5.15%, Raw Vegan 16.7%, Gluten-Free Meals (new).
