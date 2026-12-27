@@ -487,7 +487,7 @@ Share this story, post it on social media, and send it to friends, colleagues an
 🩵 ONE DONOR COULD CHANGE THE COURSE OF HIS LIFE.
 
 #KidneyForJustin #HelpJustin #LivingKidneyDonor #DonateLife`,
-    image_url: "https://saveoneperson.org/wp-content/uploads/2026/09/justin.jpeg" as string | null,
+    image_url: "/images/urgent/justin-lepri.jpg" as string | null,
     contact_phone: "352-273-8821",
     contact_email: "neph@medicine.ufl.edu",
     social_other: "https://redcap.ctsi.ufl.edu/redcap/surveys/?s=XNCTAY4CHJDHM44",
