@@ -1,0 +1,95 @@
+{
+ "logo": "sha256:9ca2205bf5065d2affaf6c1d7c30136a65610c570bdcc3ca6d32f19dbc488879:/home/claude/save-one-person/ops/email/outreach-2026-12-28/logo-600.png",
+ "letters": [
+  {
+   "key": "01-wpxi",
+   "org": "WPXI Channel 11 (Pittsburgh)",
+   "to": "desk@wpxi.com",
+   "subject": "A ready-to-share story for 11 Cares viewers: a 3-year-old who needs a living kidney donor",
+   "source": "https://www.wpxi.com/contact-us/",
+   "html": "sha256:faee10f9d996e2746ccd4d1460a17a1364546d500001e26c4f582b4059705ced:/home/claude/save-one-person/ops/email/outreach-2026-12-28/01-wpxi.html",
+   "text": "sha256:f3e8a8968ac7e88f769677d8e87494d6bd39e63b98e9fa847c577f909b10e97b:/home/claude/save-one-person/ops/email/outreach-2026-12-28/01-wpxi.txt"
+  },
+  {
+   "key": "02-wbrc",
+   "org": "WBRC 6 News (Birmingham)",
+   "to": "newstip@wbrc.com",
+   "subject": "For Connecting Causes: living kidney donation, told through one 3-year-old",
+   "source": "https://www.wbrc.com/2018/08/30/contact-wbrc-fox-news/",
+   "html": "sha256:45007de65a14563f7b946917b301a320d8664f0f960c4434e46b7ea6be36bbac:/home/claude/save-one-person/ops/email/outreach-2026-12-28/02-wbrc.html",
+   "text": "sha256:999e3d4b131fc97f0f1f29005df7954941dd81d8a5c40ce16250dd558174f98d:/home/claude/save-one-person/ops/email/outreach-2026-12-28/02-wbrc.txt"
+  },
+  {
+   "key": "03-koaa",
+   "org": "KOAA News5 (Colorado Springs / Pueblo)",
+   "to": "News@koaa.com",
+   "subject": "For Positively Colorado: a 3-year-old, a living kidney donor, and how viewers can help",
+   "source": "https://www.koaa.com/about/contact-us",
+   "html": "sha256:dbdf994be4d5a53954dfdebd7c8b7e3f30764a90d30ce0e40e938bcea801aebe:/home/claude/save-one-person/ops/email/outreach-2026-12-28/03-koaa.html",
+   "text": "sha256:3a81682a25f6042c11dabfc0d6f7d37cacdf1fc3ff106518ff89463e7e1f30bf:/home/claude/save-one-person/ops/email/outreach-2026-12-28/03-koaa.txt"
+  },
+  {
+   "key": "04-wkbw",
+   "org": "WKBW 7 News (Buffalo)",
+   "to": "news@wkbw.com",
+   "subject": "A Buffalo Strong kind of story: a 3-year-old who needs a living kidney donor",
+   "source": "https://support.wkbw.com/support/solutions/articles/5000845066-have-a-news-tip-or-story-suggestion-",
+   "html": "sha256:4144007b1c99336b900f20f42e5056cd975a20bf402b5c67f360c700c6b6911f:/home/claude/save-one-person/ops/email/outreach-2026-12-28/04-wkbw.html",
+   "text": "sha256:32e53a95dcc8cdaa3f96278591c9a0b737344545211d657a7f6b15b8272a2031:/home/claude/save-one-person/ops/email/outreach-2026-12-28/04-wkbw.txt"
+  },
+  {
+   "key": "05-wrtv",
+   "org": "WRTV 6 (Indianapolis)",
+   "to": "news@wrtv.com",
+   "subject": "A good-news story waiting to happen for Good Morning Indiana: a 3-year-old needs a living kidney donor",
+   "source": "https://support.wrtv.com/support/solutions/articles/5000845052-have-a-news-tip-or-story-suggestion-",
+   "html": "sha256:34b2b5e09c24e274b822fede30605ffeb3d048d36e7f549570589f5691f4c64d:/home/claude/save-one-person/ops/email/outreach-2026-12-28/05-wrtv.html",
+   "text": "sha256:4d4daec9f90939f79757f74b6f226cc681e3ab6f4ee34f10076062493449adec:/home/claude/save-one-person/ops/email/outreach-2026-12-28/05-wrtv.txt"
+  },
+  {
+   "key": "06-aft",
+   "org": "American Federation of Teachers (AFT)",
+   "to": "aftpress@aft.org",
+   "subject": "For AFT members: a 3-year-old who needs a living kidney donor, and an easy way to help",
+   "source": "https://www.aft.org/press?page=8",
+   "html": "sha256:fbddc803cf8ac646c94cacb9033515a776ffc70111333072ec638d8300511292:/home/claude/save-one-person/ops/email/outreach-2026-12-28/06-aft.html",
+   "text": "sha256:6dd25adc1b6447447985635f6864f884266bcfdac4c88f861d94d282bb380454:/home/claude/save-one-person/ops/email/outreach-2026-12-28/06-aft.txt"
+  },
+  {
+   "key": "07-ibew",
+   "org": "IBEW (International Brotherhood of Electrical Workers)",
+   "to": "media@ibew.org",
+   "subject": "For The Electrical Worker: a 3-year-old who needs a living kidney donor",
+   "source": "https://ibew.org/Media",
+   "html": "sha256:cc0f817a3eacb995714582f91828a8b022d0ce0ea5ccb4a8f89a1d93cc32e769:/home/claude/save-one-person/ops/email/outreach-2026-12-28/07-ibew.html",
+   "text": "sha256:15a8eb8f3ec8d23db4d1afdc410684087ebb79dc9336b4ad8bf7d5e459f6df40:/home/claude/save-one-person/ops/email/outreach-2026-12-28/07-ibew.txt"
+  },
+  {
+   "key": "08-thrivent",
+   "org": "Thrivent",
+   "to": "mediarelations@thrivent.com",
+   "subject": "For Thrivent members: a way to put faith into action for a 3-year-old who needs a kidney",
+   "source": "https://newsroom.thrivent.com/",
+   "html": "sha256:ac3e4e643420ded3da4f1ee968c29da46cc297982df3a6da534c79d5ba4fa485:/home/claude/save-one-person/ops/email/outreach-2026-12-28/08-thrivent.html",
+   "text": "sha256:fdb39e25a917755697b048c269204560c13dc2695768c60b9d481c5fc0c55550:/home/claude/save-one-person/ops/email/outreach-2026-12-28/08-thrivent.txt"
+  },
+  {
+   "key": "09-modern-woodmen",
+   "org": "Modern Woodmen of America",
+   "to": "Communications@modern-woodmen.org",
+   "subject": "For Modern Woodmen members: a 3-year-old who needs a living kidney donor",
+   "source": "https://www.modern-woodmen.org/about-us/news-and-media/",
+   "html": "sha256:85009702afe6c70bad95c2b94bf861dfed462fee41eca9f577c03d1cab969cf6:/home/claude/save-one-person/ops/email/outreach-2026-12-28/09-modern-woodmen.html",
+   "text": "sha256:f6a88202f842ae69267237d5776a42e528f359e2e971ec119c37f081d0d0b21d:/home/claude/save-one-person/ops/email/outreach-2026-12-28/09-modern-woodmen.txt"
+  },
+  {
+   "key": "10-ucc",
+   "org": "United Church of Christ (UCC News)",
+   "to": "newsteam@ucc.org",
+   "subject": "For UCC congregations: a 3-year-old who needs a living kidney donor",
+   "source": "https://www.ucc.org/press-center/",
+   "html": "sha256:51b2d55c9fe735100b4e076a40cb5329b36d0734611faa878f6a048ccf46ccfc:/home/claude/save-one-person/ops/email/outreach-2026-12-28/10-ucc.html",
+   "text": "sha256:24d0677a8645251ca39edc42cf95f53a2fefdcc81de964d322f086041c9bb064:/home/claude/save-one-person/ops/email/outreach-2026-12-28/10-ucc.txt"
+  }
+ ]
+}

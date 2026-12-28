@@ -772,3 +772,21 @@ Replies since last run: Emulate (PRCommunications@emulatebio.com) BOUNCED Dec 22
 Skipped, already contacted (Gmail Sent): KCTV5 (newsdesk@kctv5.com, Nov 12), WECT (newsroom@wect.com, Nov 8).
 Checked, no usable email: KOLD Tucson (public file only), KEVN/KOTA Rapid City (hidden), KAKE Wichita (hidden), KOSU + WFYI (forms only), Keys Weekly (phone only).
 Replies since last run: Dade County FCU (marketing@dcfcu.org, Dec 23): sponsorship request "under review" (suggested a short thank-you for Lauren's OK). Chris Klug Foundation: holiday auto-reply. PodcastDX: Lauren already answered herself (sent photo). premierguidemiami.com BLOCKED (another task's letter).
+
+## 2026-12-28 (Mon) — Share the Save One Alert (ask: share William Fritts's living-donor story, age 3, with their audience/members; ready-to-copy blurb + recent-issue link + sign-up; no money ask)
+10 Gmail DRAFTS saved ~05:35 ET with heart logo inline (cid:att0, ops/email/outreach-2026-12-28/logo-600.png), "What X gains", press footer. Nothing sent: waiting for Lauren's OK. Every address read on the org's own page; all logs + Gmail (anywhere) checked, none contacted before. Letter files: ops/email/outreach-2026-12-28/.
+| Date | Theme | Org | Contact | Email/form | Source URL | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-28 | Share Alert | WPXI Channel 11 (Pittsburgh) | newsroom / communications | desk@wpxi.com | https://www.wpxi.com/contact-us/ | draft r-6265788638232434998 |
+| 2026-12-28 | Share Alert | WBRC 6 News (Birmingham) | newsroom / communications | newstip@wbrc.com | https://www.wbrc.com/2018/08/30/contact-wbrc-fox-news/ | draft r-3955555442331431625 |
+| 2026-12-28 | Share Alert | KOAA News5 (Colorado Springs / Pueblo) | newsroom / communications | News@koaa.com | https://www.koaa.com/about/contact-us | draft r-8866684110179703449 |
+| 2026-12-28 | Share Alert | WKBW 7 News (Buffalo) | newsroom / communications | news@wkbw.com | https://support.wkbw.com/support/solutions/articles/5000845066-have-a-news-tip-or-story-suggestion- | draft r-8237205856306792806 |
+| 2026-12-28 | Share Alert | WRTV 6 (Indianapolis) | newsroom / communications | news@wrtv.com | https://support.wrtv.com/support/solutions/articles/5000845052-have-a-news-tip-or-story-suggestion- | draft r-480952068400385494 |
+| 2026-12-28 | Share Alert | American Federation of Teachers (AFT) | newsroom / communications | aftpress@aft.org | https://www.aft.org/press?page=8 | draft r2476417824386727875 |
+| 2026-12-28 | Share Alert | IBEW (International Brotherhood of Electrical Workers) | newsroom / communications | media@ibew.org | https://ibew.org/Media | draft r-9024327407992415821 |
+| 2026-12-28 | Share Alert | Thrivent | newsroom / communications | mediarelations@thrivent.com | https://newsroom.thrivent.com/ | draft r1217849848009742999 |
+| 2026-12-28 | Share Alert | Modern Woodmen of America | newsroom / communications | Communications@modern-woodmen.org | https://www.modern-woodmen.org/about-us/news-and-media/ | draft r4024332106457922848 |
+| 2026-12-28 | Share Alert | United Church of Christ (UCC News) | newsroom / communications | newsteam@ucc.org | https://www.ucc.org/press-center/ | draft r5451838304840165663 |
+Skipped, already contacted (Gmail Sent): WFSB Hartford (newsdesk3@wfsb.com, sent Dec 28 01:23 UTC by another task, not logged here), WIS Columbia SC (CountonWIS@wistv.com, Nov 2). Spare candidates (checked, not used): CWA (comms@cwa-union.org, https://cwa-union.org/news-events/press-releases?page=116).
+No usable email: Teamsters, Shriners, AFSCME, Banner Health, Geisinger, NEA/DAV/Baptist Press (email hidden), WTHR, WLBT, WKYT, Fox Carolina (forms only).
+Replies since last run: Everyday Warriors (Trudie, Dec 28): calendar full for 2027, asks to keep Lauren's email (suggested yes-please reply for OK). The Divine In Our Time: interview set Tue Jan 5, 11 AM ET on Zoom (audio shared); Brittany sends link a few days before. HSBC (Cassandra Osei): out-of-office. Bounces Dec 27 (another task's letters): mathias@portal.bio, jdill@ginkgobioworks.com (do not use). Zhong-Lin Lu: 10 potential donors registered with NKR; no reply needed.
