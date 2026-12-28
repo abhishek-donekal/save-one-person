@@ -698,3 +698,12 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Change history: nothing new since this morning (latest Dec 27 7:05 AM MT, Gluten-Free Meals group, already logged).
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+
+## 2026-12-27 ~9:30 PM ET (Lauren in chat: "Yes, definitely" to adding 2nd ads + simpler reports)
+- ADDED a 2nd RSA (15 headlines / 4 descriptions each) to fix the 2-ads gaps. Google: "no policy issues" on all 4.
+  - No-Bake Desserts -> /health/no-bake-desserts (path health/no-bake): "Easy No-Bake Desserts / No Oven Needed / No-Bake Pie Crust in Minutes..."
+  - Gluten-Free Meals -> /health/easy-gluten-free-meals (path health/gluten-free): "Easy Gluten-Free Meals / Gluten-Free Foods List / Naturally Gluten-Free Foods..." (Google's AI prefill, which included a patient-name headline, was fully replaced.)
+  - Raw Vegan Recipes -> /health/raw-vegan-recipes (path health/raw-recipes): "Easy Raw Vegan Recipes / Zucchini Pasta in Minutes / Oil-Free Salad Dressing..."
+  - Become a Living Donor -> https://www.saveoneperson.org/become-a-donor (path living-donor/sign-up; the group's other ad goes to the myths-facts page): "How to Become a Living Donor / Sign-Up Is Free / Signing Up Never Commits You..." No "kidney" wording; claims match the sign-up page (free, not a promise, stop any time, 18+).
+- Every enabled ad group now has at least 2 enabled ads.
+- Scheduled checkup task prompt updated: reports now plain language with a "What you need to do" list at the top.
