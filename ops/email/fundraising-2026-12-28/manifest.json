@@ -1,0 +1,75 @@
+{
+ "logo": "sha256:9ca2205bf5065d2affaf6c1d7c30136a65610c570bdcc3ca6d32f19dbc488879:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/logo-600.png",
+ "letters": [
+  {
+   "key": "01-minimed",
+   "org": "MiniMed",
+   "to": "rs.diabetesgrantsanddonations@medtronic.com",
+   "subject": "Public education grant inquiry: from diabetes to kidney failure, and how a living kidney donor helps",
+   "source": "https://www.professional.minimed.com/en-us/home/grants-donations (application is a Microsoft Form linked there)",
+   "ask": "$15,000 public-education grant",
+   "html": "sha256:3aa933a277015119751de87902415b1235a62d653a1249a73e9fb3710b79b5d9:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/01-minimed.html",
+   "text": "sha256:1208bf842e4196cfdc98445e5b6f36dc8ddf1a98f84050bc4e33d560188dbd8a:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/01-minimed.txt"
+  },
+  {
+   "key": "02-biogen",
+   "org": "Biogen",
+   "to": "grantsandgiving@biogen.com",
+   "subject": "Patient Education grant (nephrology): helping kidney patients understand living donation",
+   "source": "https://grantsandgiving.biogen.com/en/us/grants.html (portal https://biogengrantsandgiving.biogen.com/; next Patient Education window Jan 1-31, 2027)",
+   "ask": "$25,000 Patient Education grant (Jan 2027 window)",
+   "html": "sha256:0526b57a1853aba955cd01e4c7957e3e14dea27452e7adbe4e3315e007dec5a8:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/02-biogen.html",
+   "text": "sha256:1b1ffaae4058fec3c884c601ad507c5ad578491726957805e068c3c4ea1e4e51:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/02-biogen.txt"
+  },
+  {
+   "key": "03-xeris",
+   "org": "Xeris Biopharma",
+   "to": "xerisgrants@xerispharma.com",
+   "subject": "Independent patient education grant inquiry: diabetes, kidney health and living donation",
+   "source": "https://www.xerispharma.com/about-us/medical-affairs",
+   "ask": "$10,000 independent education grant",
+   "html": "sha256:0a618c957ba33d426d25e5528ecb308e2bc40f15ccdb2eda8bc4456db9f20c7b:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/03-xeris.html",
+   "text": "sha256:51f76974bbf9d2710f4e4fe767b4eb5fc875139c60e70b00a1de29bd965f4b35:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/03-xeris.txt"
+  },
+  {
+   "key": "04-security-first",
+   "org": "Security First Insurance",
+   "to": "SFCares@SecurityFirstFlorida.com",
+   "subject": "Sharing a cause: Florida families searching for a living kidney donor",
+   "source": "https://securityfirstflorida.com/about/community-involvement ('Share a Cause' button)",
+   "ask": "$10,000 sponsorship",
+   "html": "sha256:1a0d47c4108ba31eb77ba9f84041b057700f0ac8b73300ccd99746339ce8dd7e:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/04-security-first.html",
+   "text": "sha256:fd3ca6c65f53416bd4e29a8c33b2a7307be5202ca9c164538c5ffbc1da967091:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/04-security-first.txt"
+  },
+  {
+   "key": "05-vystar",
+   "org": "VyStar Credit Union",
+   "to": "sponsorship@vystarcu.org",
+   "subject": "2027 sponsorship question: living kidney donor awareness for North and Central Florida",
+   "source": "https://vystarcu.org/who-we-are/our-community/sponsorships (applications via cybergrants.com/vystar)",
+   "ask": "$10,000 2027 sponsorship",
+   "html": "sha256:e088280cded30052fb6a4df4bfdcdadd0b20b100b479fee7e1f6cb8fc9bdccc6:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/05-vystar.html",
+   "text": "sha256:23757ca6b600b789453c96acec026eb4ece1610bd41b817c07c0f27e4acaa462:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/05-vystar.txt"
+  },
+  {
+   "key": "06-cf-tampa-bay",
+   "org": "Community Foundation Tampa Bay",
+   "to": "info@cftampabay.org",
+   "subject": "Annual Competitive Grants question: a Tampa Bay living kidney donor awareness project",
+   "source": "https://www.cftampabay.org/annual-competitive-grants (portal grantinterface.com, urlkey=cftampabay; due Jan 8, 2027)",
+   "ask": "$25,000 Annual Competitive Grant (due Jan 8)",
+   "html": "sha256:1d6ba0f51043b5c7eab41e044f4bdf14e2686aabed63b52cc5528a01a21fb0b4:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/06-cf-tampa-bay.html",
+   "text": "sha256:7f326160003276ad732d4bf4ca35a9224a7a94d3f74f81994fca4a68ae91eb46:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/06-cf-tampa-bay.txt"
+  },
+  {
+   "key": "07-cf-sarasota",
+   "org": "Community Foundation of Sarasota County",
+   "to": "info@cfsarasota.org",
+   "subject": "Grants over $10,000: removing a barrier to care for Sarasota and Manatee kidney patients",
+   "source": "https://www.cfsarasota.org/Grants-Over-10-000 (portal cfsarasotagrants.communityforce.com; rolling reviews Feb 1, Apr 1, Sep 1, Nov 1)",
+   "ask": "$25,000 grant (Feb 1 review)",
+   "html": "sha256:68f145d595969a2ee9974ebbb52a87ce2b9c4c0510fc63dfcad2fdc987bccae8:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/07-cf-sarasota.html",
+   "text": "sha256:37e59a3fa2504d42a2349d0582a8e6d58bd6f77783949e43363ed5f80d4ddc29:/home/claude/save-one-person/ops/email/fundraising-2026-12-28/07-cf-sarasota.txt"
+  }
+ ]
+}
