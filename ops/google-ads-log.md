@@ -720,3 +720,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Change history: nothing new since last night's logged changes (latest Dec 27 7:04 PM MT).
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+
+## 2026-12-28 ~10:25 AM ET (reactivation-watch scheduled run)
+- Gmail: no new Google Ads / Ad Grants emails in the last 3 days (only our own Dec 27 night-check email to Lauren).
+- Account 684-224-8625 overview: no deactivation banner (account active; only the generic "Improve account security" banner, not acted on). Dec 1-28: 155 clicks / 3.99K impr (~3.9% CTR), $1.2K.
+- Full audit was already done by the morning checkup ~40 min earlier; no changes made this run. Note: this watch task's prompt is outdated (account was reactivated long ago) - Lauren may want to retire it.
