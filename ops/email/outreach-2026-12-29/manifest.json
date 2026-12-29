@@ -1,0 +1,95 @@
+{
+ "logo": "sha256:9ca2205bf5065d2affaf6c1d7c30136a65610c570bdcc3ca6d32f19dbc488879:/home/claude/save-one-person/ops/email/outreach-2026-12-29/logo-600.png",
+ "letters": [
+  {
+   "key": "01-xilloc",
+   "org": "Xilloc Medical",
+   "to": "info@xilloc.com",
+   "subject": "Xilloc + Save One Person: patient-specific 3D implants and the future of organ health",
+   "source": "https://www.xilloc.com/about-us/",
+   "html": "sha256:e6e01e65963ba8bd44f4e527f4225901f26cb73020224e7bc0265253edbde817:/home/claude/save-one-person/ops/email/outreach-2026-12-29/01-xilloc.html",
+   "text": "sha256:6ad8f1b474fccc4f022d5fdf7f453674aa8ddc549ea1871ef3f2e0fa0d3a0ab8:/home/claude/save-one-person/ops/email/outreach-2026-12-29/01-xilloc.txt"
+  },
+  {
+   "key": "02-mighty-oak",
+   "org": "Mighty Oak Medical",
+   "to": "info@mightyoakmedical.com",
+   "subject": "Mighty Oak Medical + Save One Person: 3D-printed FIREFLY guides and the future of organ health",
+   "source": "https://mightyoakmedical.com/firefly",
+   "html": "sha256:f40d6cffa3d098832a2169e3acf725214cc7b5493c6ab12bcd8e2b9bb686bf3c:/home/claude/save-one-person/ops/email/outreach-2026-12-29/02-mighty-oak.html",
+   "text": "sha256:84af4e006272fc6bbcec3a43c454a15c43022758dabf537e1828dbb032fee47e:/home/claude/save-one-person/ops/email/outreach-2026-12-29/02-mighty-oak.txt"
+  },
+  {
+   "key": "03-medacta",
+   "org": "Medacta",
+   "to": "info@medacta.ch",
+   "subject": "Medacta + Save One Person: a 2027 partnership on the future of organ health",
+   "source": "https://www.webdisclosure.com/press-release/medacta-group-sa-acquires-parcus-medical-to-accelerate-expansion-in-sportsmed-EYPg3IvDWGg",
+   "html": "sha256:2cf3fb7c5d69e34676001292b823cf8158551fb09c0b9d048f30d468e6d4be18:/home/claude/save-one-person/ops/email/outreach-2026-12-29/03-medacta.html",
+   "text": "sha256:020f42bc6ba0c563f19db0d85fc333f39cc6428dc69cab97bcb4132bf5be8770:/home/claude/save-one-person/ops/email/outreach-2026-12-29/03-medacta.txt"
+  },
+  {
+   "key": "04-spineart",
+   "org": "Spineart",
+   "to": "press@spineart.com",
+   "subject": "Spineart + Save One Person: Ti-LIFE 3D printing and the future of organ health",
+   "source": "https://prnewswire.com/news-releases/spineart-announces-full-market-launch-of-scarlet-ac-ti-secured-anterior-cervical-cage-in-the-us-302473824.html",
+   "html": "sha256:080013e20b4eaca2b3f0eaaddcf1c5fb010ed54a2b80e1dadf64fc2e67cde668:/home/claude/save-one-person/ops/email/outreach-2026-12-29/04-spineart.html",
+   "text": "sha256:205ac90803443f108a02b91cb0d101a5bb233adb80eedb6ccdb2b25fdfadf9b9:/home/claude/save-one-person/ops/email/outreach-2026-12-29/04-spineart.txt"
+  },
+  {
+   "key": "05-exactech",
+   "org": "Exactech",
+   "to": "media@exac.com",
+   "subject": "Exactech + Save One Person: a 2027 partnership on the future of organ health",
+   "source": "https://www.exac.com/news",
+   "html": "sha256:7e1009a7d0a74dba12c8b29c0be1f4f3b1088b5119dda237d4535c6c8aa9c13b:/home/claude/save-one-person/ops/email/outreach-2026-12-29/05-exactech.html",
+   "text": "sha256:0711167f204eefa10e912db93e681ac074e11fdd3e95072d9b7c93a8078384fc:/home/claude/save-one-person/ops/email/outreach-2026-12-29/05-exactech.txt"
+  },
+  {
+   "key": "06-solventum",
+   "org": "Solventum",
+   "to": "news@solventum.com",
+   "subject": "Solventum + Save One Person: a 2027 partnership on the future of organ health",
+   "source": "https://news.solventum.com/2025-10-21-Solventum-Appoints-Heather-Knight-as-Chief-Commercial-Officer",
+   "html": "sha256:dd7ebafd13f92b66f5baa8890654d7ceb4207be86e72dbf54e5dd7517ac0e690:/home/claude/save-one-person/ops/email/outreach-2026-12-29/06-solventum.html",
+   "text": "sha256:f2408a73cf755b6c36a41704a8b23100f11350fb33b1944cd99da257f69333b1:/home/claude/save-one-person/ops/email/outreach-2026-12-29/06-solventum.txt"
+  },
+  {
+   "key": "07-straumann",
+   "org": "Straumann Group",
+   "to": "corporate.communication@straumann.com",
+   "subject": "Straumann + Save One Person: a 2027 partnership on the future of organ health",
+   "source": "https://www.straumann.com/content/dam/data/media-release/en/2025/3d40e073-d5ab-441f-b468-17feb328b077/20251029_StraumannGroup_Media_Release_Ortho_Transformation_Partnerships_EN.pdf",
+   "html": "sha256:96f8e45dbc912a6226fd6e7a5e94496e70b8e9acbae1ad8faccc5cdf75bc3c16:/home/claude/save-one-person/ops/email/outreach-2026-12-29/07-straumann.html",
+   "text": "sha256:688e6b2d8fed10a26ef686717611a6a021f3316ff9965e8751695b4b70a4a9ab:/home/claude/save-one-person/ops/email/outreach-2026-12-29/07-straumann.txt"
+  },
+  {
+   "key": "08-trumpf",
+   "org": "TRUMPF",
+   "to": "gabriel.pankow@trumpf.com",
+   "subject": "TRUMPF + Save One Person: a 2027 partnership on the future of organ health",
+   "source": "https://trumpf.com/en_US/landing-pages/global/ids-international-dental-show",
+   "html": "sha256:e99357db48e809d17b136b59ba0dc13454a07b7d67ca7e0a435dd850f6b93adc:/home/claude/save-one-person/ops/email/outreach-2026-12-29/08-trumpf.html",
+   "text": "sha256:c0be24c5d29daa98159ba18047c8befbfd41b62a085a3a1249ec49be78de4562:/home/claude/save-one-person/ops/email/outreach-2026-12-29/08-trumpf.txt"
+  },
+  {
+   "key": "09-colibrium",
+   "org": "Colibrium Additive (GE Aerospace)",
+   "to": "sebastian.tacke@ge.com",
+   "subject": "Colibrium Additive + Save One Person: a 2027 partnership on the future of organ health",
+   "source": "https://www.geaerospace.com/news/press-releases/colibrium-additive-awarded-naval-air-systems-command-contract-advance-metal-additive",
+   "html": "sha256:2c870ff3217a77679b5f3b652bbb2d2598549baab7b2455c7367446050086456:/home/claude/save-one-person/ops/email/outreach-2026-12-29/09-colibrium.html",
+   "text": "sha256:e94e892ff6d2c22111636dd3c912c99c62726e693dea173bfebe3ca15b807b38:/home/claude/save-one-person/ops/email/outreach-2026-12-29/09-colibrium.txt"
+  },
+  {
+   "key": "10-jnj-medtech",
+   "org": "Johnson & Johnson MedTech (DePuy Synthes)",
+   "to": "ldiazmac@its.jnj.com",
+   "subject": "J&J MedTech + Save One Person: a 2027 partnership on the future of organ health",
+   "source": "https://www.jnj.com/media-center/press-releases/depuy-synthes-showcases-next-generation-trauma-innovations-at-ota-2026",
+   "html": "sha256:2d32e5a95eacee3cbfd7c27f9d4244f0e2089d9f3af31ae16116b5c5848de248:/home/claude/save-one-person/ops/email/outreach-2026-12-29/10-jnj-medtech.html",
+   "text": "sha256:1e78525150e1e0f6c1bc12c7b5902cbc29dcdb44c66151073dc1eaa66f45423c:/home/claude/save-one-person/ops/email/outreach-2026-12-29/10-jnj-medtech.txt"
+  }
+ ]
+}
