@@ -738,3 +738,22 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Change history: nothing new besides tonight's pause (latest before it: Dec 27 7:04 PM MT).
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+
+## 2026-12-29 morning checkup (scheduled run, ~7:45 AM MT / 9:45 AM ET)
+- **No changes made in Google Ads.** (Keywords table set to show 500 rows; display only.)
+- Budget: $329/day total (Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79; Brand paused). OK.
+- Dec 1-29: 4,946 impressions, 201 clicks, **account CTR 4.06% (rule is 5%)**, 0 conversions, $1,483.16 of grant credit. Since last night: +193 impr / +6 clicks (~3.1%, slow overnight). December will end under 5% (would need ~110 more clicks in 2 days); January must reach 5%.
+- **NEW (not made by this checkup, not logged before):** change history shows a **Bulk upload by save1person1@gmail.com at 5:34 AM MT today** that created 4 ad groups in Health Tips, each with 1 RSA and exact/phrase keywords:
+  - Healthy Snacks (Eligible): [healthy snack recipes], [easy healthy snacks], [healthy snacks to make], [flax crackers recipe]; ad "Easy Healthy Snacks to Make / Crunchy Snacks, No Chips / Make Your Own Flax Crackers".
+  - Healthy Dessert Recipes (Eligible): "healthy dessert recipes" (phrase) - **same keyword that ran in the Healthy Desserts group paused last night at 3.92%** - watch closely.
+  - High Fiber Foods (Pending - ad under review): [foods high in fiber], [high fiber foods list], [easy high fiber foods].
+  - Healthy Skin Foods (Pending - ad under review): [best foods for skin], [foods for healthy skin], [foods good for skin], [collagen rich foods].
+  - No banned words found in these ads/keywords. **2-ads gap: all 4 new groups have only 1 enabled ad.** Not fixed here (unknown who/what made them; may still be in progress) - flagged to Lauren.
+- Per ad group (impr / clicks / CTR): Heart Healthy Foods 1,885 / 93 / 4.93%; Daily Water (paused) 688 / 18 / 2.62%; Healthy Desserts (paused) 537 / 21 / 3.91%; Gluten-Free Meals 500 / 24 / 4.80%; Sugar-Free Desserts 299 / 17 / 5.69%; Gut Health (paused) 262 / 7 / 2.67%; No-Bake Desserts 225 / 10 / 4.44%; Healthy Smoothie Recipes (paused) 209 / 6 / 2.87%; Reduce Inflammation (paused) 117 / 0; Reduce Stress (paused) 58 / 1; Live Longer Naturally (paused) 56 / 0; Free Healthy Recipes 41 / 1 / 2.44%; Foods to Live Longer (paused) 17 / 0; Raw Vegan Recipes 15 / 2 / 13.3%; Fruit Desserts (paused) 12 / 0; Healthy Cereal (paused) 8 / 0; How to Donate a Kidney (paused) 8 / 0; Donate a Kidney to a Stranger (paused) 4 / 0; Become a Living Donor 2 / 0; Healthy Ice Cream 1 / 0; all others 0 (incl. the 4 new groups).
+- Fast rule: no enabled ad group or ad over ~100 impr is under 4%. Enabled ads over 100: Heart Healthy Foods 1,572 / 80 (5.09%), 7 Foods for a Healthy Heart 249 / 12 (4.82%), Easy Gluten-Free Meals (Naturally GF) 286 / 12 (**4.20%, watch**), Easy Gluten-Free Meals (Foods List) 215 / 12 (5.58%), No-Bake Dessert Recipes 177 / 9 (5.08%), Desserts Without Sugar 141 / 10 (7.09%). Watch (under 100): Free Healthy Recipes group 41 / 1.
+- Ads (72 read): none disapproved. Every older enabled ad group has 2+ enabled ads; gaps only in the 4 new groups (above). Year-End / Kidney Charity Donation ads still have "Living Kidney Donors" / "living kidney donor" wording (approved, 0 impr) - flagged again, not changed.
+- Sitelinks: 3 account-level (Success Stories 1,376 / 4.22%, Give a Year-End Gift 1,195 / 4.77%, Become a Living Donor Eligible (Limited)). OK.
+- Keywords (all 338 read): none disapproved; no banned words in enabled keywords; QS 1-2 only [chia pudding recipe] and [no sugar desserts], already paused.
+- Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
+- No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+- Repo note: `git fetch`/`pull` from origin (abhishek-donekal/save-one-person) hung this run; entry committed on top of local HEAD.
