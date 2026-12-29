@@ -762,3 +762,12 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Gmail: no new Google Ads / Ad Grants emails in the last 3 days.
 - Account 684-224-8625 overview: no deactivation banner (active; only the generic "Improve account security" banner, not acted on). Dec 1-29: 205 clicks / 5.02K impr (~4.1% CTR), $1.52K.
 - Full audit done by the morning checkup ~40 min earlier; no changes made this run. This watch task's prompt is outdated (account reactivated long ago) - Lauren may want to retire it.
+
+## 2026-12-29 — weekly growth task: ready-to-build ad group (NOT built)
+No Ads changes by this task (Lauren's Nov 27 rule: only the Ads checkup task edits, after her YES; also the target page is not live yet, see growth-log 2026-12-29).
+When /blog/justin-lepri-19-needs-a-living-kidney-donor is live, ad group **"Teen Needs a Living Kidney Donor"** (campaign SOP Grant - Living Kidney Donors) -> https://www.saveonepersonnow.org/blog/justin-lepri-19-needs-a-living-kidney-donor
+- Phrase keywords (10): "teen needs a kidney donor", "young adult kidney failure", "stage 5 kidney failure", "living kidney donor florida", "kidney donor type o", "kidney donor blood type a", "become a living kidney donor", "kidney donor questionnaire", "how to become a kidney donor", "uf health kidney transplant"
+- RSA 1 headlines: Justin, 19, Needs a Kidney | Be a Living Kidney Donor | Blood Type A or O? | Help a Teen Get a Transplant | Free Donor Questionnaire | No Commitment to Start | Read Justin's Story | Save One Person
+- RSA 2 headlines: Not a Match? You Can Help | Paired Donation Can Help | Share His Story Today | One Donor Can Change a Life | Living Donor Facts | UF Health Transplant Team | From Graduation to Waitlist | Save One Person
+- Descriptions (both): "Justin walked across his graduation stage days after leaving the hospital. Read his story." / "Living kidney donors: 18+, good health. The transplant team does all the testing." / "Filling out the first form doesn't commit you. Learn how living donation works." / "Not a match? Paired kidney donation can still help someone get a transplant."
+- All lengths checked (headlines <=30, descriptions <=90). No buy/sell/pay/money wording.
