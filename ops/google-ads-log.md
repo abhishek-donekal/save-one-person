@@ -799,3 +799,8 @@ When /blog/justin-lepri-19-needs-a-living-kidney-donor is live, ad group **"Teen
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
 - Repo note: `git fetch` from origin hung again this run; entry committed on top of local HEAD.
+
+## 2026-12-30 reactivation-watch run (~10:25 AM ET)
+- Gmail: no new Google Ads / Ad Grants emails in the last 2 days.
+- Account 684-224-8625 overview: no deactivation banner (active; only the generic "Improve account security" banner, not acted on). Dec 1-30: 235 clicks / 5.54K impr (~4.2% CTR), $1.73K.
+- Full audit done by the morning checkup ~40 min earlier; no changes made this run. This watch task is outdated (account reactivated long ago) - Lauren may want to retire it.
