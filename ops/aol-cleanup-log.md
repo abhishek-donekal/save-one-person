@@ -1157,3 +1157,10 @@ Rules: move only bulk marketing/clickbait to Recently Deleted (Trash). Never emp
   Scans of the newest ~250 inbox rows plus medicare/social security/warranty/refund/claim/winner/approved/from:deals/offers/health/finance/wealth/info turned up only kept senders (people, rabbis/Chabad/JCC, real accounts, brokers, media, coaches, health providers). Inbox spam is at the daily trickle.
   Kept/skipped: jdbart.com "Gambling App Lawsuits" (legal wording), triviaconnect ("law" in subject), NewsBreak family, interNewsGroup, Mercola, donnielle.com, all people/real accounts.
   Court check: COURT guard on every delete; 0 deleted rows contained a court name or word. Tab closed.
+- 2026-12-30 (02:13 ET run, 4th of the Dec 29-30 night, ~15 min): 2 to Recently Deleted. Inbox unread 310,668 -> 310,666.
+  Cleared: ipv6dot.com ("Refund Updates Amazon Prime" spoof with hidden characters) 1; dailypassport.com (clickbait) 1.
+  Unsubscribed: none (FragranceShop is not on AOL's Unsubscribe page). Rescued 0. Nothing erased (that is the 4:13 run).
+  Scans of the newest ~210 inbox rows plus medicare/social security/refund/warranty/winner/congratulations/claim/prize/GLP/reverse mortgage turned up only kept senders. Inbox spam is at the daily trickle.
+  Court-guard skips (left in place): shoppingwithconfidence.com Heated Vest ("will"), em.fragranceshop.com 2 ("Calvin Klein"), themorningbrief.co 2 ("Law" / guard word in preview).
+  Kept/skipped: mail.smbdealhunter.xyz (on kept list), iktops (order shipped), datenight.ai (dating), centercourtclub, all people/real accounts/rabbis/Chabad/news/brokers.
+  Court check: COURT guard on every delete; 0 deleted rows contained a court name or word. Tab closed.
