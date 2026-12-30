@@ -1171,3 +1171,10 @@ Rules: move only bulk marketing/clickbait to Recently Deleted (Trash). Never emp
   Also left: coacheswithclients rows "You just made a new sale (Order #0521)", "full refund", "clean water" (order/unclear); vitaltransformationvip (Kabbalah class = religious).
   Scans of newest ~190 inbox rows plus medicare/winner/congratulations/refund/warranty/claim/GLP/reverse mortgage and from:deals/offers/savings/quiz/trivia/finance/health/rewards turned up only kept senders otherwise. Inbox spam is at the daily trickle.
   Court check: COURT guard on every delete; 0 deleted rows contained a court name or word. Tab closed.
+- 2026-12-30 (NIGHT run 04:13-~04:24 ET, 6th/last run of the Dec 29-30 night): 0 junk to Recently Deleted. Inbox unread 310,628 (end of 03:13) -> 310,629 at start, 310,633 after rescues. Unsubscribed 0.
+  New rows since 03:13: Hilton Honors, Chabad.org, Scientology, X, Shopify billing (Save One Person), NewsBreak, Ah Blick, Lil Bucks order, Edmond J. Safra Synagogue, Project DYNAMO - all kept. No new junk.
+  Pre-erase check: full folder-view read of Recently Deleted (127 msgs - the night's junk) + Recently Deleted and Spam searched for every court name/word. Only hits were junk (store promos addressed to "Finkelstein"; clickbait with "will"/"law"/"court"). No court mail in either folder.
+  RESCUED 4: from Recently Deleted 1 (Shop/shop.app sign-in code - real account; not logged as deleted by any run) -> Inbox; from Spam 3 via Not Spam: Chabad of Poland (saveajew.org, religious charity), Les Brown (lesbrownenterprises.com, motivational coach), Secretary Patrick J. Murphy (substack, personal newsletter - unsure).
+  ERASED FOREVER: Spam 29 -> 0; Recently Deleted 126 -> 0 (confirmed 0 after reload). Total 155.
+  Night totals (Dec 29-30, 6 runs): ~125 junk cleared (23:13 46; 00:13 35; 01:13 2; 02:13 2; 03:13 ~40; 04:13 0), 1 unsubscribed (Budget Car Rental), 4 rescued, 155 erased forever. Inbox unread at end: 310,633.
+  Court check: 0 court-name rows in Recently Deleted or Spam at the moment of emptying. Tab closed.
