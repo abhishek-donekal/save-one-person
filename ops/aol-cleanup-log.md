@@ -1164,3 +1164,10 @@ Rules: move only bulk marketing/clickbait to Recently Deleted (Trash). Never emp
   Court-guard skips (left in place): shoppingwithconfidence.com Heated Vest ("will"), em.fragranceshop.com 2 ("Calvin Klein"), themorningbrief.co 2 ("Law" / guard word in preview).
   Kept/skipped: mail.smbdealhunter.xyz (on kept list), iktops (order shipped), datenight.ai (dating), centercourtclub, all people/real accounts/rabbis/Chabad/news/brokers.
   Court check: COURT guard on every delete; 0 deleted rows contained a court name or word. Tab closed.
+- 2026-12-30 (03:13 ET run, 5th of the Dec 29-30 night, ~20 min): ~40 to Recently Deleted. Inbox unread 310,669 -> 310,628.
+  Cleared (promo senders already bulk-cleared in earlier runs): coacheswithclients.com (Christian Mickelsen promos) ~28 (17 on first pass + leftovers on a second pass); a360.com (Peter Diamandis promos) ~4; fountainlife.com 7; triviaconnect.com 1.
+  Unsubscribed: none. Rescued 0. Nothing erased (that is the 4:13 run).
+  Court-guard skips (left in place): coacheswithclients "Will this be on your 2028 list", a360 "Who will you build 2027 with", leadingstatement.com 5 ("Will @ Affordable Auto Plans"/Home Equity Quiz), animatedstock.com 2 + teasoar.com 1 (Home Equity Quiz, guard word in preview), triviabrightmail 1, needtoknowfacts 2 ("will"), s.autoprotectionquote.com ("Ms. Finkelstein's Vehicle").
+  Also left: coacheswithclients rows "You just made a new sale (Order #0521)", "full refund", "clean water" (order/unclear); vitaltransformationvip (Kabbalah class = religious).
+  Scans of newest ~190 inbox rows plus medicare/winner/congratulations/refund/warranty/claim/GLP/reverse mortgage and from:deals/offers/savings/quiz/trivia/finance/health/rewards turned up only kept senders otherwise. Inbox spam is at the daily trickle.
+  Court check: COURT guard on every delete; 0 deleted rows contained a court name or word. Tab closed.
