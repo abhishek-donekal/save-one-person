@@ -6,3 +6,8 @@
   - Email 3 (joined Nov 25-Dec 1): bulk-imported media contacts (Nov 29 and Dec 1 imports, see outreach-log), not sign-ups. Exact count not taken. HELD: not "new Save One Alert subscribers", and the Nov 29 group was stopped for an 18% bounce rate. The "Save One Alert subscribers" tag has no one in this date range.
   - One sign-up is stuck as Unconfirmed: Janet Wylie (Dec 7). Kit only sends broadcasts to confirmed subscribers, so she is not getting anything until she clicks Kit's confirmation email. Not changed.
   - For future runs: count only real sign-ups. Leave out imported media contacts and people Lauren added by hand unless she says otherwise.
+- 2026-12-30 (weekly run): NOTHING SENT, no broadcasts created. Checked join dates on Kit's Subscribers page (Kit web app, newest first, Status = Confirmed, 8,302 total); Kit API/MCP refused (needs a paid plan). No tag or segment made.
+  - Email 1 (joined Dec 23-30): 2 people, both IMPORTED, not sign-ups (Kit tags "Imported December 29th" / "Imported December 30th"): sgajarian@kmph.com (KMPH FOX 26 reporter who replied to the Tristan Allen pitch) and abigail.murillo@wfsb.com (WFSB). Skipped per the real-sign-ups-only rule.
+  - Email 2 (joined Dec 16-22): 0 people, skipped.
+  - Email 3 (joined Dec 9-15): 0 people, skipped.
+  - No log entry exists for Dec 23; no welcome broadcasts found to have gone out so far.
