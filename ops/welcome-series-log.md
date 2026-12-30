@@ -10,4 +10,4 @@
   - Email 1 (joined Dec 23-30): 2 people, both IMPORTED, not sign-ups (Kit tags "Imported December 29th" / "Imported December 30th"): sgajarian@kmph.com (KMPH FOX 26 reporter who replied to the Tristan Allen pitch) and abigail.murillo@wfsb.com (WFSB). Skipped per the real-sign-ups-only rule.
   - Email 2 (joined Dec 16-22): 0 people, skipped.
   - Email 3 (joined Dec 9-15): 0 people, skipped.
-  - No log entry exists for Dec 23; no welcome broadcasts found to have gone out so far.
+  - This log has no entry for Dec 23 (Kit broadcast list not checked this run).
