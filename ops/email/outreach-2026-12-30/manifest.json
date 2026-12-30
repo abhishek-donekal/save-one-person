@@ -1,0 +1,95 @@
+{
+ "logo": "sha256:fac7a58257b331bc54422b1db9f8219707d4d7ecfbb997802fb9a5063396a6ce:/home/claude/save-one-person/ops/email/save-one-person-logo-300.jpg",
+ "letters": [
+  {
+   "key": "01-speak-up-for-your-health",
+   "org": "Speak Up For Your Health (Dr. Archelle Georgiou)",
+   "to": "archelle@archellemd.com",
+   "subject": "Speak Up For Your Health guest idea: when speaking up means asking the world for a kidney",
+   "source": "https://feeds.megaphone.fm/speak-up-for-your-health",
+   "html": "sha256:0aab8fbb84ea38137211fabeb5a2be59bb1a3d8d0f99f9addee07080a444e857:/home/claude/save-one-person/ops/email/outreach-2026-12-30/01-speak-up-for-your-health.html",
+   "text": "sha256:658768655997d8c6802060d04b812d1766e68e1f1e47ba9970f460be0a12f6e0:/home/claude/save-one-person/ops/email/outreach-2026-12-30/01-speak-up-for-your-health.txt"
+  },
+  {
+   "key": "02-journeys-of-hope",
+   "org": "Journeys of Hope (Blythedale Children's Hospital)",
+   "to": "podcast@blythedale.org",
+   "subject": "Journeys of Hope guest idea: helping a 3-year-old find a living kidney donor",
+   "source": "https://feeds.transistor.fm/journeys-of-hope",
+   "html": "sha256:027869c6b011509b01a31861befcc3c891341384ef661faf3dfdca64bd00aea1:/home/claude/save-one-person/ops/email/outreach-2026-12-30/02-journeys-of-hope.html",
+   "text": "sha256:4deae9b169b9b665006af039080aea4e779598339a3986c90092f8b55e76c7f3:/home/claude/save-one-person/ops/email/outreach-2026-12-30/02-journeys-of-hope.txt"
+  },
+  {
+   "key": "03-growing-the-gift",
+   "org": "Growing the Gift (Transplant Families / COTA)",
+   "to": "melissa@transplantfamilies.org",
+   "subject": "Growing the Gift guest idea: how the media helps children find a living donor",
+   "source": "https://podcasts.apple.com/podcast/id1647684762",
+   "html": "sha256:cd301d8f46cd6446d6a8c27855b58d0117c61def7ee6b2a3f5103e5fafe5e57c:/home/claude/save-one-person/ops/email/outreach-2026-12-30/03-growing-the-gift.html",
+   "text": "sha256:71161fda131a02c2829d59469beb9677fbe5337368fd7d97fec888f5b9db4755:/home/claude/save-one-person/ops/email/outreach-2026-12-30/03-growing-the-gift.txt"
+  },
+  {
+   "key": "04-major-pain",
+   "org": "Major Pain podcast (Jesse Mercury)",
+   "to": "majorpainpodcast@gmail.com",
+   "subject": "Major Pain guest idea: living with kidney failure while searching for a donor",
+   "source": "https://podcasts.apple.com/us/podcast/major-pain/id1562947550",
+   "html": "sha256:7cc557944ffca06983d9c1ded707c87e9041b49dde5531d417cd6ca65151c98e:/home/claude/save-one-person/ops/email/outreach-2026-12-30/04-major-pain.html",
+   "text": "sha256:cd9f3acd8ab606815c1e794b2683c693aef2b739ba124d9601e23811b0930d9a:/home/claude/save-one-person/ops/email/outreach-2026-12-30/04-major-pain.txt"
+  },
+  {
+   "key": "05-into-the-supernatural",
+   "org": "Into the Supernatural (Jen Lilley & Billy Hallowell)",
+   "to": "edifiplayingwithfire@gmail.com",
+   "subject": "Into the Supernatural guest idea: \"How to Create a Miracle\" and the strangers who save lives",
+   "source": "https://feeds.transistor.fm/into-the-supernatural",
+   "html": "sha256:2f2546eb4b1a5ba88cb681071791d2775b34a1fed0aca89acb2cf1694a2c242c:/home/claude/save-one-person/ops/email/outreach-2026-12-30/05-into-the-supernatural.html",
+   "text": "sha256:056818acf9b44678806f8bfde62ed645ac81662ddebb01ad27840d17a9574683:/home/claude/save-one-person/ops/email/outreach-2026-12-30/05-into-the-supernatural.txt"
+  },
+  {
+   "key": "06-real-life-angel-encounters",
+   "org": "Real Life Angel Encounters (Christi Clemons Hoffman)",
+   "to": "angelencounterspodcast@gmail.com",
+   "subject": "Real Life Angel Encounters guest idea: earth angels who give the gift of life",
+   "source": "https://feeds.megaphone.fm/reallifeangelencounters",
+   "html": "sha256:4f7f48c8901e73da6b3ae538f386972de1b958ef0979e2e3e61084e26ea75741:/home/claude/save-one-person/ops/email/outreach-2026-12-30/06-real-life-angel-encounters.html",
+   "text": "sha256:db9f3e7f21ff80446b4fa768abdd44c90474ec0fb23dbab4197a0c4f4be197e7:/home/claude/save-one-person/ops/email/outreach-2026-12-30/06-real-life-angel-encounters.txt"
+  },
+  {
+   "key": "07-conspiracy-of-goodness",
+   "org": "Conspiracy of Goodness (Goodness Exchange)",
+   "to": "hellothere@goodness-exchange.com",
+   "subject": "Conspiracy of Goodness guest idea: strangers who give a kidney, and the media that helps them",
+   "source": "https://anchor.fm/s/d97558bc/podcast/rss",
+   "html": "sha256:a691138b24b629a7e014dcb3e79b80ee2a9d9a0a3916eaa0f39249ebbb52b6f3:/home/claude/save-one-person/ops/email/outreach-2026-12-30/07-conspiracy-of-goodness.html",
+   "text": "sha256:e34048c74d1e5325a7e4d44eefead8a39140b40f86f1ec601b0970ca2d969516:/home/claude/save-one-person/ops/email/outreach-2026-12-30/07-conspiracy-of-goodness.txt"
+  },
+  {
+   "key": "08-fearless-fabulous-you",
+   "org": "Fearless Fabulous You! (Melanie Young)",
+   "to": "melanie@melanieyoung.com",
+   "subject": "Fearless Fabulous You! guest idea: a woman founder using the media to save lives",
+   "source": "https://melanieyoung.com/contact-us/",
+   "html": "sha256:e106f6b5b89bc660d4a5ab2a0d9b0c7180da6627e019eeed8bcde0cc7d42ef68:/home/claude/save-one-person/ops/email/outreach-2026-12-30/08-fearless-fabulous-you.html",
+   "text": "sha256:c8d9d4430572769917421d3de7bed48eb5e2ccb83b0be5b60b015d8bafa70107:/home/claude/save-one-person/ops/email/outreach-2026-12-30/08-fearless-fabulous-you.txt"
+  },
+  {
+   "key": "09-grit-grace-inspiration",
+   "org": "Grit, Grace, & Inspiration (Kevin Lowe)",
+   "to": "Podcast@GritGraceInspiration.com",
+   "subject": "Grit, Grace, & Inspiration guest idea: finding hope when you need a medical miracle",
+   "source": "https://podcasts.apple.com/podcast/id1511704034",
+   "html": "sha256:2a8823292e2f8109ba0c51901e43c01bf66f9044a2d02d6170f41fc106d6eaa0:/home/claude/save-one-person/ops/email/outreach-2026-12-30/09-grit-grace-inspiration.html",
+   "text": "sha256:46302565ac53217f28d28573d5c631f1dd71d536fc99541d6200a4220ff3d4e5:/home/claude/save-one-person/ops/email/outreach-2026-12-30/09-grit-grace-inspiration.txt"
+  },
+  {
+   "key": "10-bravehearted-woman",
+   "org": "The BraveHearted Woman (Dawn Damon)",
+   "to": "dawn@dawnscottdamon.com",
+   "subject": "A braveheart story for your show: a woman founder who uses the media to save lives",
+   "source": "https://podcasts.apple.com/us/podcast/id1568146496",
+   "html": "sha256:4d37185b7350d5b94cbba23b0b7b1c65194ae246b6f46d8d625219066aa8cf2d:/home/claude/save-one-person/ops/email/outreach-2026-12-30/10-bravehearted-woman.html",
+   "text": "sha256:cdb978ae7b35e3ce148e19a03b39779f4bd935cff547b4f07f2e86904b0f9528:/home/claude/save-one-person/ops/email/outreach-2026-12-30/10-bravehearted-woman.txt"
+  }
+ ]
+}
