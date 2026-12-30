@@ -1151,3 +1151,9 @@ Rules: move only bulk marketing/clickbait to Recently Deleted (Trash). Never emp
   Keyword scans (social security/medicare/insurance/refund/warranty/GLP/from:deals/offers/health/wealth/finance/hub etc.) found almost nothing else: inbox spam is down to the daily trickle. 0 hits for housingauthortiy, zoneinteriordesign, baseballcardbeckett (older rows not matched by from: search).
   Kept/skipped: donnielle.com (coach newsletter, unsure), miamiplasticsurgery, Mercola, wordpress.com Turkish sender (shared platform), all people/real accounts/rabbis/news/real-estate brokers.
   Court check: COURT guard on every delete; 0 deleted rows contained a court name or word. Tab closed.
+- 2026-12-30 (01:13 ET run, 3rd of the Dec 29-30 night, ~12 min): 2 to Recently Deleted. Inbox unread 310,667 -> 310,665.
+  Cleared: dfwapartmentinspector.com (USCCA spoof) 1; lagence.com (L'AGENCE promo) 1. tlventertainment.com search found nothing deletable.
+  Unsubscribed: none (L'AGENCE and TLV VIP are not on AOL's Unsubscribe page). Rescued 0. Nothing erased (that is the 4:13 run).
+  Scans of the newest ~250 inbox rows plus medicare/social security/warranty/refund/claim/winner/approved/from:deals/offers/health/finance/wealth/info turned up only kept senders (people, rabbis/Chabad/JCC, real accounts, brokers, media, coaches, health providers). Inbox spam is at the daily trickle.
+  Kept/skipped: jdbart.com "Gambling App Lawsuits" (legal wording), triviaconnect ("law" in subject), NewsBreak family, interNewsGroup, Mercola, donnielle.com, all people/real accounts.
+  Court check: COURT guard on every delete; 0 deleted rows contained a court name or word. Tab closed.
