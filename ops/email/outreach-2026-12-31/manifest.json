@@ -1,0 +1,95 @@
+{
+ "logo": "sha256:fac7a58257b331bc54422b1db9f8219707d4d7ecfbb997802fb9a5063396a6ce:/home/claude/save-one-person/ops/email/save-one-person-logo-300.jpg",
+ "letters": [
+  {
+   "key": "01-live5-wcsc",
+   "org": "Live 5 News WCSC (Charleston, SC)",
+   "to": "wcscdesk@live5news.com",
+   "subject": "An idea for Live 5: a Save One Person unit for the Lowcountry",
+   "source": "https://www.live5news.com/about-us",
+   "html": "sha256:9a8edf3e4a037c92c5a294fd2098ed31c621c07e90120db059ed46c16ef6558f:/home/claude/save-one-person/ops/email/outreach-2026-12-31/01-live5-wcsc.html",
+   "text": "sha256:a8eae354b4ab10ad1058f6ebae00377d4d676fe71a771c5364db0e7969b6a845:/home/claude/save-one-person/ops/email/outreach-2026-12-31/01-live5-wcsc.txt"
+  },
+  {
+   "key": "02-wbko",
+   "org": "WBKO 13 (Bowling Green, KY)",
+   "to": "news@wbko.com",
+   "subject": "An idea for WBKO: a Save One Person unit for South Central Kentucky",
+   "source": "https://www.wbko.com/about-us/contact-us",
+   "html": "sha256:8dfdce3b1bab925b783ad9d84c7c46d8394fe4ebda1950ba6d331e2dc19c0b5e:/home/claude/save-one-person/ops/email/outreach-2026-12-31/02-wbko.html",
+   "text": "sha256:36cee7d18828e2482ba560fc4aa0d56aca320b30b9725bcf52ab70073349ebe2:/home/claude/save-one-person/ops/email/outreach-2026-12-31/02-wbko.txt"
+  },
+  {
+   "key": "03-abc10",
+   "org": "ABC10 KXTV (Sacramento)",
+   "to": "desk@abc10.com",
+   "subject": "An idea for ABC10: a Save One Person unit for Northern California",
+   "source": "https://news10.net/contact-us",
+   "html": "sha256:0062dc6084e5e6692783f037a6d5042a9d0c282b456a6513b1700b467cb20e8e:/home/claude/save-one-person/ops/email/outreach-2026-12-31/03-abc10.html",
+   "text": "sha256:72b9fe71c2d76ca053b6bfd6fa8f32d3569dc9697e610ba242be47c117721582:/home/claude/save-one-person/ops/email/outreach-2026-12-31/03-abc10.txt"
+  },
+  {
+   "key": "04-wuot",
+   "org": "WUOT 91.9 FM (Knoxville, NPR)",
+   "to": "news@wuot.org",
+   "subject": "An idea for WUOT: a Save One Person unit for East Tennessee",
+   "source": "https://www.wuot.org/about-WUOT",
+   "html": "sha256:20b9ba0190aca99013c8265c380af1d59173fb4760d7b28d5a252ab7fd54c889:/home/claude/save-one-person/ops/email/outreach-2026-12-31/04-wuot.html",
+   "text": "sha256:a56ad3ac717db94f993e09dee903a6eb45f216f5ab9d944643ce620bacef4910:/home/claude/save-one-person/ops/email/outreach-2026-12-31/04-wuot.txt"
+  },
+  {
+   "key": "05-krdo",
+   "org": "KRDO NewsChannel 13 (Colorado Springs)",
+   "to": "krdonews@krdo.com",
+   "subject": "An idea for KRDO: a Save One Person unit for Southern Colorado",
+   "source": "https://krdo.com/about-us/",
+   "html": "sha256:b255e19ed1df42927362a35863f9ce6a934ac14b7151b0174fe287bc2bc19153:/home/claude/save-one-person/ops/email/outreach-2026-12-31/05-krdo.html",
+   "text": "sha256:1b2de74b311d705ef68e69b7a7d356cf62f6768fbc09c0d9fdad9a2ccf3ed164:/home/claude/save-one-person/ops/email/outreach-2026-12-31/05-krdo.txt"
+  },
+  {
+   "key": "06-ky3",
+   "org": "KY3 (Springfield, MO)",
+   "to": "blovelle@ky3.com",
+   "subject": "An idea for KY3: a Save One Person unit for the Ozarks",
+   "source": "https://ky3.com/about-us/contact-us",
+   "html": "sha256:8c833f544a73fd8285943e2468eda8b349fae2124fe3225862b52b671b44c8c5:/home/claude/save-one-person/ops/email/outreach-2026-12-31/06-ky3.html",
+   "text": "sha256:e46f5051575aa89ede270b06bdd88bdcb29fd7bc8492b1ba81e3d09f96dc1f78:/home/claude/save-one-person/ops/email/outreach-2026-12-31/06-ky3.txt"
+  },
+  {
+   "key": "07-lpm-wfpl",
+   "org": "Louisville Public Media / 89.3 WFPL News",
+   "to": "news@lpm.org",
+   "subject": "An idea for WFPL: a Save One Person unit for Louisville and Kentucky",
+   "source": "https://lpm.org/about-lpm",
+   "html": "sha256:28ef72fde0a7002d350f57c396b271f8b037388a69ab8ea3d2289e8a3ba565de:/home/claude/save-one-person/ops/email/outreach-2026-12-31/07-lpm-wfpl.html",
+   "text": "sha256:aae59bd62913f277a2ff8d306b895f06b960d21fa4358628a508776baa4378fd:/home/claude/save-one-person/ops/email/outreach-2026-12-31/07-lpm-wfpl.txt"
+  },
+  {
+   "key": "08-alaska-public-line-one",
+   "org": "Alaska Public Media (Line One: Your Health Connection)",
+   "to": "lineone@alaskapublic.org",
+   "subject": "An idea for Line One: a Save One Person segment for Alaska",
+   "source": "https://www.alaskapublic.org/about/contact",
+   "html": "sha256:fa38513dcd1a3615a595907799e0202ffd6fe2ee37a8e45c0a56678c4ef2a494:/home/claude/save-one-person/ops/email/outreach-2026-12-31/08-alaska-public-line-one.html",
+   "text": "sha256:6281a2e52e50eba3c65df47228ea04d412c1ce46522c53081a0989b82d3ccd0c:/home/claude/save-one-person/ops/email/outreach-2026-12-31/08-alaska-public-line-one.txt"
+  },
+  {
+   "key": "09-kmuw",
+   "org": "KMUW 89.1 (Wichita, NPR)",
+   "to": "news@kmuw.org",
+   "subject": "An idea for KMUW: a Save One Person unit for Wichita",
+   "source": "https://www.kmuw.org/contact-kmuw",
+   "html": "sha256:33629f7b29fd9bf535d2b5a6977c23289a4fc779ee8a67f7fb5629a3e00ae30e:/home/claude/save-one-person/ops/email/outreach-2026-12-31/09-kmuw.html",
+   "text": "sha256:f50f8903b8d5cdf4e502527f1153057e8040c82a09c95322991af3781a93df5a:/home/claude/save-one-person/ops/email/outreach-2026-12-31/09-kmuw.txt"
+  },
+  {
+   "key": "10-wkms",
+   "org": "WKMS 91.3 (Murray State, KY)",
+   "to": "msu.wkmsnews@murraystate.edu",
+   "subject": "An idea for WKMS: a Save One Person unit for western Kentucky",
+   "source": "https://www.wkms.org/contact-wkms",
+   "html": "sha256:0df5acbd2f129f7258bf0b8d924d92d190a584ab69a46f7ee341af850136da1f:/home/claude/save-one-person/ops/email/outreach-2026-12-31/10-wkms.html",
+   "text": "sha256:f68be6da8dad50a2712dd941ff69a3fbdd67c1223a8ee336c4ab6f47db367c6a:/home/claude/save-one-person/ops/email/outreach-2026-12-31/10-wkms.txt"
+  }
+ ]
+}
