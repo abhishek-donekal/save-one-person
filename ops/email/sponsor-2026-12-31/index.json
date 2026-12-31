@@ -1,0 +1,62 @@
+{
+ "mgb": {
+  "company": "Mass General Brigham",
+  "to": "mridings@mgb.org",
+  "subject": "Mass General Brigham and Save One Person: more living kidney donors in 2027",
+  "words": 196
+ },
+ "metroplus": {
+  "company": "MetroPlusHealth",
+  "to": "domingmi@metroplus.org",
+  "subject": "MetroPlusHealth and Save One Person: a 2027 partnership for New Yorkers",
+  "words": 193
+ },
+ "virtua": {
+  "company": "Virtua Health",
+  "to": "MediaRelations@virtua.org",
+  "subject": "Virtua Health and Save One Person: shortening the wait for South Jersey",
+  "words": 200
+ },
+ "urmc": {
+  "company": "UR Medicine",
+  "to": "leslie_white@urmc.rochester.edu",
+  "subject": "UR Medicine and Save One Person: honoring living donors in 2027",
+  "words": 198
+ },
+ "sandoz": {
+  "company": "Sandoz",
+  "to": "Media.Info@sandoz.com",
+  "subject": "Sandoz and Save One Person: a 2027 partnership for kidney patients",
+  "words": 198
+ },
+ "bd": {
+  "company": "BD",
+  "to": "Megan.Dubrowski@bd.com",
+  "subject": "BD and Save One Person: from dialysis access to a living donor",
+  "words": 197
+ },
+ "ascensia": {
+  "company": "Ascensia Diabetes Care",
+  "to": "lorraine.chandler@ascensia.com",
+  "subject": "Ascensia and Save One Person: the moment everything changed",
+  "words": 194
+ },
+ "blackstone": {
+  "company": "Blackstone",
+  "to": "christine.anderson@blackstone.com",
+  "subject": "Blackstone in New York and Miami: a 2027 partnership with Save One Person",
+  "words": 196
+ },
+ "kaplan": {
+  "company": "Kaplan",
+  "to": "russell.schaffer@kaplan.com",
+  "subject": "Kaplan and Save One Person: two South Florida organizations, one 2027 partnership",
+  "words": 187
+ },
+ "fontainebleau": {
+  "company": "Fontainebleau Miami Beach",
+  "to": "pr@fontainebleau.com",
+  "subject": "Fontainebleau Miami Beach and Save One Person: a 2027 partnership",
+  "words": 190
+ }
+}
