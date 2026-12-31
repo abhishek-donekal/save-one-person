@@ -198,3 +198,8 @@ All other campaigns are Paused / Removed / Ended (old 2020 Spanish campaigns, Ta
 - Keywords (all 303 read, up from 298): none disapproved; QS 1-2 only [chia pudding recipe] (1/10) and [no sugar desserts] (2/10), already paused. Low search volume: [tax deductible medical charities], the 5 Give in Honor or Memory phrases, "transplant patient charity", "donate to help kidney patients", "charity to donate to before year end", [how to ask someone for a kidney], "give a kidney to a stranger".
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+
+## 2026-12-31 reactivation-watch run (~10:25 AM ET)
+- Gmail: Google Ad Grants support (Rajani, case 4-0316000041441) replied today 5:47 AM ET to Lauren's Dec 21/23 living-donor keyword question with a **generic tips email only** (conversion tracking, Maximize conversions once 15-30 conversions/month, negatives, QS 6+, sitelinks/callouts). It does NOT answer which living-donor keywords are allowed or how to request a review. No request for action or info from Google.
+- Browser: Claude in Chrome not connected this run. Account 684-224-8625 was seen active (no deactivation banner) by the 9:05 AM ET morning checkup; no changes made this run.
+- This watch task is outdated (account reactivated long ago) - Lauren may want to retire it.
