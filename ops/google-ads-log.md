@@ -833,3 +833,21 @@ When /blog/justin-lepri-19-needs-a-living-kidney-donor is live, ad group **"Teen
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - Note for Lauren: the New Year's Party Food group's keywords are New Year's Eve specific; suggest pausing it after Jan 1. With Sugar-Free and No-Bake paused, nearly all traffic now comes from Heart Healthy Foods and Gluten-Free Meals.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+
+## 2027-01-01 morning checkup (scheduled run, ~7:50 AM MT / 9:50 AM ET)
+- Browser: Claude in Chrome not connected; used the built-in browser pane (signed in, account 684-224-8625).
+- **No changes made in Google Ads by this checkup.** (Keywords table set to show 500 rows; display only.)
+- Budget: account total $329/day (Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79; Brand $9 paused). OK.
+- **December final (account):** 6,245 impressions, 271 clicks, **CTR 4.34% (rule is 5%)**, $1,910.21 grant credit (ad groups total 6,243 / 270 / 4.32%, $1,903.43; Brand 2 / 1). **December closed under 5% - first month below. January must reach 5%** or the account risks deactivation.
+- **January MTD (Jan 1, early):** 2 impressions, 1 click (Heart Healthy Foods 1 / 1; Healthy Dessert Recipes 1 / 0). Too early to judge.
+- **Observed (not by a checkup):** ad group "Healthy New Year's Party Food" is now Paused (was enabled at last night's check; paused after it, not listed in Jan 1 change history, so done Dec 31 evening). Matches last night's suggestion.
+- Enabled ad groups (15): Heart Healthy Foods, Gluten-Free Meals, Free Healthy Recipes, Healthy Dessert Recipes, Raw Vegan Recipes, Healthy Ice Cream, Healthy Snacks, Peptides (Health Tips); Become a Living Donor, Patient Stories, Find a Living Donor (Become a Living Kidney Donor); Donate to Charity, Give in Honor or Memory, Kidney Charity Donation, Year-End Tax-Deductible Giving (Year-End Giving).
+- December per ad group (impr / clicks / CTR): Heart Healthy Foods 2,280 / 119 / 5.22%; Gluten-Free Meals 911 / 53 / 5.82%; Daily Water (paused) 688 / 18 / 2.62%; Healthy Desserts (paused) 537 / 21 / 3.91%; Sugar-Free Desserts (paused) 381 / 19 / 4.99%; No-Bake Desserts (paused) 272 / 13 / 4.78%; Gut Health (paused) 262 / 7 / 2.67%; Healthy Smoothie Recipes (paused) 209 / 6 / 2.87%; Healthy Skin Foods (paused) 131 / 3 / 2.29%; Reduce Inflammation (paused) 117 / 0; High Fiber Foods (paused) 114 / 2 / 1.75%; Free Healthy Recipes 73 / 2 / 2.74%; Healthy Dessert Recipes 71 / 4 / 5.63%; Reduce Stress (paused) 58 / 1; rest small or 0.
+- Fast rule: no enabled ad group or ad at ~100+ impr under 4% (January counts restarted; nothing over 100 yet). **Watch:** Free Healthy Recipes (73 / 2 = 2.74% in Dec, 0 in Jan) - pause when it passes ~100 combined if still under 4%.
+- Ads (73 read): none disapproved; old Become a Living Donor ad stays Paused (Policy: Clickbait). Every enabled ad group has 2+ enabled ads (Year-End Tax-Deductible Giving again not listed in the all-ads table - same UI ambiguity as before; 0 impr).
+- **Flag: Year-End Giving ads are now out of date** - "Give before Dec 31" (Kidney Charity Donation "Give a Year-End Miracle"; Donate to Charity "Donate to a Lifesaving Charity" says "Give before December 31"), plus "Year-End Giving That Saves" / "Year-End Tax-Deductible" wording and the account sitelink "Give a Year-End Gift". Campaign still enabled at $79/day. Not changed (not one of the checkup rules) - Lauren to decide: reword for January or pause and move the $79 to Health Tips.
+- Kidney Charity Donation ads still have "Living Kidney Donors" / "Kidney Charity" wording (approved, 0 impr) - flagged again, not changed.
+- Sitelinks: 3 account-level (Success Stories, Give a Year-End Gift, Become a Living Donor - Eligible (Limited, health in personalized ads)). OK.
+- Keywords (all 334 read, 126 live): none disapproved; no banned words or patient names in live keywords; QS 1-2 only [chia pudding recipe] (1/10) and [no sugar desserts] (2/10), already paused. Low search volume: 11.
+- Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
+- No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
