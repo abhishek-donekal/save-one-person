@@ -1,0 +1,23 @@
+{
+ "letters": [
+  {
+   "key": "01-righteous-persons",
+   "org": "Righteous Persons Foundation (Steven Spielberg & Kate Capshaw)",
+   "to": "grants@righteouspersons.org",
+   "subject": "Before your February LOI deadline: storytelling that helps strangers save a life",
+   "source": "https://www.righteouspersons.org/letters-of-inquiry/",
+   "html": "sha256:46602963b25998ffaaf35c14b6fea236d70e734f6984a57788200f08c796dd8f:/home/claude/save-one-person/ops/email/philanthropy-2027-01-01/01-righteous-persons.html",
+   "txt": "sha256:75a56012004016c34b3187ea66ca51f4ad613c5a1cd3a4e74dc7912da6ab29c2:/home/claude/save-one-person/ops/email/philanthropy-2027-01-01/01-righteous-persons.txt"
+  },
+  {
+   "key": "02-rays-up",
+   "org": "Tampa Bay Rays / Rays Up Foundation",
+   "to": "community@raysbaseball.com",
+   "subject": "A 2027 idea for the Rays: helping Floridians find living kidney donors",
+   "source": "https://www.mlb.com/rays/community/grant-program",
+   "html": "sha256:75a8e7f61c2b621cdab3d3ebc1e2b6f4fa3b29fa4228f84c82ada0db1e9c96fd:/home/claude/save-one-person/ops/email/philanthropy-2027-01-01/02-rays-up.html",
+   "txt": "sha256:14ce3d7940d9be9f415054647683d6f2063de7f515038344746870341c0fe8b2:/home/claude/save-one-person/ops/email/philanthropy-2027-01-01/02-rays-up.txt"
+  }
+ ],
+ "logo": "sha256:fac7a58257b331bc54422b1db9f8219707d4d7ecfbb997802fb9a5063396a6ce:/home/claude/save-one-person/ops/email/save-one-person-logo-300.jpg"
+}
