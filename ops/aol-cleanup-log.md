@@ -1178,3 +1178,4 @@ Rules: move only bulk marketing/clickbait to Recently Deleted (Trash). Never emp
   ERASED FOREVER: Spam 29 -> 0; Recently Deleted 126 -> 0 (confirmed 0 after reload). Total 155.
   Night totals (Dec 29-30, 6 runs): ~125 junk cleared (23:13 46; 00:13 35; 01:13 2; 02:13 2; 03:13 ~40; 04:13 0), 1 unsubscribed (Budget Car Rental), 4 rescued, 155 erased forever. Inbox unread at end: 310,633.
   Court check: 0 court-name rows in Recently Deleted or Spam at the moment of emptying. Tab closed.
+- 2026-12-31 (NIGHT run 23:13 ET, 1st of the Dec 31-Jan 1 night): SKIPPED - Claude in Chrome on Lauren's computer was not reachable (extension not connected, 2 tries ~1 min apart; computer likely asleep or Chrome closed). 0 cleared, 0 unsubscribed, 0 rescued, nothing erased. AOL not touched.
