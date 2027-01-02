@@ -879,3 +879,8 @@ When /blog/justin-lepri-19-needs-a-living-kidney-donor is live, ad group **"Teen
 - Keywords (all 334 read, 95 Eligible, 16 low search volume): none disapproved; no banned words, patient names, or product names in eligible keywords (Peptides keywords are generic safety questions); QS 1-2 only [chia pudding recipe] and [no sugar desserts], already paused.
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt.
+
+## 2027-01-02 reactivation-watch run (~10:25 AM ET)
+- Gmail: found Rajani's Dec 31 5:47 AM ET reply (case 4-0316000041441, thread 1a21459e9e899206, msg 1a2cbb5e6e7f4a0d), not logged before. It is a generic best-practices template (conversion tracking, specific keywords, negatives, Quality Score 6+, sitelinks/callouts; "begin with Maximize clicks", switch to Maximize conversions after ~15-30 conversions in 30 days). It does NOT answer our Dec 21 / Dec 23 questions about which living-donor keywords are allowed or the Clickbait ad. No request or action from Google. Told Lauren.
+- Account 684-224-8625 overview (built-in browser): active, no deactivation banner. Jan 1-2: 391 impr / 31 clicks / CTR 7.93%, $188.
+- No changes made in Google Ads this run (full audit done by this morning's checkup). CHIEF_OF_STAFF.md already has no "skip Google Ads" line. This watch task is outdated - Lauren may want to retire it.
