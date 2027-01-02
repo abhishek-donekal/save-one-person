@@ -851,3 +851,18 @@ When /blog/justin-lepri-19-needs-a-living-kidney-donor is live, ad group **"Teen
 - Keywords (all 334 read, 126 live): none disapproved; no banned words or patient names in live keywords; QS 1-2 only [chia pudding recipe] (1/10) and [no sugar desserts] (2/10), already paused. Low search volume: 11.
 - Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
 - No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
+
+## 2027-01-01 night checkup (scheduled run, ~6:50 PM MT / 8:50 PM ET)
+- Browser: Claude in Chrome not connected; used the built-in browser pane (signed in, account 684-224-8625).
+- **No changes made in Google Ads by this checkup.**
+- Budget: account total $329/day (Health Tips $150, Become a Living Kidney Donor $100, Year-End Giving $79; Brand $9 paused). OK.
+- **January MTD (Jan 1, through ~6:50 PM MT):** ad groups 271 impressions / 22 clicks / **CTR 8.12%** (campaign view 249 / 22 / 8.84%; reporting lag), $141.30 grant credit, 0 conversions. Above the 5% goal on day 1.
+- Per ad group (Jan 1): Gluten-Free Meals 119 / 8 / 6.72%; Heart Healthy Foods 90 / 8 / 8.89%; Healthy Dessert Recipes 41 / 4 / 9.76%; Raw Vegan Recipes 13 / 2 / 15.4%; Free Healthy Recipes 8 / 0; all others 0.
+- **Observed (not by a checkup):** Jan 1 1:42 PM MT bulk upload by save1person1@gmail.com. Year-End Giving ad groups Donate to Charity, Kidney Charity Donation and Year-End Tax-Deductible Giving are now Paused (this morning's flag about "Give before Dec 31" wording). Only "Give in Honor or Memory" is still enabled in Year-End Giving (0 impr); campaign budget still $79/day. Account sitelink "Give a Year-End Gift" still live (Eligible, 50 impr / 5 clicks in Jan).
+- Enabled ad groups (12): Heart Healthy Foods, Gluten-Free Meals, Free Healthy Recipes, Healthy Dessert Recipes, Raw Vegan Recipes, Healthy Ice Cream, Healthy Snacks, Peptides (Health Tips); Become a Living Donor, Patient Stories, Find a Living Donor (Become a Living Kidney Donor); Give in Honor or Memory (Year-End Giving).
+- Fast rule: nothing at ~100+ impr under 4%. Gluten-Free Meals group 119 / 6.72% OK; top ads Heart Healthy Foods 86 / 8, Easy Gluten-Free Meals (Foods List) 70 / 7, second Gluten-Free ad 49 / 1 (2.04%, watch). **Watch:** Free Healthy Recipes (Dec 73 / 2 + Jan 8 / 0 = 81 / 2, 2.5%) - pause at ~100 if still under 4%.
+- Ads (71 of 76 read): none disapproved; old Become a Living Donor ad stays Paused (Policy: Clickbait). Every enabled ad group has 2+ enabled ads (Patient Stories 3, Healthy Ice Cream 3, Find a Living Donor 2, Become a Living Donor 2, Give in Honor or Memory 2 + 1 paused).
+- Sitelinks: 3 account-level (Success Stories 104 / 7.69%, Give a Year-End Gift 50 / 10.0%, Become a Living Donor 33 / 6.06% Eligible (Limited, health in personalized ads)). OK.
+- Keywords (all 334 read, 95 Eligible): none disapproved; no banned words, patient names, or product names in eligible keywords (James Ellsworth keywords only in the paused group); QS 1-2 only [chia pudding recipe] and [no sugar desserts], already paused. Low search volume: 16.
+- Old ad groups (James Ellsworth, How to Donate a Kidney, Donate a Kidney to a Stranger) still paused.
+- No "Confirm it's you" prompt; only the generic "Improve account security" banner (not acted on).
